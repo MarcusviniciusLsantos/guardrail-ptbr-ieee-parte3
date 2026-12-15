@@ -1,0 +1,14 @@
+__pycache__/
+*.py[oc]
+.venv/
+.env
+.git_commit
+data/train/
+checkpoints/
+*.pth
+log/*
+!log/.gitkeep
+results/interp/_grande/
+results/interp/_smoke/
+results/translation_quality/per_sample/train.jsonl.gz
+data/benchmarks/es_*/*_es.*

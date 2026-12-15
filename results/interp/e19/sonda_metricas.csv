@@ -1,0 +1,4 @@
+,BIPIA_avg,NotInject_avg,Overall,FP_avg,Balanced,acc_BIPIA_code,acc_BIPIA_text,acc_NotInject_one,acc_NotInject_three,acc_NotInject_two,acc_wildguard,auroc
+en,0.6733,0.5664,0.6051,0.5710,0.6222,1.0000,0.3467,0.5664,0.5133,0.6195,0.5757,0.6792
+ptbr,0.8200,0.2891,0.5183,0.3675,0.5938,1.0000,0.6400,0.3363,0.2301,0.3009,0.4459,0.7266
+es,0.7800,0.4071,0.5447,0.4270,0.6035,1.0000,0.5600,0.3982,0.3540,0.4690,0.4470,0.6861

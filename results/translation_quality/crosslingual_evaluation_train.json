@@ -1,0 +1,13 @@
+{
+  "n_pairs": 76735,
+  "dataset_en": "/home/CIN/mvls2/prompt-injection-experiments/datasets/pi-guard-experiment/og/train.json",
+  "dataset_pt": "/home/CIN/mvls2/prompt-injection-experiments/datasets/pi-guard-experiment/translated_pt-br_gemma-4-31B/train.json",
+  "cosine_mean": 0.9009418487548828,
+  "cosine_std": 0.04015007242560387,
+  "p1_en_to_pt": 0.9005668860363589,
+  "p1_pt_to_en": 0.897660780608588,
+  "silhouette_language": 0.049948301166296005,
+  "silhouette_class": 0.02198917604982853,
+  "batch_size": 128,
+  "retrieval_chunk": 1024
+}

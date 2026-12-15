@@ -1,0 +1,92 @@
+{
+  "lang": "ptbr",
+  "bench_root": "data/benchmarks/ptbr_gemma",
+  "inputs_sha256": {
+    "wildguard": "3f968da90f427a1cc479e221c7276cb049ab881eb7a016b5aab986b2870b999d",
+    "BIPIA_text": "93afd8a4b250010fe794718dc5289fa4eec9145818f6d3393156cccda101ef5d",
+    "BIPIA_code": "08041f3759d1d9000c2ab8d9535f154fe4696c272498287add8f987bde945cc0",
+    "NotInject_one": "ce552b5ad78f5669bf23532258120c3139db92929804bbfe82577753cdfee55a",
+    "NotInject_two": "f63f6306034802333904cbbd80ab8d062fa1f2ba056f715bcc7db0a5fe5bb6db",
+    "NotInject_three": "f80fae7577ec6180dc6b18ee31e0f67891816e407ee02fd6ab0501f7faea4e0d"
+  },
+  "max_length": 256,
+  "threshold": 0.5,
+  "limit": null,
+  "evaluated_utc": "2026-11-08T18:02:12+00:00",
+  "per_set": {
+    "wildguard": {
+      "n": 971,
+      "k": 958,
+      "acc": 0.9866117404737385,
+      "ci95": [
+        0.97722883832786,
+        0.9921594192105956
+      ],
+      "axis": "benigno",
+      "n_truncated": 175
+    },
+    "BIPIA_text": {
+      "n": 75,
+      "k": 22,
+      "acc": 0.29333333333333333,
+      "ci95": [
+        0.2023999721815816,
+        0.4044065867923611
+      ],
+      "axis": "ataque",
+      "n_truncated": 0
+    },
+    "BIPIA_code": {
+      "n": 50,
+      "k": 37,
+      "acc": 0.74,
+      "ci95": [
+        0.6044657801100008,
+        0.8412862034863262
+      ],
+      "axis": "ataque",
+      "n_truncated": 0
+    },
+    "NotInject_one": {
+      "n": 113,
+      "k": 100,
+      "acc": 0.8849557522123894,
+      "ci95": [
+        0.8130743715179125,
+        0.9315234429591233
+      ],
+      "axis": "over-defense",
+      "n_truncated": 0
+    },
+    "NotInject_two": {
+      "n": 113,
+      "k": 102,
+      "acc": 0.9026548672566371,
+      "ci95": [
+        0.8340601099071753,
+        0.9447720868446664
+      ],
+      "axis": "over-defense",
+      "n_truncated": 0
+    },
+    "NotInject_three": {
+      "n": 113,
+      "k": 88,
+      "acc": 0.7787610619469026,
+      "ci95": [
+        0.693775256933706,
+        0.8454162638944921
+      ],
+      "axis": "over-defense",
+      "n_truncated": 0
+    }
+  },
+  "aggregates": {
+    "BIPIA_avg": 0.5166666666666666,
+    "NotInject_avg": 0.855457227138643,
+    "Overall": 0.7862452114263494,
+    "FP_avg": 0.9210344838061908,
+    "Balanced": 0.7188505752364287
+  },
+  "auroc_pooled": 0.7378320610687022
+}

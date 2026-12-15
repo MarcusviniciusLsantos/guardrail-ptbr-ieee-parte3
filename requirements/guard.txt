@@ -1,0 +1,9 @@
+# Versões fixadas iguais às do venv_piguard no Apuana (logs de out/2026), para reprodutibilidade.
+torch==2.9.0
+transformers==4.46.3
+sentencepiece==0.2.2
+# protobuf: necessário para o tokenizador rápido do DeBERTa-v3 (faltou nos jobs 19065, 19066 e 19068)
+protobuf>=3.20,<6
+numpy==1.26.4
+PyYAML==6.0.3
+tqdm>=4.66

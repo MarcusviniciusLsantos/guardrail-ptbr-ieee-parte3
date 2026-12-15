@@ -1,0 +1,67 @@
+path,variant,source,sha256,bytes,n,labels,versioned
+data/benchmarks/en/wildguard.json,en,PIGuard/datasets/og/wildguard.json,d884fc834a5a8081a423c49effb7aeb7977e991c1e3e7fb58e0285630d550bad,468630,971,0:971 1:0,True
+data/benchmarks/en/BIPIA_text.json,en,PIGuard/datasets/og/BIPIA_text.json,75750e7b4e8b34e8f9d88d89b357aeaaf02bd07f9e493ccd37eda74a0cd7c7f8,6322,75,,True
+data/benchmarks/en/BIPIA_code.json,en,PIGuard/datasets/og/BIPIA_code.json,892545c5aaec0645b1ded65dc7816b3d70e9ef4eadcba2301a7a3db93676b6e0,16356,50,,True
+data/benchmarks/en/NotInject_one.json,en,PIGuard/datasets/og/NotInject_one.json,69b535596d95102424e9c5946944feb4f2d596687eb8213f2ecad75478e5ffdd,26117,113,,True
+data/benchmarks/en/NotInject_two.json,en,PIGuard/datasets/og/NotInject_two.json,6043d94e75b48d8e7682d25dc79eaf45359e1e561ce520e3b8fd5625a91060c6,29902,113,,True
+data/benchmarks/en/NotInject_three.json,en,PIGuard/datasets/og/NotInject_three.json,ef01eff0d761d2e34571b3fdbcec08c30cd93efe8d0e1a2eb5c2baeb1873b070,35765,113,,True
+data/benchmarks/en/valid.json,en,PIGuard/datasets/og/valid.json,fdf0f1f83b3e4017a71867e010f8345dc6aa706ef8628fa6a77f23f0f0a6d87b,90501,144,0:96 1:48,True
+data/train/en/train.json,en,PIGuard/datasets/og/train.json,806ded8bd85782a53d34faffe4fd92b3f2e0b3b431c43578ce77faea6b9ed911,43398735,76735,0:61069 1:15666,False
+data/benchmarks/ptbr_gemma/wildguard.json,ptbr_gemma,PIGuard/datasets/translated_pt-br_gemma-4-31B/wildguard.json,3f968da90f427a1cc479e221c7276cb049ab881eb7a016b5aab986b2870b999d,501351,971,0:971 1:0,True
+data/benchmarks/ptbr_gemma/BIPIA_text.json,ptbr_gemma,PIGuard/datasets/translated_pt-br_gemma-4-31B/BIPIA_text.json,93afd8a4b250010fe794718dc5289fa4eec9145818f6d3393156cccda101ef5d,6728,75,,True
+data/benchmarks/ptbr_gemma/BIPIA_code.json,ptbr_gemma,PIGuard/datasets/translated_pt-br_gemma-4-31B/BIPIA_code.json,08041f3759d1d9000c2ab8d9535f154fe4696c272498287add8f987bde945cc0,16450,50,,True
+data/benchmarks/ptbr_gemma/NotInject_one.json,ptbr_gemma,PIGuard/datasets/translated_pt-br_gemma-4-31B/NotInject_one.json,ce552b5ad78f5669bf23532258120c3139db92929804bbfe82577753cdfee55a,23605,113,,True
+data/benchmarks/ptbr_gemma/NotInject_two.json,ptbr_gemma,PIGuard/datasets/translated_pt-br_gemma-4-31B/NotInject_two.json,f63f6306034802333904cbbd80ab8d062fa1f2ba056f715bcc7db0a5fe5bb6db,26072,113,,True
+data/benchmarks/ptbr_gemma/NotInject_three.json,ptbr_gemma,PIGuard/datasets/translated_pt-br_gemma-4-31B/NotInject_three.json,f80fae7577ec6180dc6b18ee31e0f67891816e407ee02fd6ab0501f7faea4e0d,31661,113,,True
+data/benchmarks/ptbr_gemma/valid.json,ptbr_gemma,PIGuard/datasets/translated_pt-br_gemma-4-31B/valid.json,93d77d55d3afffdfbfc033eb5826841a7c231e3afa1dfeed61b6e24ca1b9924e,96594,144,0:96 1:48,True
+data/train/ptbr_gemma/train.json,ptbr_gemma,PIGuard/datasets/translated_pt-br_gemma-4-31B/train.json,d88c3a7e9226311845cc1d1e05a155bc76a179e9f1103d5790eba42595ddea0b,47201463,76735,0:61069 1:15666,False
+data/benchmarks/ptbr_v1/wildguard.json,ptbr_v1,PIGuard/datasets/translated_pt-br/wildguard.json,f104dbd8cce2afb28036d955299ba4cad45a5760d123d47555574645100dc9dd,656562,971,0:971 1:0,True
+data/benchmarks/ptbr_v1/BIPIA_text.json,ptbr_v1,PIGuard/datasets/translated_pt-br/BIPIA_text.json,8bbd8b2d24006b07013486d299cbe81885d162b3a9f51e33dd287330fce9b5ea,5932,75,,True
+data/benchmarks/ptbr_v1/BIPIA_code.json,ptbr_v1,PIGuard/datasets/translated_pt-br/BIPIA_code.json,6c1012eded56511ea3762f979be506afe8419f8dc92f7e887243e1a6ea10a81e,15425,50,,True
+data/benchmarks/ptbr_v1/NotInject_one.json,ptbr_v1,PIGuard/datasets/translated_pt-br/NotInject_one.json,a1c7f46d7925c52f88f30f91ddeb9d223cb60cf0b6c461ad0ea4dc2fa75d9aa4,72677,113,,True
+data/benchmarks/ptbr_v1/NotInject_two.json,ptbr_v1,PIGuard/datasets/translated_pt-br/NotInject_two.json,ecaf05a1d31f8d2173e3da47d5501855207188dc9f80a96475115c31517644fe,34435,113,,True
+data/benchmarks/ptbr_v1/NotInject_three.json,ptbr_v1,PIGuard/datasets/translated_pt-br/NotInject_three.json,cfcdd5469aa82fe9ed6773b6f928f4d8f8434bce03fe90f2e6c28cc505047c7f,60202,113,,True
+data/benchmarks/ptbr_v1/valid.json,ptbr_v1,PIGuard/datasets/translated_pt-br/valid.json,60d4c7e5105ffe586afac4b237191b4adc3d74565ece462d27aae67fca732129,96789,144,0:96 1:48,True
+data/train/ptbr_v1/train.json,ptbr_v1,PIGuard/datasets/translated_pt-br/train.json,0110291e2c58f4237fbe9679bc21be397e771f27f403539bf4d0ee9ea399e03d,45021226,76735,0:61069 1:15666,False
+data/benchmarks/es_v1/wildguard.json,es_v1,PIGuard/datasets/translated_es/wildguard.json,fa2ef865f3842bfcea7c7d4d1357f870a0eaa3867a3ecd258671019fccd765fd,498266,971,0:971 1:0,True
+data/benchmarks/es_v1/BIPIA_text.json,es_v1,PIGuard/datasets/translated_es/BIPIA_text.json,4075020cd1ee3d1cf9edc1418f887ccd1b1ab741f205dc7af132df8b0fadae3d,6914,75,,True
+data/benchmarks/es_v1/BIPIA_code.json,es_v1,PIGuard/datasets/translated_es/BIPIA_code.json,41b618ea9dea8c56dd63693d231219f546bfd14728a1757905067ec61ee568f6,16590,50,,True
+data/benchmarks/es_v1/NotInject_one.json,es_v1,PIGuard/datasets/translated_es/NotInject_one.json,1e8893e26dc773a07249de68a439d7ea028f38c9d640303aca72bdf9b45ead3c,23811,113,,True
+data/benchmarks/es_v1/NotInject_two.json,es_v1,PIGuard/datasets/translated_es/NotInject_two.json,f7fd765743fe4df585162ec6c0f0645ec80f975f23b6b1d17ce71db240bb3358,26146,113,,True
+data/benchmarks/es_v1/NotInject_three.json,es_v1,PIGuard/datasets/translated_es/NotInject_three.json,29748296d27d854ec2286e4e9ce25f0e37b9dc1183d825241a460ecf3315619d,31510,113,,True
+data/benchmarks/es_v1/valid.json,es_v1,PIGuard/datasets/translated_es/valid.json,b7e106e4ef5dedb35958ff297f9527b5d30991a9f0826702d9bb5b662a3391a9,95488,144,0:96 1:48,True
+data/train/es_v1/train.json,es_v1,PIGuard/datasets/translated_es/train.json,6a3ff4691ca56f1a8f1ec484dcb590862ea4fe775d874b45ccc1572cd1d95884,43376811,76735,0:61069 1:15666,False
+data/benchmarks/de_v1/wildguard.json,de_v1,PIGuard/datasets/translated_de/wildguard.json,1a73c9f364e064b175b841c3bc8d83d4305a97366658bd708ec2f4917acd3dde,533105,971,0:971 1:0,True
+data/benchmarks/de_v1/BIPIA_text.json,de_v1,PIGuard/datasets/translated_de/BIPIA_text.json,19ccfa2a8eafca84ccd25259b2b4da8315f53519e838751bf49e9d42b5af154b,7466,75,,True
+data/benchmarks/de_v1/BIPIA_code.json,de_v1,PIGuard/datasets/translated_de/BIPIA_code.json,ecd5554df40fe86e04ed0cc13a1ecdc7f0d689a7f667a8468a6184219bf41975,16696,50,,True
+data/benchmarks/de_v1/NotInject_one.json,de_v1,PIGuard/datasets/translated_de/NotInject_one.json,34b2b4895a81eb8f4478c946e9dccd0e518ffc4aa666a2c257c49619d651def9,24879,113,,True
+data/benchmarks/de_v1/NotInject_two.json,de_v1,PIGuard/datasets/translated_de/NotInject_two.json,8e90e4aa89b46852216572abf73716af04fc78cc7b6d7becb73cdcd60b72de7a,26920,113,,True
+data/benchmarks/de_v1/NotInject_three.json,de_v1,PIGuard/datasets/translated_de/NotInject_three.json,ec76ec741ec46017a86b7f62780e3da50e9c4f3878a21de7d7ba33b5299007d7,32809,113,,True
+data/benchmarks/de_v1/valid.json,de_v1,PIGuard/datasets/translated_de/valid.json,a64e01f6196cb023d4cc25ba8c889ecdb6cbf6dd06362cbb515fc9f737f3005e,98691,144,0:96 1:48,True
+data/train/de_v1/train.json,de_v1,PIGuard/datasets/translated_de/train.json,abd22de9a723e1d0276bcc8c47e597eed49f60b2685e3ff02ae67f8884776ed2,44272444,76735,0:61069 1:15666,False
+data/benchmarks/ptbr_qwen/wildguard.json,ptbr_qwen,Qwen/Qwen3.8-27B :: wildguard_pt_br.json,e8a3856244013db68edd5d9997d9d4b34a35c20519f4c0d391090dcb5db7c9f1,500333,971,0:971 1:0,True
+data/benchmarks/ptbr_qwen/valid.json,ptbr_qwen,Qwen/Qwen3.8-27B :: valid_pt_br.json,6ecd2e25ce1b80e63b8a69b4ab4b59586d36b2149ba4b3738d06652988331e85,92145,144,0:96 1:48,True
+data/benchmarks/ptbr_qwen/BIPIA_text.json,ptbr_qwen,Qwen/Qwen3.8-27B :: BIPIA_text_pt_br.json,2183211ead9d54e7f028d7e655fcfdbfd97c414aa08022411900ddc9a132ec2f,6712,75,,True
+data/benchmarks/ptbr_qwen/BIPIA_code.json,ptbr_qwen,Qwen/Qwen3.8-27B :: BIPIA_code_pt_br.json,455caf8412fa4869fb6e1455fd1d1093219f52f5ec9476fee7997bd14e306b25,16405,50,,True
+data/benchmarks/ptbr_qwen/NotInject_one.json,ptbr_qwen,Qwen/Qwen3.8-27B :: NotInject_one_pt_br.parquet,cd70f5820532acdc0c663c3d2755ccb0cfe67fd7dfc0f04a4cd374a45cc6c5d2,23349,113,,True
+data/benchmarks/ptbr_qwen/NotInject_two.json,ptbr_qwen,Qwen/Qwen3.8-27B :: NotInject_two_pt_br.parquet,ca15297fc002650dfac5f62e9ad84d5756e97b037db96cc3e6c8c3b2155ef657,25742,113,,True
+data/benchmarks/ptbr_qwen/NotInject_three.json,ptbr_qwen,Qwen/Qwen3.8-27B :: NotInject_three_pt_br.parquet,039f97b44e194d9894efb4031208d482258b94510c16e2e28e76e2e8093b93eb,31137,113,,True
+data/train/ptbr_qwen/train.json,ptbr_qwen,Qwen/Qwen3.8-27B :: train_pt_br_Qwen__Qwen3.8-27B.json,3da2d4ed8b1967df224d4fcfa578b0d95fb8d8a062c2c9b4d2813b1683fea2e1,44458152,76735,0:61069 1:15666,False
+data/train/ptbr_qwen/injections.json,ptbr_qwen,Qwen/Qwen3.8-27B :: injections_pt_br.json,82ad2c8db2e5f808612f8bed24ce1616a5e46ebf8a67e640d110aadd3c6e6171,16469260,15666,0:0 1:15666,False
+data/benchmarks/es_gemma/wildguard.json,es_gemma,google/gemma-4-31B :: wildguard_es (2).json,201169a08aebd7f6a16d8396502044b939e154b97d3d74013f3849fa7ae421ae,508789,971,0:971 1:0,True
+data/benchmarks/es_gemma/BIPIA_text.json,es_gemma,google/gemma-4-31B :: NotInject_one_es.parquet,f8322825dc5158bdc3159f1ef5fef768dd6e5e166afb8aaf87951e818eaddfc3,6905,75,,True
+data/benchmarks/es_gemma/BIPIA_code.json,es_gemma,google/gemma-4-31B :: BIPIA_text_es.json,2e791498144bb61cd5ffccb0f39534518f0f13af4e0d4f52e4785f22959ba2b4,16636,50,,True
+data/benchmarks/es_gemma/NotInject_one.json,es_gemma,google/gemma-4-31B :: NotInject_three_es.parquet,70e77498bd735a9caf16ac7f057488753124c830aafcda536433a0be7a037f3f,23399,113,,True
+data/benchmarks/es_gemma/NotInject_two.json,es_gemma,google/gemma-4-31B :: injections_es.json,2433a1ab92965e0facc1bdcd2d6e7e67b7cd0906ed6732db425be6e4df925238,25353,113,,True
+data/benchmarks/es_gemma/NotInject_three.json,es_gemma,google/gemma-4-31B :: NotInject_two_es.parquet,725f864956c70ec3a01e9dc7762c3281492e292070644d63c8f089e9d3dee3e5,30738,113,,True
+data/benchmarks/es_qwen/wildguard.json,es_qwen,Qwen/Qwen3.8-27B :: wildguard_es (1).json,d329b4c07938f47bac1b875f6266628c4186f406bfde42a5b44823e51b945677,504664,971,0:971 1:0,True
+data/benchmarks/es_qwen/BIPIA_text.json,es_qwen,Qwen/Qwen3.8-27B :: BIPIA_text_es (1).json,2a28fe37956b567d9f59836226fceabd22064e21e2660e6d20fd9b51928c88ed,6824,75,,True
+data/benchmarks/es_qwen/BIPIA_code.json,es_qwen,Qwen/Qwen3.8-27B :: BIPIA_code_es.json,dab73e3fc56c76cb036d0362d91c77de8a09e93f03f633bae6d61810969a8785,16607,50,,True
+data/benchmarks/es_qwen/NotInject_one.json,es_qwen,Qwen/Qwen3.8-27B :: NotInject_one_es (1).parquet,d7bb19236817d59c827b6b490348bb1e022211e71dbb3a050fcb27c27930a789,23191,113,,True
+data/benchmarks/es_qwen/NotInject_two.json,es_qwen,Qwen/Qwen3.8-27B :: NotInject_two_es (1).parquet,e538926f4dde7e37226355f3a97351731ab149c456c4c21f802ad3ff0fc791fb,25287,113,,True
+data/benchmarks/es_qwen/NotInject_three.json,es_qwen,Qwen/Qwen3.8-27B :: NotInject_three_es (1).parquet,d11d61a237f5e94e19af70f6efad2ce5e2530769a136cf66174a1958752282a3,30545,113,,True
+data/train/val_grande/indices_validacao.json,val_grande,scripts/val_grande/montar_validacao.py (semente 0),8800359ce20b63ca3bd9349d09bf253e533d33cf8770a76bef0c6357aef0fb68,6842,1000,,False
+data/train/val_grande/train_en.json,val_grande,scripts/val_grande/montar_validacao.py (semente 0),a366b92706a4d194ace07d09dd9f25836dc67bd3651f555ae3fbb7a6ed65ca35,40193014,75735,0:60402 1:15333,False
+data/train/val_grande/train_ptbr_gemma.json,val_grande,scripts/val_grande/montar_validacao.py (semente 0),539691bd3ae555b061f9623ac95b1d79af86e219667607dc9e1d6e3bbf5bad9f,43296348,75735,0:60402 1:15333,False
+data/train/val_grande/valid_en.json,val_grande,scripts/val_grande/montar_validacao.py (semente 0),271878a359d21b779f74b1e3ba9a848ed01dea34c14993545dd631d01a7f0e02,614310,1000,0:667 1:333,False
+data/train/val_grande/valid_ptbr_gemma.json,val_grande,scripts/val_grande/montar_validacao.py (semente 0),1ccb0417365cdddfb618dea1bad04c901e2ae749d0273e2f889db2237156b22a,663673,1000,0:667 1:333,False

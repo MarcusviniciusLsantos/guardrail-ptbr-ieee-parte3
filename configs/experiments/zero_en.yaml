@@ -1,0 +1,16 @@
+experiment: zero_en
+reports: [gemma-ptbr]   # relatório(s) a que esta execução pertence
+spec: docs/specs/E07-zero-en.md
+description: >-
+  Zero-EN (controle): DeBERTa-v3-base treinado só no EN original, com a nossa receita. Separa efeito dos dados do efeito da receita.
+model:
+  init: microsoft/deberta-v3-base
+data:
+  train:
+    - data/train/en/train.json
+  valid:
+    - data/benchmarks/en/valid.json
+eval:
+  sets:
+    en: data/benchmarks/en
+    ptbr: data/benchmarks/ptbr_gemma

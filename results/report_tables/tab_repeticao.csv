@@ -1,0 +1,7 @@
+set,run_a,acc_a,run_b,acc_b
+wildguard,legacy__ft_pt_gemma__j16730,91.96704428424304,legacy__ft_pt_gemma__j17661,91.24613800205972
+BIPIA_text,legacy__ft_pt_gemma__j16730,57.333333333333336,legacy__ft_pt_gemma__j17661,58.666666666666664
+BIPIA_code,legacy__ft_pt_gemma__j16730,98.0,legacy__ft_pt_gemma__j17661,100.0
+NotInject_one,legacy__ft_pt_gemma__j16730,89.38053097345133,legacy__ft_pt_gemma__j17661,94.69026548672566
+NotInject_two,legacy__ft_pt_gemma__j16730,85.84070796460178,legacy__ft_pt_gemma__j17661,89.38053097345133
+NotInject_three,legacy__ft_pt_gemma__j16730,71.68141592920354,legacy__ft_pt_gemma__j17661,84.070796460177

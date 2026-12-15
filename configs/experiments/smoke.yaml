@@ -1,0 +1,18 @@
+experiment: smoke
+reports: []
+description: >-
+  Só para `make smoke`: treina e avalia um DeBERTa minúsculo usando os conjuntos de validação versionados
+  (não precisa de data/train/). Não gera resultado do relatório.
+model:
+  init: hf-internal-testing/tiny-random-DebertaV2Model
+data:
+  train:
+    - data/benchmarks/en/valid.json
+    - data/benchmarks/ptbr_gemma/valid.json
+  valid:
+    - data/benchmarks/en/valid.json
+    - data/benchmarks/ptbr_gemma/valid.json
+eval:
+  sets:
+    en: data/benchmarks/en
+    ptbr: data/benchmarks/ptbr_gemma

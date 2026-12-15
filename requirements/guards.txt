@@ -1,0 +1,10 @@
+# Ambiente do experimento E11 (guards de terceiros). Separado do requirements/guard.txt porque
+# ModernBERT/mmBERT e Qwen3 exigem transformers mais novo que o 4.46.3 fixado nos treinos.
+torch==2.9.0
+transformers==4.57.1
+accelerate>=1.0
+sentencepiece==0.2.2
+protobuf>=3.20,<6
+numpy==1.26.4
+PyYAML==6.0.3
+tqdm>=4.66

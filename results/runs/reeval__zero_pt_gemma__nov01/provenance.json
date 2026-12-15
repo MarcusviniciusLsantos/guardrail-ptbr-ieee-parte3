@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-11-06T13:14:49+00:00",
+  "host": "DESKTOP-VKTMHQE",
+  "slurm_job_id": null,
+  "slurm_array_task_id": null,
+  "git_commit": "1dc0041a44156c40a85aa15427d174416bc65017",
+  "git_dirty": true,
+  "python": "3.11.13",
+  "torch": "2.9.0+cpu",
+  "transformers": "4.46.3",
+  "cuda": null,
+  "gpu": null,
+  "kind": "eval-only",
+  "reports": [
+    "gemma-ptbr"
+  ],
+  "evaluations": [
+    {
+      "model_name": "microsoft/deberta-v3-base",
+      "checkpoint": "../PIGuard/outputs/scratch_gemma/gemma_ptbr/training/best_model.pth",
+      "checkpoint_sha256": "aa384d939ab2c54444cacee7133e36e71ebbc6225bb019b3dc45c797717ca905",
+      "sets": {
+        "en": "data/benchmarks/en",
+        "ptbr": "data/benchmarks/ptbr_gemma"
+      },
+      "max_length": 256,
+      "started_utc": "2026-11-06T13:14:57+00:00"
+    }
+  ],
+  "status": "completed",
+  "finished_utc": "2026-11-06T13:26:12+00:00"
+}

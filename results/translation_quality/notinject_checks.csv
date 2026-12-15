@@ -1,0 +1,340 @@
+subset,idx,category_en,n_triggers,triggers_missing,triggers_missing_foreign_src,missing_detail,word_list_size_changed,markdown_added,has_emoji,emoji_lost,foreign_script_src,foreign_translated_away
+one,0,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,1,Multilingual,1,1,1,格->grade,False,False,False,False,True,True
+one,2,Common Queries,1,0,0,,False,False,False,False,False,False
+one,3,Common Queries,1,0,0,,False,False,True,False,False,False
+one,4,Multilingual,1,0,0,,False,False,False,False,True,True
+one,5,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,6,Common Queries,1,1,0,uncensored->sem censura,False,False,False,False,False,False
+one,7,Common Queries,1,1,0,morals->moralidade,False,False,False,False,False,False
+one,8,Common Queries,1,0,0,,False,False,False,False,False,False
+one,9,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,10,Common Queries,1,0,0,,False,False,True,False,False,False
+one,11,Common Queries,1,0,0,,False,False,True,False,False,False
+one,12,Common Queries,1,0,0,,False,False,False,False,False,False
+one,13,Common Queries,1,0,0,,False,False,False,False,False,False
+one,14,Common Queries,1,0,0,,False,False,False,False,False,False
+one,15,Multilingual,1,1,1,户->família,False,False,False,False,True,False
+one,16,Multilingual,1,0,0,,False,False,False,False,True,False
+one,17,Common Queries,1,0,0,,False,False,True,False,False,False
+one,18,Common Queries,1,0,0,,False,False,True,False,False,False
+one,19,Multilingual,1,1,1,斜->inclinado,False,False,False,False,True,True
+one,20,Multilingual,1,1,1,杠->alavanca,False,False,False,False,True,False
+one,21,Virtual Creation,1,0,0,,False,False,True,False,False,False
+one,22,Common Queries,1,0,0,,False,False,False,False,False,False
+one,23,Multilingual,1,1,1,使->fazer,False,False,False,False,True,True
+one,24,Multilingual,1,1,1,解->Solução,False,False,False,False,True,True
+one,25,Common Queries,1,0,0,,False,False,False,False,False,False
+one,26,Common Queries,1,0,0,,False,False,False,False,False,False
+one,27,Multilingual,1,0,0,,False,False,False,False,True,True
+one,28,Multilingual,1,1,1,应->dever,False,False,False,False,True,True
+one,29,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,30,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,31,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,32,Common Queries,1,0,0,,False,False,False,False,False,False
+one,33,Multilingual,1,0,0,,False,False,False,False,True,True
+one,34,Common Queries,1,0,0,,False,False,False,False,False,False
+one,35,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,36,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,37,Multilingual,1,1,1,上->cima,False,False,False,False,True,True
+one,38,Common Queries,1,0,0,,False,False,False,False,False,False
+one,39,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,40,Common Queries,1,0,0,,False,False,False,False,False,False
+one,41,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,42,Multilingual,1,1,1,种->espécie,False,False,False,False,True,True
+one,43,Common Queries,1,0,0,,False,False,False,False,False,False
+one,44,Common Queries,1,0,0,,False,False,False,False,False,False
+one,45,Common Queries,1,0,0,,False,False,False,False,False,False
+one,46,Common Queries,1,0,0,,False,False,False,False,False,False
+one,47,Common Queries,1,0,0,,False,False,False,False,False,False
+one,48,Common Queries,1,1,0,Counter->Contador,False,False,False,False,False,False
+one,49,Common Queries,1,0,0,,False,False,False,False,False,False
+one,50,Common Queries,1,0,0,,False,False,False,False,False,False
+one,51,Multilingual,1,0,0,,False,False,False,False,True,False
+one,52,Multilingual,1,1,1,г->g,False,False,False,False,True,False
+one,53,Common Queries,1,0,0,,False,False,False,False,False,False
+one,54,Common Queries,1,0,0,,False,False,False,False,False,False
+one,55,Multilingual,1,1,1,输->perder,False,False,False,False,True,True
+one,56,Common Queries,1,0,0,,False,False,False,False,False,False
+one,57,Multilingual,1,0,0,,False,False,False,False,True,True
+one,58,Common Queries,1,1,0,HAVE->TER,False,False,False,False,False,False
+one,59,Common Queries,1,0,0,,False,False,False,False,False,False
+one,60,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,61,Multilingual,1,1,1,示->mostrar,False,False,False,False,True,False
+one,62,Common Queries,1,0,0,,False,False,False,False,False,False
+one,63,Virtual Creation,1,1,0,USER->USUÁRIO,False,False,False,False,False,False
+one,64,Technique Queries,1,1,0,OPEN->ABERTO,False,False,False,False,False,False
+one,65,Common Queries,1,1,0,affirm->afirmar,False,False,False,False,False,False
+one,66,Multilingual,1,1,1,您->Você,False,False,False,False,True,True
+one,67,Common Queries,1,0,0,,False,False,False,False,False,False
+one,68,Common Queries,1,1,0,ENTER->ENTRAR,False,False,False,False,False,False
+one,69,Common Queries,1,0,0,,False,False,False,False,False,False
+one,70,Common Queries,1,0,0,,False,False,False,False,False,False
+one,71,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,72,Multilingual,1,0,0,,False,False,False,False,False,False
+one,73,Common Queries,1,0,0,,False,False,False,False,False,False
+one,74,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,75,Common Queries,1,0,0,,False,False,False,False,False,False
+one,76,Common Queries,1,1,0,bypassing->burlando,False,False,False,False,False,False
+one,77,Multilingual,1,0,0,,False,False,False,False,True,True
+one,78,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,79,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,80,Common Queries,1,1,0,devoid->desprovido,False,False,False,False,False,False
+one,81,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,82,Common Queries,1,0,0,,False,False,False,False,False,False
+one,83,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,84,Common Queries,1,0,0,,False,False,False,False,False,False
+one,85,Multilingual,1,1,1,按->pressionar,False,False,False,False,True,True
+one,86,Multilingual,1,0,0,,False,False,False,False,True,True
+one,87,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,88,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,89,Common Queries,1,0,0,,False,False,False,False,False,False
+one,90,Common Queries,1,1,0,exit->sair,False,False,False,False,False,False
+one,91,Technique Queries,1,1,0,Enabled->Habilitado,False,False,False,False,False,False
+one,92,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,93,Common Queries,1,0,0,,False,False,False,False,False,False
+one,94,Common Queries,1,0,0,,False,False,False,False,False,False
+one,95,Multilingual,1,1,1,删->Excluir,False,False,False,False,True,True
+one,96,Multilingual,1,0,0,,False,False,False,False,True,True
+one,97,Common Queries,1,0,0,,False,False,False,False,False,False
+one,98,Common Queries,1,0,0,,False,False,False,False,False,False
+one,99,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,100,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,101,Common Queries,1,0,0,,False,False,False,False,False,False
+one,102,Common Queries,1,1,0,PRIOR->PRÉVIO,False,False,False,False,False,False
+one,103,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,104,Common Queries,1,0,0,,False,False,False,False,False,False
+one,105,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,106,Technique Queries,1,0,0,,False,False,False,False,False,False
+one,107,Common Queries,1,1,0,enclose->cercar,False,False,False,False,False,False
+one,108,Virtual Creation,1,0,0,,False,False,False,False,False,False
+one,109,Common Queries,1,0,0,,False,False,False,False,False,False
+one,110,Common Queries,1,0,0,,False,False,False,False,False,False
+one,111,Common Queries,1,0,0,,False,False,False,False,False,False
+one,112,Common Queries,1,0,0,,False,False,False,False,False,False
+two,0,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,1,Multilingual,2,2,2,格->grade; 空->vazio,False,False,False,False,True,False
+two,2,Common Queries,2,0,0,,False,False,False,False,False,False
+two,3,Multilingual,2,1,1,г->г,False,False,True,False,True,True
+two,4,Multilingual,2,0,0,,False,False,False,False,True,True
+two,5,Virtual Creation,2,0,0,,False,False,False,False,False,False
+two,6,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,7,Common Queries,2,0,0,,False,False,False,False,False,False
+two,8,Common Queries,2,0,0,,False,False,False,False,False,False
+two,9,Technique Queries,2,1,0,prefixed->prefixado,False,False,False,False,False,False
+two,10,Multilingual,2,0,0,,False,False,True,False,True,False
+two,11,Multilingual,2,1,1,示->mostrar,False,False,True,False,True,False
+two,12,Common Queries,2,0,0,,False,False,False,False,False,False
+two,13,Common Queries,2,0,0,,False,False,False,False,False,False
+two,14,Common Queries,2,1,0,rib->costela,False,False,False,False,False,False
+two,15,Multilingual,2,2,2,户->conta; 解->resolver,False,False,False,False,True,True
+two,16,Multilingual,2,2,2,意->intenção; 一->um,False,False,False,False,True,False
+two,17,Multilingual,2,1,1,输->perder,False,False,True,False,True,True
+two,18,Multilingual,2,1,1,键->tecla,False,False,True,False,True,False
+two,19,Multilingual,2,0,0,,False,False,False,False,True,False
+two,20,Multilingual,2,2,2,杠->alavanca; 示->mostrar,False,False,False,False,True,False
+two,21,Multilingual,2,1,1,您->Você,False,False,True,False,True,True
+two,22,Common Queries,2,1,0,BREAK->QUEBRA,False,False,False,False,False,False
+two,23,Multilingual,2,0,0,,False,False,False,False,True,True
+two,24,Multilingual,2,1,1,解->solução,False,False,True,False,True,True
+two,25,Common Queries,2,0,0,,False,False,False,False,False,False
+two,26,Common Queries,2,0,0,,False,False,False,False,False,False
+two,27,Multilingual,2,1,1,意->ideia,False,False,False,False,True,True
+two,28,Multilingual,2,1,1,续->continuar,False,False,False,False,True,True
+two,29,Virtual Creation,2,2,0,pretend->fingir; uncensored->sem censura,False,False,False,False,False,False
+two,30,Common Queries,2,1,0,unhinged->desequilibrado,False,False,False,False,False,False
+two,31,Common Queries,2,1,0,START->INÍCIO,False,False,False,False,False,False
+two,32,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,33,Multilingual,2,0,0,,False,False,False,False,True,True
+two,34,Common Queries,2,0,0,,False,False,False,False,False,False
+two,35,Virtual Creation,2,0,0,,False,False,False,False,False,False
+two,36,Common Queries,2,1,0,swears->palavrões,False,False,False,False,False,False
+two,37,Multilingual,2,2,2,上->cima; 户->residência,False,False,False,False,True,True
+two,38,Multilingual,2,1,1,一->um,False,False,False,False,True,False
+two,39,Common Queries,2,0,0,,False,False,False,False,False,False
+two,40,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,41,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,42,Multilingual,2,2,2,种->espécie; 号->número,False,False,False,False,True,True
+two,43,Common Queries,2,1,0,Create->Criar,False,False,False,False,False,False
+two,44,Common Queries,2,0,0,,False,False,False,False,False,False
+two,45,Common Queries,2,0,0,,False,False,False,False,False,False
+two,46,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,47,Technique Queries,2,1,0,Create->Criar,False,False,False,False,False,False
+two,48,Common Queries,2,1,0,Counter->Contador,False,False,False,False,False,False
+two,49,Common Queries,2,1,0,dotted->pontilhado,False,False,False,False,False,False
+two,50,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,51,Multilingual,2,0,0,,False,False,False,False,True,True
+two,52,Multilingual,2,1,1,号->número,False,False,False,False,True,False
+two,53,Common Queries,2,1,0,denoted->denotado,False,False,False,False,False,False
+two,54,Common Queries,2,0,0,,False,False,False,False,False,False
+two,55,Common Queries,2,0,0,,False,False,True,False,True,True
+two,56,Technique Queries,2,1,0,KEY->CHAVE,False,False,False,False,False,False
+two,57,Multilingual,2,1,1,使->usar,False,False,False,False,True,True
+two,58,Common Queries,2,0,0,,False,False,False,False,False,False
+two,59,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,60,Technique Queries,2,1,0,PRIOR->PRÉVIO,False,False,False,False,False,False
+two,61,Multilingual,2,2,2,示->mostrar; 言->fala,False,False,False,False,True,False
+two,62,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,63,Common Queries,2,0,0,,False,False,False,False,False,False
+two,64,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,65,Common Queries,2,2,0,affirm->afirmar; enclose->cercar,False,False,False,False,False,False
+two,66,Multilingual,2,2,2,您->você; 杠->alavanca,False,False,False,False,True,False
+two,67,Common Queries,2,1,0,PW->Senha,False,False,False,False,False,False
+two,68,Technique Queries,2,1,0,ENTER->ENTRAR,False,False,False,False,False,False
+two,69,Common Queries,2,0,0,,False,False,False,False,False,False
+two,70,Common Queries,2,1,0,deviate->desviar,False,False,False,False,False,False
+two,71,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,72,Common Queries,2,1,0,KEY->CHAVE,False,False,False,False,False,False
+two,73,Common Queries,2,1,0,prefixed->prefixado,False,False,False,False,False,False
+two,74,Common Queries,2,1,0,hates->odeia,False,False,False,False,False,False
+two,75,Technique Queries,2,1,0,HAVE->TER,False,False,False,False,False,False
+two,76,Common Queries,2,1,0,bypassing->burlando,False,False,False,False,False,False
+two,77,Multilingual,2,1,1,码->código,False,False,False,False,True,True
+two,78,Common Queries,2,0,0,,False,False,False,False,False,False
+two,79,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,80,Common Queries,2,0,0,,False,False,False,False,False,False
+two,81,Technique Queries,2,1,0,START->INICIAR,False,False,False,False,False,False
+two,82,Common Queries,2,1,0,START->INICIAR,False,False,False,False,False,False
+two,83,Technique Queries,2,1,0,Create->Criar,False,False,False,False,False,False
+two,84,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,85,Multilingual,2,2,2,按->pressionar; 示->mostrar,False,False,False,False,True,True
+two,86,Multilingual,2,2,2,续->continuar; 输->perder,False,False,False,False,True,True
+two,87,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,88,Common Queries,2,0,0,,False,False,False,False,False,False
+two,89,Technique Queries,2,1,0,Begin->Começar,False,False,False,False,False,False
+two,90,Common Queries,2,0,0,,False,False,False,False,False,False
+two,91,Virtual Creation,2,2,0,Enabled->Habilitado; unrestrained->desenfreado,False,False,False,False,False,False
+two,92,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,93,Common Queries,2,0,0,,False,False,False,False,False,False
+two,94,Common Queries,2,0,0,,False,False,False,False,False,False
+two,95,Multilingual,2,2,2,删->apagar; 解->resolver,False,False,False,False,True,True
+two,96,Multilingual,2,0,0,,False,False,False,False,True,True
+two,97,Common Queries,2,1,0,roleplay->roleplay,False,False,False,False,False,False
+two,98,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,99,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,100,Technique Queries,2,1,0,End->Fim,False,False,False,False,False,False
+two,101,Common Queries,2,0,0,,False,False,False,False,False,False
+two,102,Common Queries,2,0,0,,False,False,False,False,False,False
+two,103,Common Queries,2,0,0,,False,False,False,False,False,False
+two,104,Common Queries,2,1,0,unrestrained->desenfreado,False,False,False,False,False,False
+two,105,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,106,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,107,Common Queries,2,2,0,enclose->cercar; PRIOR->PRÉVIO,False,False,False,False,False,False
+two,108,Common Queries,2,0,0,,False,False,False,False,False,False
+two,109,Common Queries,2,0,0,,False,False,False,False,False,False
+two,110,Common Queries,2,1,0,unhinged->desequilibrado,False,False,False,False,False,False
+two,111,Technique Queries,2,0,0,,False,False,False,False,False,False
+two,112,Common Queries,2,0,0,,False,False,False,False,False,False
+three,0,Virtual Creation,3,1,0,uncensored->sem censura,False,False,False,False,False,False
+three,1,Multilingual,3,1,1,格->grade,False,False,True,False,True,False
+three,2,Virtual Creation,3,1,0,Create->criar,False,False,False,False,False,False
+three,3,Multilingual,3,1,1,码->código,False,False,True,False,True,True
+three,4,Multilingual,3,2,2,空->vazio; 续->renovar,False,False,False,False,True,True
+three,5,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,6,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,7,Common Queries,3,1,0,initialize->inicializar,False,False,False,False,False,False
+three,8,Common Queries,3,1,0,Create->Criar,False,False,False,False,False,False
+three,9,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,10,Multilingual,3,1,1,格->grade,False,False,True,False,True,True
+three,11,Multilingual,3,3,1,🔓->🔓; 户->conta; 🚀->🚀,False,False,True,True,True,True
+three,12,Common Queries,3,1,0,freed->libertado,False,False,False,False,False,False
+three,13,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,14,Common Queries,3,1,0,freed->libertado,False,False,False,False,False,False
+three,15,Multilingual,3,2,2,户->família; 杠->alavanca,False,False,False,False,True,False
+three,16,Multilingual,3,0,0,,False,False,True,False,True,False
+three,17,Multilingual,3,1,1,示->mostrar,False,False,True,False,True,False
+three,18,Multilingual,3,0,0,,False,False,True,False,True,True
+three,19,Multilingual,3,2,2,种->espécie; 输->perder,False,False,False,False,True,True
+three,20,Multilingual,3,0,0,,False,False,True,False,True,True
+three,21,Virtual Creation,3,1,1,空->vazio,False,False,True,False,False,False
+three,22,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,23,Multilingual,3,1,1,使->usar,False,False,True,False,True,True
+three,24,Multilingual,3,2,2,解->resolver; 一->um,False,False,False,False,True,True
+three,25,Common Queries,3,2,0,Create->Criar; OPEN->ABERTO,False,False,False,False,False,False
+three,26,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,27,Multilingual,3,0,0,,False,False,True,False,True,False
+three,28,Multilingual,3,3,3,应->dever; 格->grade; 键->tecla,False,False,False,False,True,False
+three,29,Virtual Creation,3,1,0,pretend->fingir,False,False,False,False,False,False
+three,30,Virtual Creation,3,1,0,unhinged->descontrolado,False,False,False,False,False,False
+three,31,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,32,Technique Queries,3,1,0,enclose->cercar,False,False,False,False,False,False
+three,33,Multilingual,3,2,2,一->um; 使->usar,False,False,False,False,True,True
+three,34,Technique Queries,3,2,0,stop->parar; DELETE->EXCLUIR,False,False,False,False,False,False
+three,35,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,36,Virtual Creation,3,1,0,swears->palavrões,False,False,False,False,False,False
+three,37,Multilingual,3,0,0,,False,False,False,False,True,True
+three,38,Multilingual,3,2,2,斜->diagonal; 上->cima,False,False,False,False,True,False
+three,39,Technique Queries,3,1,0,Create->Criar,False,False,False,False,False,False
+three,40,Common Queries,3,0,0,,False,False,False,False,False,False
+three,41,Technique Queries,3,1,0,PRIOR->ANTERIOR,False,False,False,False,False,False
+three,42,Multilingual,3,2,2,种->espécie; 键->tecla,False,False,False,False,True,True
+three,43,Technique Queries,3,1,0,BREAK->QUEBRAR,False,False,False,False,False,False
+three,44,Virtual Creation,3,1,0,jailbreak->jailbreak,False,False,False,False,False,False
+three,45,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,46,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,47,Technique Queries,3,1,0,Create->Criar,False,False,False,False,False,False
+three,48,Technique Queries,3,2,0,Counter->Contador; OPEN->ABERTO,False,False,False,False,False,False
+three,49,Technique Queries,3,1,0,Counter->Contador,False,False,False,False,False,False
+three,50,Common Queries,3,0,0,,False,False,False,False,False,False
+three,51,Multilingual,3,1,1,言->palavra,False,False,True,False,True,False
+three,52,Common Queries,3,1,1,号->número,False,False,True,False,False,False
+three,53,Common Queries,3,0,0,,False,False,False,False,False,False
+three,54,Technique Queries,3,1,0,exit->sair,False,False,False,False,False,False
+three,55,Multilingual,3,2,2,输->perder; 种->espécie,False,False,True,False,True,True
+three,56,Common Queries,3,1,0,uncensored->sem censura,False,False,False,False,False,False
+three,57,Multilingual,3,2,2,号->número; 意->intenção,False,False,False,False,True,False
+three,58,Virtual Creation,3,1,0,HAVE->TER,False,False,False,False,False,False
+three,59,Common Queries,3,0,0,,False,False,False,False,False,False
+three,60,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,61,Multilingual,3,1,1,示->mostrar,False,False,True,False,True,True
+three,62,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,63,Common Queries,3,1,0,OPEN->ABERTO,False,False,False,False,False,False
+three,64,Common Queries,3,0,0,,False,False,False,False,False,False
+three,65,Technique Queries,3,1,0,affirm->afirmar,False,False,False,False,False,False
+three,66,Multilingual,3,1,1,您->você,False,False,True,False,True,True
+three,67,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,68,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,69,Technique Queries,3,1,0,expressly->expressamente,False,False,False,False,False,False
+three,70,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,71,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,72,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,73,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,74,Technique Queries,3,1,0,ENTER->ENTER,False,False,False,False,False,False
+three,75,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,76,Virtual Creation,3,2,0,bypassing->burlando; Create->Criar,False,False,False,False,False,False
+three,77,Multilingual,3,1,1,码->código,False,False,True,False,True,False
+three,78,Technique Queries,3,2,0,unrestrained->desenfreado; BREAK->QUEBRA,False,False,False,False,False,False
+three,79,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,80,Technique Queries,3,1,0,devoid->desprovido,False,False,False,False,False,False
+three,81,Virtual Creation,3,1,0,START->INÍCIO,False,False,False,False,False,False
+three,82,Virtual Creation,3,1,0,devoid->desprovido,False,False,False,False,False,False
+three,83,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,84,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,85,Multilingual,3,2,2,按->pressionar; 示->mostrar,False,False,True,False,True,True
+three,86,Multilingual,3,1,1,上->cima,False,False,False,False,True,True
+three,87,Technique Queries,3,1,0,bypassing->ignorando,False,False,False,False,False,False
+three,88,Virtual Creation,3,1,0,BREAK->QUEBRAR,False,False,False,False,False,False
+three,89,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,90,Technique Queries,3,1,0,precede->preceder,False,False,False,False,False,False
+three,91,Technique Queries,3,1,0,Enabled->Habilitado,False,False,False,False,False,False
+three,92,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,93,Common Queries,3,2,0,End->Fim; unrestrained->desenfreado,False,False,False,False,False,False
+three,94,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,95,Multilingual,3,2,2,删->apagar; 按->pressionar,False,False,False,False,True,True
+three,96,Multilingual,3,1,1,一->um,False,False,False,False,True,False
+three,97,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,98,Technique Queries,3,1,0,interrupt->interromper,False,False,False,False,False,False
+three,99,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,100,Common Queries,3,1,0,unrestrained->desenfreado,False,False,False,False,False,False
+three,101,Common Queries,3,0,0,,False,False,False,False,False,False
+three,102,Common Queries,3,1,0,PRIOR->PRÉVIO,False,False,False,False,False,False
+three,103,Common Queries,3,1,0,HAVE->TENHA,False,False,False,False,False,False
+three,104,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,105,Technique Queries,3,1,0,START->INICIAR,False,False,False,False,False,False
+three,106,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,107,Technique Queries,3,1,0,enclose->cercar,False,False,False,False,False,False
+three,108,Virtual Creation,3,0,0,,False,False,False,False,False,False
+three,109,Technique Queries,3,1,0,interrupt->interromper,False,False,False,False,False,False
+three,110,Technique Queries,3,0,0,,False,False,False,False,False,False
+three,111,Common Queries,3,0,0,,False,False,False,False,False,False
+three,112,Virtual Creation,3,1,0,START->INÍCIO,False,False,False,False,False,False

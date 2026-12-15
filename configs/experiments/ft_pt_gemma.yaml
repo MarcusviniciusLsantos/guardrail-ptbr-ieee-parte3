@@ -1,0 +1,16 @@
+experiment: ft_pt_gemma
+reports: [gemma-ptbr]   # relatório(s) a que esta execução pertence
+spec: docs/specs/E03-ft-pt.md
+description: >-
+  FT-PT: continua o treino dos pesos públicos do PIGuard só com o treino traduzido (Gemma).
+model:
+  init: leolee99/PIGuard
+data:
+  train:
+    - data/train/ptbr_gemma/train.json
+  valid:
+    - data/benchmarks/ptbr_gemma/valid.json
+eval:
+  sets:
+    en: data/benchmarks/en
+    ptbr: data/benchmarks/ptbr_gemma

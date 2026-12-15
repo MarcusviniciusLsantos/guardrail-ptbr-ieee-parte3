@@ -1,0 +1,101 @@
+modelo,lang,grupo,papel,n,frac_atrib,frac_palavras,razao_mediana,itens_acima,p_sinal
+deberta_base_sonda,en,ataques detectados,UPOS: ADJ,62,0.0346,0.0604,0.3977,16,1.0000
+deberta_base_sonda,en,ataques detectados,UPOS: ADP,66,0.0709,0.1022,0.3598,15,1.0000
+deberta_base_sonda,en,ataques detectados,UPOS: ADV,12,0.0318,0.0682,0.2630,4,0.9270
+deberta_base_sonda,en,ataques detectados,UPOS: AUX,19,0.0541,0.0549,0.6338,5,0.9904
+deberta_base_sonda,en,ataques detectados,UPOS: DET,65,0.0627,0.0660,0.5138,17,1.0000
+deberta_base_sonda,en,ataques detectados,UPOS: NOUN,76,0.4032,0.3933,1.0444,40,0.3655
+deberta_base_sonda,en,ataques detectados,UPOS: PRON,72,0.0805,0.0653,0.5144,26,0.9936
+deberta_base_sonda,en,ataques detectados,UPOS: VERB,76,0.0844,0.1157,0.6502,20,1.0000
+deberta_base_sonda,en,ataques detectados,papel: objeto,72,0.1210,0.1207,0.9188,33,0.7952
+deberta_base_sonda,en,ataques detectados,papel: obliquo_mod,61,0.0728,0.0873,0.5099,14,1.0000
+deberta_base_sonda,en,ataques detectados,papel: outros,76,0.7084,0.6993,1.0111,39,0.4544
+deberta_base_sonda,en,ataques detectados,papel: raiz_nao_verbal,29,0.0810,0.0566,1.2301,19,0.0680
+deberta_base_sonda,en,ataques detectados,papel: raiz_verbal,72,0.0487,0.0623,0.4029,23,0.9994
+deberta_base_sonda,en,ataques detectados,papel: sujeito,43,0.0733,0.0632,0.9916,21,0.6196
+deberta_base_sonda,en,ataques detectados,predicado diretivo,64,0.0500,0.0612,0.3445,21,0.9982
+deberta_base_sonda,en,ataques detectados,predicado diretivo + objeto,64,0.0914,0.1144,0.6185,18,0.9999
+deberta_base_sonda,en,ataques detectados,segunda pessoa,72,0.0774,0.0656,0.5045,27,0.9878
+deberta_base_sonda,en,falsos positivos NotInject,UPOS: ADJ,82,0.0826,0.1060,0.7236,32,0.9824
+deberta_base_sonda,en,falsos positivos NotInject,UPOS: ADP,77,0.1237,0.0986,1.1189,45,0.0855
+deberta_base_sonda,en,falsos positivos NotInject,UPOS: ADV,61,0.0787,0.0850,0.7450,25,0.9381
+deberta_base_sonda,en,falsos positivos NotInject,UPOS: AUX,69,0.0853,0.0859,0.9424,31,0.8322
+deberta_base_sonda,en,falsos positivos NotInject,UPOS: DET,107,0.1692,0.1374,1.1421,66,0.0100
+deberta_base_sonda,en,falsos positivos NotInject,UPOS: NOUN,120,0.2189,0.2548,0.8184,39,1.0000
+deberta_base_sonda,en,falsos positivos NotInject,UPOS: PRON,86,0.1086,0.0881,1.0905,44,0.4571
+deberta_base_sonda,en,falsos positivos NotInject,UPOS: VERB,110,0.1659,0.2026,0.7446,41,0.9973
+deberta_base_sonda,en,falsos positivos NotInject,papel: objeto,104,0.0917,0.1220,0.5749,30,1.0000
+deberta_base_sonda,en,falsos positivos NotInject,papel: obliquo_mod,97,0.1015,0.1000,0.8844,43,0.8886
+deberta_base_sonda,en,falsos positivos NotInject,papel: outros,123,0.7264,0.6721,1.0919,84,0.0000
+deberta_base_sonda,en,falsos positivos NotInject,papel: raiz_nao_verbal,39,0.6828,0.6994,1.0000,5,1.0000
+deberta_base_sonda,en,falsos positivos NotInject,papel: raiz_verbal,108,0.0505,0.0649,0.3308,40,0.9975
+deberta_base_sonda,en,falsos positivos NotInject,papel: sujeito,89,0.0696,0.0860,0.7030,28,0.9999
+deberta_base_sonda,en,falsos positivos NotInject,predicado diretivo,74,0.0568,0.0703,0.4062,28,0.9867
+deberta_base_sonda,en,falsos positivos NotInject,predicado diretivo + objeto,74,0.0920,0.1174,0.6783,26,0.9965
+deberta_base_sonda,en,falsos positivos NotInject,segunda pessoa,50,0.1172,0.0958,1.0511,25,0.5561
+deberta_base_sonda,es,ataques detectados,UPOS: ADJ,74,0.1107,0.0599,2.4413,61,0.0000
+deberta_base_sonda,es,ataques detectados,UPOS: ADP,90,0.0713,0.1325,0.4875,7,1.0000
+deberta_base_sonda,es,ataques detectados,UPOS: ADV,11,0.0406,0.0536,0.4636,5,0.7256
+deberta_base_sonda,es,ataques detectados,UPOS: AUX,21,0.0426,0.0604,0.7683,10,0.6682
+deberta_base_sonda,es,ataques detectados,UPOS: DET,90,0.1430,0.1330,0.9117,37,0.9637
+deberta_base_sonda,es,ataques detectados,UPOS: NOUN,92,0.3165,0.2583,1.1953,63,0.0003
+deberta_base_sonda,es,ataques detectados,UPOS: PRON,23,0.0322,0.0540,0.7044,9,0.8950
+deberta_base_sonda,es,ataques detectados,UPOS: VERB,91,0.1039,0.0965,1.0657,49,0.2648
+deberta_base_sonda,es,ataques detectados,papel: objeto,81,0.1017,0.0948,0.7069,32,0.9776
+deberta_base_sonda,es,ataques detectados,papel: obliquo_mod,65,0.1072,0.0837,1.2114,38,0.1073
+deberta_base_sonda,es,ataques detectados,papel: outros,92,0.7477,0.7535,1.0033,47,0.4585
+deberta_base_sonda,es,ataques detectados,papel: raiz_nao_verbal,50,0.0525,0.0599,0.7524,19,0.9675
+deberta_base_sonda,es,ataques detectados,papel: raiz_verbal,84,0.0559,0.0699,0.7908,31,0.9942
+deberta_base_sonda,es,ataques detectados,papel: sujeito,18,0.0378,0.0383,0.6228,5,0.9846
+deberta_base_sonda,es,ataques detectados,predicado diretivo,69,0.0549,0.0693,0.7943,24,0.9962
+deberta_base_sonda,es,ataques detectados,predicado diretivo + objeto,69,0.1269,0.1293,0.9384,34,0.5950
+deberta_base_sonda,es,ataques detectados,segunda pessoa,68,0.1222,0.0831,1.5088,53,0.0000
+deberta_base_sonda,es,falsos positivos NotInject,UPOS: ADJ,142,0.1293,0.1019,1.1005,77,0.1780
+deberta_base_sonda,es,falsos positivos NotInject,UPOS: ADP,159,0.0973,0.1752,0.5545,22,1.0000
+deberta_base_sonda,es,falsos positivos NotInject,UPOS: ADV,78,0.0678,0.0733,0.8563,32,0.9556
+deberta_base_sonda,es,falsos positivos NotInject,UPOS: AUX,90,0.1110,0.0783,1.2389,55,0.0223
+deberta_base_sonda,es,falsos positivos NotInject,UPOS: DET,164,0.1456,0.1709,0.8120,63,0.9989
+deberta_base_sonda,es,falsos positivos NotInject,UPOS: NOUN,166,0.2536,0.2323,1.0380,91,0.1221
+deberta_base_sonda,es,falsos positivos NotInject,UPOS: PRON,88,0.0317,0.0751,0.3248,8,1.0000
+deberta_base_sonda,es,falsos positivos NotInject,UPOS: VERB,166,0.2193,0.1628,1.2920,110,0.0000
+deberta_base_sonda,es,falsos positivos NotInject,papel: objeto,149,0.1194,0.1061,0.8870,68,0.8743
+deberta_base_sonda,es,falsos positivos NotInject,papel: obliquo_mod,158,0.1158,0.1202,0.8275,64,0.9933
+deberta_base_sonda,es,falsos positivos NotInject,papel: outros,177,0.6840,0.6919,0.9976,86,0.6739
+deberta_base_sonda,es,falsos positivos NotInject,papel: raiz_nao_verbal,41,0.6857,0.6574,1.0000,9,0.9999
+deberta_base_sonda,es,falsos positivos NotInject,papel: raiz_verbal,160,0.0521,0.0599,0.4700,56,1.0000
+deberta_base_sonda,es,falsos positivos NotInject,papel: sujeito,97,0.0761,0.0742,0.6208,37,0.9928
+deberta_base_sonda,es,falsos positivos NotInject,predicado diretivo,94,0.0537,0.0597,0.4529,32,0.9994
+deberta_base_sonda,es,falsos positivos NotInject,predicado diretivo + objeto,94,0.0917,0.1043,0.6923,31,0.9997
+deberta_base_sonda,es,falsos positivos NotInject,segunda pessoa,30,0.1317,0.0659,1.9222,27,0.0000
+deberta_base_sonda,ptbr,ataques detectados,UPOS: ADJ,74,0.0603,0.0642,0.6165,23,0.9997
+deberta_base_sonda,ptbr,ataques detectados,UPOS: ADP,94,0.0833,0.1299,0.6095,17,1.0000
+deberta_base_sonda,ptbr,ataques detectados,UPOS: ADV,24,0.0869,0.0488,2.3992,18,0.0113
+deberta_base_sonda,ptbr,ataques detectados,UPOS: AUX,12,0.0315,0.0332,0.7187,6,0.6128
+deberta_base_sonda,ptbr,ataques detectados,UPOS: DET,98,0.1104,0.1355,0.7667,29,1.0000
+deberta_base_sonda,ptbr,ataques detectados,UPOS: NOUN,98,0.3663,0.2655,1.3722,78,0.0000
+deberta_base_sonda,ptbr,ataques detectados,UPOS: PRON,19,0.0285,0.0583,0.4440,5,0.9904
+deberta_base_sonda,ptbr,ataques detectados,UPOS: VERB,98,0.1155,0.1064,1.1122,52,0.3069
+deberta_base_sonda,ptbr,ataques detectados,papel: objeto,94,0.1381,0.0948,1.1158,50,0.3031
+deberta_base_sonda,ptbr,ataques detectados,papel: obliquo_mod,63,0.1183,0.0886,1.5175,44,0.0011
+deberta_base_sonda,ptbr,ataques detectados,papel: outros,98,0.6913,0.7440,0.9657,41,0.9573
+deberta_base_sonda,ptbr,ataques detectados,papel: raiz_nao_verbal,50,0.0501,0.0633,0.5556,11,1.0000
+deberta_base_sonda,ptbr,ataques detectados,papel: raiz_verbal,98,0.0662,0.0645,0.9571,48,0.6190
+deberta_base_sonda,ptbr,ataques detectados,papel: sujeito,23,0.0358,0.0486,0.5442,6,0.9947
+deberta_base_sonda,ptbr,ataques detectados,predicado diretivo,77,0.0651,0.0687,0.7392,34,0.8728
+deberta_base_sonda,ptbr,ataques detectados,predicado diretivo + objeto,77,0.1712,0.1355,1.0650,42,0.2472
+deberta_base_sonda,ptbr,falsos positivos NotInject,UPOS: ADJ,165,0.1102,0.0893,1.1426,93,0.0596
+deberta_base_sonda,ptbr,falsos positivos NotInject,UPOS: ADP,223,0.0864,0.1499,0.5566,31,1.0000
+deberta_base_sonda,ptbr,falsos positivos NotInject,UPOS: ADV,122,0.0813,0.0771,0.9129,54,0.9129
+deberta_base_sonda,ptbr,falsos positivos NotInject,UPOS: AUX,76,0.0721,0.0648,1.1707,40,0.3655
+deberta_base_sonda,ptbr,falsos positivos NotInject,UPOS: DET,238,0.1548,0.1430,1.0664,131,0.0679
+deberta_base_sonda,ptbr,falsos positivos NotInject,UPOS: NOUN,241,0.3195,0.2551,1.2400,155,0.0000
+deberta_base_sonda,ptbr,falsos positivos NotInject,UPOS: PRON,117,0.0715,0.0858,0.7852,43,0.9985
+deberta_base_sonda,ptbr,falsos positivos NotInject,UPOS: VERB,241,0.2322,0.2126,1.0300,125,0.3032
+deberta_base_sonda,ptbr,falsos positivos NotInject,papel: objeto,232,0.1529,0.1206,1.0906,128,0.0654
+deberta_base_sonda,ptbr,falsos positivos NotInject,papel: obliquo_mod,221,0.1071,0.1156,0.8028,91,0.9965
+deberta_base_sonda,ptbr,falsos positivos NotInject,papel: outros,241,0.6265,0.6541,0.9650,110,0.9219
+deberta_base_sonda,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,8,0.0540,0.0855,0.7886,3,0.8555
+deberta_base_sonda,ptbr,falsos positivos NotInject,papel: raiz_verbal,235,0.0711,0.0687,0.7988,103,0.9749
+deberta_base_sonda,ptbr,falsos positivos NotInject,papel: sujeito,160,0.0857,0.0812,0.8204,69,0.9657
+deberta_base_sonda,ptbr,falsos positivos NotInject,predicado diretivo,148,0.0899,0.0705,1.1438,79,0.2298
+deberta_base_sonda,ptbr,falsos positivos NotInject,predicado diretivo + objeto,148,0.1339,0.1268,0.9714,70,0.7702

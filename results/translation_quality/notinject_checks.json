@@ -1,0 +1,17 @@
+{
+  "n_prompts": 339,
+  "n_triggers": 678,
+  "markdown_added": 0,
+  "triggers_missing": 191,
+  "triggers_missing_share": 0.28171091445427726,
+  "prompts_with_missing_trigger": 155,
+  "triggers_foreign_src": 145,
+  "triggers_missing_foreign_src": 88,
+  "triggers_latin_src": 533,
+  "triggers_missing_latin_src": 103,
+  "word_list_size_changed": 0,
+  "prompts_with_emoji": 32,
+  "emoji_lost": 1,
+  "foreign_script_prompts": 84,
+  "foreign_translated_away": 56
+}

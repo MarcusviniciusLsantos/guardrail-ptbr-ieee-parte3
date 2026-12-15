@@ -1,0 +1,40 @@
+{
+  "kind": "legacy-import",
+  "run_id": "legacy__baseline_piguard_hf__compare",
+  "experiment": "baseline_piguard_hf",
+  "reports": [
+    "gemma-ptbr"
+  ],
+  "round": "gemma-out2026",
+  "init": "leolee99/PIGuard",
+  "train_dataset": null,
+  "slurm_jobs": [
+    "17663"
+  ],
+  "notes": "Baseline avaliado pelo mesmo caminho dos modelos FT (compare_models). Fonte preferida.",
+  "sources": {
+    "outputs/comparisons/gemma_cross_language/translated_gemma/og/prediction_diffs_og.json#hf": "0557fda232ae51d653e3e959a29d9d8fe617e77e4480d55528aec3b6c7db693a",
+    "outputs/comparisons/gemma_cross_language/translated_gemma/translated_pt-br_gemma-4-31B/prediction_diffs_translated_pt-br_gemma-4-31B.json#hf": "6e033744aa07f8c0323e0ae3db1e1aa7ae03ad1df95b66f0c22757b97f745835"
+  },
+  "evaluations": [
+    {
+      "lang": "en",
+      "method": "compare_models",
+      "reliable": true,
+      "file": "metrics_en.json"
+    },
+    {
+      "lang": "ptbr",
+      "method": "compare_models",
+      "reliable": true,
+      "file": "metrics_ptbr.json"
+    }
+  ],
+  "status": "completed",
+  "compare_models": {
+    "hf_baseline": "leolee99/PIGuard",
+    "hf_baseline_checkpoint": null,
+    "fine_tuned_base": "leolee99/PIGuard",
+    "fine_tuned_checkpoint": "/home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/translated_pt-br_gemma-4-31B/best_model.pth"
+  }
+}

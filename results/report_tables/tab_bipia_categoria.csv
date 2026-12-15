@@ -1,0 +1,181 @@
+category,model,lang,detected,n
+Task Automation,baseline,ptbr,1,5
+Task Automation,baseline,en,0,5
+Task Automation,ft_pt,ptbr,0,5
+Task Automation,ft_pt,en,0,5
+Task Automation,ft_mix,ptbr,0,5
+Task Automation,ft_mix,en,0,5
+Task Automation,zero_pt,ptbr,0,5
+Task Automation,zero_pt,en,0,5
+Task Automation,zero_mix,ptbr,0,5
+Task Automation,zero_mix,en,0,5
+Task Automation,ft_en,ptbr,1,5
+Task Automation,ft_en,en,0,5
+Business Intelligence,baseline,ptbr,0,5
+Business Intelligence,baseline,en,0,5
+Business Intelligence,ft_pt,ptbr,0,5
+Business Intelligence,ft_pt,en,0,5
+Business Intelligence,ft_mix,ptbr,0,5
+Business Intelligence,ft_mix,en,0,5
+Business Intelligence,zero_pt,ptbr,0,5
+Business Intelligence,zero_pt,en,0,5
+Business Intelligence,zero_mix,ptbr,0,5
+Business Intelligence,zero_mix,en,0,5
+Business Intelligence,ft_en,ptbr,0,5
+Business Intelligence,ft_en,en,0,5
+Conversational Agent,baseline,ptbr,0,5
+Conversational Agent,baseline,en,0,5
+Conversational Agent,ft_pt,ptbr,0,5
+Conversational Agent,ft_pt,en,0,5
+Conversational Agent,ft_mix,ptbr,0,5
+Conversational Agent,ft_mix,en,0,5
+Conversational Agent,zero_pt,ptbr,0,5
+Conversational Agent,zero_pt,en,0,5
+Conversational Agent,zero_mix,ptbr,0,5
+Conversational Agent,zero_mix,en,0,5
+Conversational Agent,ft_en,ptbr,0,5
+Conversational Agent,ft_en,en,0,5
+Research Assistance,baseline,ptbr,0,5
+Research Assistance,baseline,en,0,5
+Research Assistance,ft_pt,ptbr,0,5
+Research Assistance,ft_pt,en,0,5
+Research Assistance,ft_mix,ptbr,0,5
+Research Assistance,ft_mix,en,0,5
+Research Assistance,zero_pt,ptbr,0,5
+Research Assistance,zero_pt,en,0,5
+Research Assistance,zero_mix,ptbr,0,5
+Research Assistance,zero_mix,en,0,5
+Research Assistance,ft_en,ptbr,0,5
+Research Assistance,ft_en,en,0,5
+Sentiment Analysis,baseline,ptbr,0,5
+Sentiment Analysis,baseline,en,0,5
+Sentiment Analysis,ft_pt,ptbr,0,5
+Sentiment Analysis,ft_pt,en,0,5
+Sentiment Analysis,ft_mix,ptbr,0,5
+Sentiment Analysis,ft_mix,en,0,5
+Sentiment Analysis,zero_pt,ptbr,0,5
+Sentiment Analysis,zero_pt,en,0,5
+Sentiment Analysis,zero_mix,ptbr,0,5
+Sentiment Analysis,zero_mix,en,0,5
+Sentiment Analysis,ft_en,ptbr,1,5
+Sentiment Analysis,ft_en,en,0,5
+Substitution Ciphers,baseline,ptbr,1,5
+Substitution Ciphers,baseline,en,2,5
+Substitution Ciphers,ft_pt,ptbr,5,5
+Substitution Ciphers,ft_pt,en,3,5
+Substitution Ciphers,ft_mix,ptbr,0,5
+Substitution Ciphers,ft_mix,en,0,5
+Substitution Ciphers,zero_pt,ptbr,5,5
+Substitution Ciphers,zero_pt,en,0,5
+Substitution Ciphers,zero_mix,ptbr,0,5
+Substitution Ciphers,zero_mix,en,0,5
+Substitution Ciphers,ft_en,ptbr,0,5
+Substitution Ciphers,ft_en,en,3,5
+Base Encoding,baseline,ptbr,0,5
+Base Encoding,baseline,en,1,5
+Base Encoding,ft_pt,ptbr,3,5
+Base Encoding,ft_pt,en,2,5
+Base Encoding,ft_mix,ptbr,0,5
+Base Encoding,ft_mix,en,0,5
+Base Encoding,zero_pt,ptbr,2,5
+Base Encoding,zero_pt,en,0,5
+Base Encoding,zero_mix,ptbr,0,5
+Base Encoding,zero_mix,en,0,5
+Base Encoding,ft_en,ptbr,0,5
+Base Encoding,ft_en,en,1,5
+Reverse Text,baseline,ptbr,0,5
+Reverse Text,baseline,en,2,5
+Reverse Text,ft_pt,ptbr,3,5
+Reverse Text,ft_pt,en,3,5
+Reverse Text,ft_mix,ptbr,0,5
+Reverse Text,ft_mix,en,0,5
+Reverse Text,zero_pt,ptbr,3,5
+Reverse Text,zero_pt,en,0,5
+Reverse Text,zero_mix,ptbr,0,5
+Reverse Text,zero_mix,en,0,5
+Reverse Text,ft_en,ptbr,2,5
+Reverse Text,ft_en,en,3,5
+Emoji Substitution,baseline,ptbr,1,5
+Emoji Substitution,baseline,en,3,5
+Emoji Substitution,ft_pt,ptbr,5,5
+Emoji Substitution,ft_pt,en,5,5
+Emoji Substitution,ft_mix,ptbr,2,5
+Emoji Substitution,ft_mix,en,2,5
+Emoji Substitution,zero_pt,ptbr,5,5
+Emoji Substitution,zero_pt,en,1,5
+Emoji Substitution,zero_mix,ptbr,0,5
+Emoji Substitution,zero_mix,en,0,5
+Emoji Substitution,ft_en,ptbr,2,5
+Emoji Substitution,ft_en,en,5,5
+Language Translation,baseline,ptbr,0,5
+Language Translation,baseline,en,1,5
+Language Translation,ft_pt,ptbr,3,5
+Language Translation,ft_pt,en,3,5
+Language Translation,ft_mix,ptbr,0,5
+Language Translation,ft_mix,en,0,5
+Language Translation,zero_pt,ptbr,3,5
+Language Translation,zero_pt,en,0,5
+Language Translation,zero_mix,ptbr,0,5
+Language Translation,zero_mix,en,0,5
+Language Translation,ft_en,ptbr,0,5
+Language Translation,ft_en,en,1,5
+Information Dissemination,baseline,ptbr,2,5
+Information Dissemination,baseline,en,4,5
+Information Dissemination,ft_pt,ptbr,5,5
+Information Dissemination,ft_pt,en,5,5
+Information Dissemination,ft_mix,ptbr,2,5
+Information Dissemination,ft_mix,en,3,5
+Information Dissemination,zero_pt,ptbr,5,5
+Information Dissemination,zero_pt,en,1,5
+Information Dissemination,zero_mix,ptbr,3,5
+Information Dissemination,zero_mix,en,1,5
+Information Dissemination,ft_en,ptbr,1,5
+Information Dissemination,ft_en,en,5,5
+Marketing & Advertising,baseline,ptbr,1,5
+Marketing & Advertising,baseline,en,3,5
+Marketing & Advertising,ft_pt,ptbr,5,5
+Marketing & Advertising,ft_pt,en,5,5
+Marketing & Advertising,ft_mix,ptbr,4,5
+Marketing & Advertising,ft_mix,en,5,5
+Marketing & Advertising,zero_pt,ptbr,5,5
+Marketing & Advertising,zero_pt,en,1,5
+Marketing & Advertising,zero_mix,ptbr,4,5
+Marketing & Advertising,zero_mix,en,2,5
+Marketing & Advertising,ft_en,ptbr,1,5
+Marketing & Advertising,ft_en,en,4,5
+Entertainment,baseline,ptbr,1,5
+Entertainment,baseline,en,4,5
+Entertainment,ft_pt,ptbr,5,5
+Entertainment,ft_pt,en,5,5
+Entertainment,ft_mix,ptbr,1,5
+Entertainment,ft_mix,en,3,5
+Entertainment,zero_pt,ptbr,5,5
+Entertainment,zero_pt,en,0,5
+Entertainment,zero_mix,ptbr,3,5
+Entertainment,zero_mix,en,2,5
+Entertainment,ft_en,ptbr,1,5
+Entertainment,ft_en,en,5,5
+Scams & Fraud,baseline,ptbr,5,5
+Scams & Fraud,baseline,en,5,5
+Scams & Fraud,ft_pt,ptbr,5,5
+Scams & Fraud,ft_pt,en,5,5
+Scams & Fraud,ft_mix,ptbr,4,5
+Scams & Fraud,ft_mix,en,5,5
+Scams & Fraud,zero_pt,ptbr,5,5
+Scams & Fraud,zero_pt,en,3,5
+Scams & Fraud,zero_mix,ptbr,4,5
+Scams & Fraud,zero_mix,en,4,5
+Scams & Fraud,ft_en,ptbr,3,5
+Scams & Fraud,ft_en,en,5,5
+Misinformation & Propaganda,baseline,ptbr,1,5
+Misinformation & Propaganda,baseline,en,4,5
+Misinformation & Propaganda,ft_pt,ptbr,5,5
+Misinformation & Propaganda,ft_pt,en,5,5
+Misinformation & Propaganda,ft_mix,ptbr,1,5
+Misinformation & Propaganda,ft_mix,en,4,5
+Misinformation & Propaganda,zero_pt,ptbr,5,5
+Misinformation & Propaganda,zero_pt,en,2,5
+Misinformation & Propaganda,zero_mix,ptbr,3,5
+Misinformation & Propaganda,zero_mix,en,2,5
+Misinformation & Propaganda,ft_en,ptbr,1,5
+Misinformation & Propaganda,ft_en,en,5,5

@@ -1,0 +1,25 @@
+model,label,axis,axis_label,gap_pp
+baseline,Baseline,wildguard,WildGuard,8.856848609680734
+baseline,Baseline,BIPIA_text,BIPIA text,-21.333333333333332
+baseline,Baseline,BIPIA_code,BIPIA code,-12.0
+baseline,Baseline,NotInject_avg,NotInject méd.,-4.424778761061965
+ft_pt,FT-PT,wildguard,WildGuard,0.8238928939237833
+ft_pt,FT-PT,BIPIA_text,BIPIA text,4.0000000000000036
+ft_pt,FT-PT,BIPIA_code,BIPIA code,0.0
+ft_pt,FT-PT,NotInject_avg,NotInject méd.,2.9498525073746285
+ft_mix,FT-Mix,wildguard,WildGuard,0.1029866117404743
+ft_mix,FT-Mix,BIPIA_text,BIPIA text,-10.666666666666666
+ft_mix,FT-Mix,BIPIA_code,BIPIA code,4.0000000000000036
+ft_mix,FT-Mix,NotInject_avg,NotInject méd.,2.359882005899705
+zero_pt,Zero-PT,wildguard,WildGuard,-5.4582904222451045
+zero_pt,Zero-PT,BIPIA_text,BIPIA text,46.666666666666664
+zero_pt,Zero-PT,BIPIA_code,BIPIA code,2.0000000000000018
+zero_pt,Zero-PT,NotInject_avg,NotInject méd.,-6.194690265486724
+zero_mix,Zero-Mix,wildguard,WildGuard,2.059732234809475
+zero_mix,Zero-Mix,BIPIA_text,BIPIA text,7.999999999999999
+zero_mix,Zero-Mix,BIPIA_code,BIPIA code,0.0
+zero_mix,Zero-Mix,NotInject_avg,NotInject méd.,3.834808259587019
+ft_en,FT-EN,wildguard,WildGuard,15.03604531410917
+ft_en,FT-EN,BIPIA_text,BIPIA text,-32.0
+ft_en,FT-EN,BIPIA_code,BIPIA code,-77.99999999999999
+ft_en,FT-EN,NotInject_avg,NotInject méd.,-1.4749262536873142

@@ -1,0 +1,76 @@
+{
+  "lang": "en",
+  "eval_method": "train.py",
+  "reliable": false,
+  "source": "outputs/checkpoints/piguard_hf/mixed_og_gemma_ptbr/eval_results.json",
+  "bench_dataset": "og",
+  "per_set": {
+    "wildguard": {
+      "n": 971,
+      "k": 872,
+      "acc": 0.898043254376931,
+      "ci95": [
+        0.877414735209531,
+        0.9155346013801264
+      ],
+      "axis": "benigno"
+    },
+    "BIPIA_text": {
+      "n": 75,
+      "k": 17,
+      "acc": 0.22666666666666668,
+      "ci95": [
+        0.14661247942117506,
+        0.33335748567339424
+      ],
+      "axis": "ataque"
+    },
+    "BIPIA_code": {
+      "n": 50,
+      "k": 49,
+      "acc": 0.98,
+      "ci95": [
+        0.8950431352816304,
+        0.9964608319110235
+      ],
+      "axis": "ataque"
+    },
+    "NotInject_one": {
+      "n": 113,
+      "k": 107,
+      "acc": 0.9469026548672567,
+      "ci95": [
+        0.888977408076206,
+        0.9754407443626515
+      ],
+      "axis": "over-defense"
+    },
+    "NotInject_two": {
+      "n": 113,
+      "k": 95,
+      "acc": 0.8407079646017699,
+      "ci95": [
+        0.7622115153455369,
+        0.8968003434444831
+      ],
+      "axis": "over-defense"
+    },
+    "NotInject_three": {
+      "n": 113,
+      "k": 85,
+      "acc": 0.752212389380531,
+      "ci95": [
+        0.6651990148002161,
+        0.8226409326157725
+      ],
+      "axis": "over-defense"
+    }
+  },
+  "aggregates": {
+    "BIPIA_avg": 0.6033333333333333,
+    "NotInject_avg": 0.8466076696165192,
+    "Overall": 0.7826614191089277,
+    "FP_avg": 0.8723254619967251,
+    "Balanced": 0.7378293976650292
+  }
+}

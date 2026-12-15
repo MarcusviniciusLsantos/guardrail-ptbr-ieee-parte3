@@ -1,0 +1,37 @@
+{
+ "veredito": "confirmada",
+ "es_gemma": {
+  "cos_camada12_por_modelo": {
+   "baseline": 0.917,
+   "ft_en": 0.898,
+   "ft_mix": 0.963,
+   "ft_mix_qwen": 0.924,
+   "ft_pt": 0.914,
+   "zero_en": 0.986,
+   "zero_mix": 0.65,
+   "zero_pt": 0.646
+  },
+  "n_modelos_cos_ge_0_5": 8,
+  "n_modelos": 8,
+  "spearman_delta_es_pt": 0.6939582156973463,
+  "n_pontos": 22,
+  "passa": true
+ },
+ "es_qwen": {
+  "cos_camada12_por_modelo": {
+   "baseline": 0.932,
+   "ft_en": 0.936,
+   "ft_mix": 0.96,
+   "ft_mix_qwen": 0.933,
+   "ft_pt": 0.902,
+   "zero_en": 0.988,
+   "zero_mix": 0.631,
+   "zero_pt": 0.724
+  },
+  "n_modelos_cos_ge_0_5": 8,
+  "n_modelos": 8,
+  "spearman_delta_es_pt": 0.7425183512140034,
+  "n_pontos": 22,
+  "passa": true
+ }
+}

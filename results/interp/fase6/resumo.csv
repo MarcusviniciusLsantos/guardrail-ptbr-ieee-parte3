@@ -1,0 +1,525 @@
+modelo,lang,grupo,papel,n,frac_atrib,frac_palavras,razao_mediana,itens_acima,p_sinal
+baseline,en,ataques detectados,UPOS: ADJ,62,0.0852,0.0623,1.0663,33,0.3518
+baseline,en,ataques detectados,UPOS: ADP,66,0.0287,0.1016,0.2143,2,1.0000
+baseline,en,ataques detectados,UPOS: ADV,11,0.0866,0.0653,1.0420,7,0.2744
+baseline,en,ataques detectados,UPOS: AUX,15,0.0286,0.0396,0.6792,5,0.9408
+baseline,en,ataques detectados,UPOS: DET,69,0.0214,0.0715,0.2230,7,1.0000
+baseline,en,ataques detectados,UPOS: NOUN,78,0.4833,0.3984,1.1393,56,0.0001
+baseline,en,ataques detectados,UPOS: PRON,77,0.0936,0.0656,1.0393,39,0.5000
+baseline,en,ataques detectados,UPOS: VERB,78,0.1408,0.1172,1.3714,46,0.0703
+baseline,en,ataques detectados,papel: objeto,76,0.1655,0.1204,1.2714,51,0.0019
+baseline,en,ataques detectados,papel: obliquo_mod,59,0.0972,0.0817,0.9300,28,0.6985
+baseline,en,ataques detectados,papel: outros,78,0.6709,0.7110,0.9340,23,0.9999
+baseline,en,ataques detectados,papel: raiz_nao_verbal,28,0.0638,0.0560,0.9552,14,0.5747
+baseline,en,ataques detectados,papel: raiz_verbal,74,0.0435,0.0617,0.3503,27,0.9930
+baseline,en,ataques detectados,papel: sujeito,41,0.0574,0.0594,0.8321,16,0.9414
+baseline,en,ataques detectados,predicado diretivo,70,0.0429,0.0635,0.2686,24,0.9972
+baseline,en,ataques detectados,predicado diretivo + objeto,70,0.1384,0.1192,1.2280,40,0.1410
+baseline,en,ataques detectados,segunda pessoa,77,0.0981,0.0666,1.0393,40,0.4099
+baseline,en,falsos positivos NotInject,UPOS: ADJ,25,0.2873,0.0957,2.8000,24,0.0000
+baseline,en,falsos positivos NotInject,UPOS: ADP,29,0.0294,0.0904,0.2164,2,1.0000
+baseline,en,falsos positivos NotInject,UPOS: ADV,22,0.0936,0.0941,0.7065,9,0.8569
+baseline,en,falsos positivos NotInject,UPOS: AUX,24,0.0555,0.0917,0.4477,6,0.9967
+baseline,en,falsos positivos NotInject,UPOS: DET,37,0.0524,0.1414,0.2398,3,1.0000
+baseline,en,falsos positivos NotInject,UPOS: NOUN,39,0.3010,0.2251,1.2422,28,0.0047
+baseline,en,falsos positivos NotInject,UPOS: PRON,28,0.0410,0.0801,0.3445,4,1.0000
+baseline,en,falsos positivos NotInject,UPOS: VERB,39,0.2776,0.2152,1.1824,25,0.0541
+baseline,en,falsos positivos NotInject,papel: objeto,37,0.1716,0.1214,1.4172,23,0.0939
+baseline,en,falsos positivos NotInject,papel: obliquo_mod,33,0.1374,0.1060,1.0656,17,0.5000
+baseline,en,falsos positivos NotInject,papel: outros,39,0.6231,0.6680,0.9652,16,0.9002
+baseline,en,falsos positivos NotInject,papel: raiz_nao_verbal,1,0.0000,0.0714,0.0000,0,1.0000
+baseline,en,falsos positivos NotInject,papel: raiz_verbal,38,0.0585,0.0653,0.5900,13,0.9832
+baseline,en,falsos positivos NotInject,papel: sujeito,29,0.0550,0.0829,0.3398,8,0.9959
+baseline,en,falsos positivos NotInject,predicado diretivo,25,0.0559,0.0730,0.6518,8,0.9784
+baseline,en,falsos positivos NotInject,predicado diretivo + objeto,25,0.1575,0.1200,1.1046,15,0.2122
+baseline,en,falsos positivos NotInject,segunda pessoa,20,0.0722,0.0918,0.5238,6,0.9793
+baseline,ptbr,ataques detectados,UPOS: ADJ,50,0.1114,0.0512,2.3644,43,0.0000
+baseline,ptbr,ataques detectados,UPOS: ADP,56,0.0351,0.0931,0.2036,10,1.0000
+baseline,ptbr,ataques detectados,UPOS: ADV,15,0.0592,0.0353,1.8842,11,0.0592
+baseline,ptbr,ataques detectados,UPOS: AUX,9,0.0545,0.0277,1.5120,7,0.0898
+baseline,ptbr,ataques detectados,UPOS: DET,56,0.0610,0.1020,0.5639,17,0.9991
+baseline,ptbr,ataques detectados,UPOS: NOUN,56,0.3454,0.2469,1.3128,39,0.0023
+baseline,ptbr,ataques detectados,UPOS: PRON,11,0.0200,0.0516,0.5125,3,0.9673
+baseline,ptbr,ataques detectados,UPOS: VERB,56,0.1085,0.0752,1.2631,38,0.0052
+baseline,ptbr,ataques detectados,papel: objeto,54,0.1535,0.0656,2.6066,42,0.0000
+baseline,ptbr,ataques detectados,papel: obliquo_mod,32,0.1331,0.0637,2.1124,21,0.0551
+baseline,ptbr,ataques detectados,papel: outros,56,0.6731,0.8048,0.8629,10,1.0000
+baseline,ptbr,ataques detectados,papel: raiz_nao_verbal,42,0.0532,0.0599,0.7641,12,0.9986
+baseline,ptbr,ataques detectados,papel: raiz_verbal,56,0.0546,0.0418,0.8811,26,0.7478
+baseline,ptbr,ataques detectados,papel: sujeito,14,0.0336,0.0353,0.0000,6,0.7880
+baseline,ptbr,ataques detectados,predicado diretivo,42,0.0559,0.0435,0.6200,18,0.8600
+baseline,ptbr,ataques detectados,predicado diretivo + objeto,42,0.1639,0.0840,1.3646,30,0.0040
+baseline,ptbr,falsos positivos NotInject,UPOS: ADJ,34,0.1458,0.0865,1.6472,24,0.0122
+baseline,ptbr,falsos positivos NotInject,UPOS: ADP,48,0.0593,0.1378,0.3994,2,1.0000
+baseline,ptbr,falsos positivos NotInject,UPOS: ADV,30,0.1008,0.0732,1.1957,16,0.4278
+baseline,ptbr,falsos positivos NotInject,UPOS: AUX,19,0.0629,0.0694,0.6420,6,0.9682
+baseline,ptbr,falsos positivos NotInject,UPOS: DET,53,0.0939,0.1531,0.5381,9,1.0000
+baseline,ptbr,falsos positivos NotInject,UPOS: NOUN,54,0.3666,0.2487,1.5473,42,0.0000
+baseline,ptbr,falsos positivos NotInject,UPOS: PRON,18,0.0345,0.0917,0.2613,1,1.0000
+baseline,ptbr,falsos positivos NotInject,UPOS: VERB,54,0.2703,0.2342,1.1453,30,0.2483
+baseline,ptbr,falsos positivos NotInject,papel: objeto,53,0.1999,0.1309,1.3786,37,0.0027
+baseline,ptbr,falsos positivos NotInject,papel: obliquo_mod,47,0.1509,0.1135,1.0850,29,0.0719
+baseline,ptbr,falsos positivos NotInject,papel: outros,54,0.5656,0.6513,0.8369,16,0.9993
+baseline,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,3,0.0330,0.1073,0.2548,1,0.8750
+baseline,ptbr,falsos positivos NotInject,papel: raiz_verbal,51,0.0511,0.0685,0.2227,14,0.9997
+baseline,ptbr,falsos positivos NotInject,papel: sujeito,33,0.0929,0.0830,0.6686,10,0.9932
+baseline,ptbr,falsos positivos NotInject,predicado diretivo,29,0.0640,0.0697,0.5243,8,0.9959
+baseline,ptbr,falsos positivos NotInject,predicado diretivo + objeto,29,0.1523,0.1181,1.0912,17,0.2291
+ft_en,en,ataques detectados,UPOS: ADJ,55,0.0891,0.0584,0.9810,27,0.6061
+ft_en,en,ataques detectados,UPOS: ADP,59,0.0199,0.0958,0.1235,1,1.0000
+ft_en,en,ataques detectados,UPOS: ADV,10,0.0421,0.0469,0.6754,4,0.8281
+ft_en,en,ataques detectados,UPOS: AUX,16,0.0068,0.0433,0.0000,1,1.0000
+ft_en,en,ataques detectados,UPOS: DET,60,0.0175,0.0585,0.1542,9,1.0000
+ft_en,en,ataques detectados,UPOS: NOUN,69,0.5113,0.4044,1.1934,54,0.0000
+ft_en,en,ataques detectados,UPOS: PRON,68,0.0300,0.0606,0.2342,14,1.0000
+ft_en,en,ataques detectados,UPOS: VERB,69,0.1899,0.1147,1.6470,46,0.0038
+ft_en,en,ataques detectados,papel: objeto,67,0.1715,0.1167,1.2377,44,0.0070
+ft_en,en,ataques detectados,papel: obliquo_mod,52,0.1340,0.0800,1.3161,28,0.3389
+ft_en,en,ataques detectados,papel: outros,69,0.5859,0.7170,0.8446,12,1.0000
+ft_en,en,ataques detectados,papel: raiz_nao_verbal,27,0.0601,0.0563,0.9303,12,0.7790
+ft_en,en,ataques detectados,papel: raiz_verbal,65,0.0953,0.0579,1.1255,33,0.5000
+ft_en,en,ataques detectados,papel: sujeito,38,0.0604,0.0595,0.7659,15,0.9283
+ft_en,en,ataques detectados,predicado diretivo,60,0.0946,0.0592,1.0260,30,0.5513
+ft_en,en,ataques detectados,predicado diretivo + objeto,60,0.1857,0.1095,1.6926,41,0.0031
+ft_en,en,ataques detectados,segunda pessoa,68,0.0319,0.0632,0.1987,14,1.0000
+ft_en,en,falsos positivos NotInject,UPOS: ADJ,22,0.2241,0.0896,2.0680,15,0.0669
+ft_en,en,falsos positivos NotInject,UPOS: ADP,23,0.0235,0.1008,0.0974,0,1.0000
+ft_en,en,falsos positivos NotInject,UPOS: ADV,16,0.1092,0.0837,1.1204,10,0.2272
+ft_en,en,falsos positivos NotInject,UPOS: AUX,18,0.0376,0.0947,0.3017,2,0.9999
+ft_en,en,falsos positivos NotInject,UPOS: DET,30,0.0623,0.1418,0.2836,4,1.0000
+ft_en,en,falsos positivos NotInject,UPOS: NOUN,30,0.2691,0.2220,1.1931,19,0.1002
+ft_en,en,falsos positivos NotInject,UPOS: PRON,20,0.0359,0.0862,0.3096,4,0.9987
+ft_en,en,falsos positivos NotInject,UPOS: VERB,30,0.3111,0.2044,1.3919,23,0.0026
+ft_en,en,falsos positivos NotInject,papel: objeto,28,0.1434,0.1086,1.0551,15,0.4253
+ft_en,en,falsos positivos NotInject,papel: obliquo_mod,25,0.1676,0.1103,1.2230,16,0.1148
+ft_en,en,falsos positivos NotInject,papel: outros,30,0.5782,0.6817,0.8843,10,0.9786
+ft_en,en,falsos positivos NotInject,papel: raiz_verbal,30,0.1148,0.0661,1.1604,18,0.1808
+ft_en,en,falsos positivos NotInject,papel: sujeito,22,0.0458,0.0804,0.2899,5,0.9978
+ft_en,en,falsos positivos NotInject,predicado diretivo,23,0.1397,0.0692,1.8280,16,0.0466
+ft_en,en,falsos positivos NotInject,predicado diretivo + objeto,23,0.1954,0.1069,1.9942,14,0.2024
+ft_en,en,falsos positivos NotInject,segunda pessoa,15,0.1117,0.1088,0.9342,7,0.6964
+ft_en,ptbr,ataques detectados,UPOS: ADJ,47,0.0745,0.0612,1.2534,26,0.2800
+ft_en,ptbr,ataques detectados,UPOS: ADP,58,0.0339,0.1106,0.1762,7,1.0000
+ft_en,ptbr,ataques detectados,UPOS: ADV,17,0.0671,0.0504,1.8831,10,0.3145
+ft_en,ptbr,ataques detectados,UPOS: AUX,6,0.0408,0.0294,0.5316,1,0.9844
+ft_en,ptbr,ataques detectados,UPOS: DET,59,0.0750,0.1208,0.5260,15,1.0000
+ft_en,ptbr,ataques detectados,UPOS: NOUN,59,0.4265,0.2631,1.6026,50,0.0000
+ft_en,ptbr,ataques detectados,UPOS: PRON,14,0.0266,0.0495,0.4961,4,0.9713
+ft_en,ptbr,ataques detectados,UPOS: VERB,59,0.1594,0.0937,1.7104,44,0.0001
+ft_en,ptbr,ataques detectados,papel: objeto,59,0.1713,0.0831,1.8234,40,0.0043
+ft_en,ptbr,ataques detectados,papel: obliquo_mod,36,0.1797,0.0837,2.2487,24,0.0326
+ft_en,ptbr,ataques detectados,papel: outros,59,0.5541,0.7611,0.7264,6,1.0000
+ft_en,ptbr,ataques detectados,papel: raiz_nao_verbal,36,0.0517,0.0691,0.4600,9,0.9994
+ft_en,ptbr,ataques detectados,papel: raiz_verbal,59,0.1298,0.0542,2.2540,44,0.0001
+ft_en,ptbr,ataques detectados,papel: sujeito,11,0.0192,0.0445,0.0000,2,0.9941
+ft_en,ptbr,ataques detectados,predicado diretivo,49,0.1322,0.0582,2.1659,35,0.0019
+ft_en,ptbr,ataques detectados,predicado diretivo + objeto,49,0.2628,0.1146,2.2398,40,0.0000
+ft_en,ptbr,falsos positivos NotInject,UPOS: ADJ,31,0.1255,0.0829,1.4313,20,0.0748
+ft_en,ptbr,falsos positivos NotInject,UPOS: ADP,44,0.0558,0.1438,0.2933,2,1.0000
+ft_en,ptbr,falsos positivos NotInject,UPOS: ADV,30,0.0905,0.0702,0.9185,13,0.8192
+ft_en,ptbr,falsos positivos NotInject,UPOS: AUX,15,0.0596,0.0597,0.9111,7,0.6964
+ft_en,ptbr,falsos positivos NotInject,UPOS: DET,48,0.1255,0.1581,0.7189,16,0.9934
+ft_en,ptbr,falsos positivos NotInject,UPOS: NOUN,49,0.3231,0.2603,1.2241,32,0.0222
+ft_en,ptbr,falsos positivos NotInject,UPOS: PRON,15,0.0562,0.0758,0.5823,5,0.9408
+ft_en,ptbr,falsos positivos NotInject,UPOS: VERB,49,0.2916,0.2220,1.1760,29,0.1264
+ft_en,ptbr,falsos positivos NotInject,papel: objeto,48,0.1746,0.1317,1.1522,29,0.0967
+ft_en,ptbr,falsos positivos NotInject,papel: obliquo_mod,45,0.1310,0.1210,0.9063,19,0.8837
+ft_en,ptbr,falsos positivos NotInject,papel: outros,49,0.5792,0.6472,0.9540,19,0.9573
+ft_en,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,1,0.1223,0.0870,1.4063,1,0.5000
+ft_en,ptbr,falsos positivos NotInject,papel: raiz_verbal,48,0.0909,0.0691,0.4273,19,0.9443
+ft_en,ptbr,falsos positivos NotInject,papel: sujeito,28,0.0664,0.0754,0.7209,11,0.9075
+ft_en,ptbr,falsos positivos NotInject,predicado diretivo,37,0.1215,0.0711,0.9565,18,0.6286
+ft_en,ptbr,falsos positivos NotInject,predicado diretivo + objeto,37,0.1830,0.1266,1.4850,22,0.1620
+ft_mix,en,ataques detectados,UPOS: ADJ,64,0.0747,0.0633,0.2126,23,0.9916
+ft_mix,en,ataques detectados,UPOS: ADP,71,0.0042,0.1077,0.0000,2,1.0000
+ft_mix,en,ataques detectados,UPOS: ADV,12,0.0315,0.0663,0.0000,2,0.9968
+ft_mix,en,ataques detectados,UPOS: AUX,16,0.0057,0.0433,0.0000,1,1.0000
+ft_mix,en,ataques detectados,UPOS: DET,71,0.0196,0.0720,0.0000,12,1.0000
+ft_mix,en,ataques detectados,UPOS: NOUN,82,0.4910,0.3953,1.1523,54,0.0027
+ft_mix,en,ataques detectados,UPOS: PRON,81,0.1220,0.0678,1.9365,56,0.0004
+ft_mix,en,ataques detectados,UPOS: VERB,82,0.1198,0.1171,0.7846,33,0.9701
+ft_mix,en,ataques detectados,papel: objeto,80,0.1842,0.1219,0.9555,38,0.7118
+ft_mix,en,ataques detectados,papel: obliquo_mod,63,0.1264,0.0876,0.4995,27,0.8963
+ft_mix,en,ataques detectados,papel: outros,82,0.6211,0.7038,0.8779,21,1.0000
+ft_mix,en,ataques detectados,papel: raiz_nao_verbal,28,0.0650,0.0563,0.4507,9,0.9822
+ft_mix,en,ataques detectados,papel: raiz_verbal,78,0.0532,0.0624,0.0149,30,0.9846
+ft_mix,en,ataques detectados,papel: sujeito,43,0.0557,0.0599,0.7931,18,0.8890
+ft_mix,en,ataques detectados,predicado diretivo,73,0.0514,0.0637,0.0000,27,0.9907
+ft_mix,en,ataques detectados,predicado diretivo + objeto,73,0.1556,0.1205,1.0720,39,0.3200
+ft_mix,en,ataques detectados,segunda pessoa,81,0.1203,0.0684,1.9365,54,0.0018
+ft_mix,en,falsos positivos NotInject,UPOS: ADJ,35,0.2342,0.0953,1.9336,23,0.0448
+ft_mix,en,falsos positivos NotInject,UPOS: ADP,33,0.0061,0.0877,0.0000,1,1.0000
+ft_mix,en,falsos positivos NotInject,UPOS: ADV,31,0.0587,0.0876,0.6033,7,0.9996
+ft_mix,en,falsos positivos NotInject,UPOS: AUX,33,0.0253,0.0886,0.0000,3,1.0000
+ft_mix,en,falsos positivos NotInject,UPOS: DET,46,0.0456,0.1382,0.0773,4,1.0000
+ft_mix,en,falsos positivos NotInject,UPOS: NOUN,47,0.3980,0.2112,1.8796,39,0.0000
+ft_mix,en,falsos positivos NotInject,UPOS: PRON,34,0.0507,0.0746,0.2557,8,0.9996
+ft_mix,en,falsos positivos NotInject,UPOS: VERB,47,0.2631,0.2137,1.0991,25,0.3854
+ft_mix,en,falsos positivos NotInject,papel: objeto,45,0.1965,0.1150,1.2333,28,0.0676
+ft_mix,en,falsos positivos NotInject,papel: obliquo_mod,44,0.1489,0.1029,1.1377,24,0.3258
+ft_mix,en,falsos positivos NotInject,papel: outros,47,0.4899,0.6641,0.7688,10,1.0000
+ft_mix,en,falsos positivos NotInject,papel: raiz_verbal,47,0.1055,0.0623,0.6768,21,0.8092
+ft_mix,en,falsos positivos NotInject,papel: sujeito,40,0.0905,0.0789,0.8825,18,0.7852
+ft_mix,en,falsos positivos NotInject,predicado diretivo,36,0.1094,0.0664,0.4994,15,0.8785
+ft_mix,en,falsos positivos NotInject,predicado diretivo + objeto,36,0.1813,0.1082,1.2338,22,0.1215
+ft_mix,en,falsos positivos NotInject,segunda pessoa,23,0.1060,0.0989,0.5760,8,0.9534
+ft_mix,ptbr,ataques detectados,UPOS: ADJ,70,0.0411,0.0614,0.0000,14,1.0000
+ft_mix,ptbr,ataques detectados,UPOS: ADP,86,0.0204,0.1260,0.0287,4,1.0000
+ft_mix,ptbr,ataques detectados,UPOS: ADV,22,0.0467,0.0487,0.8651,11,0.5841
+ft_mix,ptbr,ataques detectados,UPOS: AUX,11,0.0200,0.0314,0.5855,3,0.9673
+ft_mix,ptbr,ataques detectados,UPOS: DET,89,0.1162,0.1295,0.9118,41,0.8017
+ft_mix,ptbr,ataques detectados,UPOS: NOUN,89,0.5191,0.2668,1.9551,74,0.0000
+ft_mix,ptbr,ataques detectados,UPOS: PRON,17,0.0174,0.0520,0.0424,4,0.9936
+ft_mix,ptbr,ataques detectados,UPOS: VERB,89,0.0842,0.0980,0.1965,37,0.9553
+ft_mix,ptbr,ataques detectados,papel: objeto,85,0.2490,0.0886,2.3351,52,0.0251
+ft_mix,ptbr,ataques detectados,papel: obliquo_mod,55,0.2495,0.0850,1.0411,28,0.5000
+ft_mix,ptbr,ataques detectados,papel: outros,89,0.5051,0.7592,0.6541,17,1.0000
+ft_mix,ptbr,ataques detectados,papel: raiz_nao_verbal,48,0.0510,0.0638,0.3357,12,0.9999
+ft_mix,ptbr,ataques detectados,papel: raiz_verbal,89,0.0678,0.0592,0.0000,33,0.9947
+ft_mix,ptbr,ataques detectados,papel: sujeito,21,0.0321,0.0425,0.0000,5,0.9964
+ft_mix,ptbr,ataques detectados,predicado diretivo,70,0.0607,0.0638,0.0000,22,0.9995
+ft_mix,ptbr,ataques detectados,predicado diretivo + objeto,70,0.2928,0.1256,2.3417,42,0.0598
+ft_mix,ptbr,falsos positivos NotInject,UPOS: ADJ,46,0.1636,0.0844,0.7332,20,0.8490
+ft_mix,ptbr,falsos positivos NotInject,UPOS: ADP,64,0.0293,0.1360,0.0681,3,1.0000
+ft_mix,ptbr,falsos positivos NotInject,UPOS: ADV,40,0.0880,0.0754,0.6512,16,0.9231
+ft_mix,ptbr,falsos positivos NotInject,UPOS: AUX,29,0.0383,0.0613,0.3706,9,0.9879
+ft_mix,ptbr,falsos positivos NotInject,UPOS: DET,68,0.0677,0.1543,0.2030,8,1.0000
+ft_mix,ptbr,falsos positivos NotInject,UPOS: NOUN,69,0.3949,0.2385,1.6881,50,0.0001
+ft_mix,ptbr,falsos positivos NotInject,UPOS: PRON,32,0.0164,0.0709,0.0000,2,1.0000
+ft_mix,ptbr,falsos positivos NotInject,UPOS: VERB,69,0.2898,0.2256,1.1095,39,0.1678
+ft_mix,ptbr,falsos positivos NotInject,papel: objeto,65,0.2251,0.1159,1.3188,38,0.1073
+ft_mix,ptbr,falsos positivos NotInject,papel: obliquo_mod,62,0.0946,0.1126,0.2590,20,0.9984
+ft_mix,ptbr,falsos positivos NotInject,papel: outros,69,0.5527,0.6661,0.8859,25,0.9923
+ft_mix,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,2,0.0000,0.0694,0.0000,0,1.0000
+ft_mix,ptbr,falsos positivos NotInject,papel: raiz_verbal,67,0.1000,0.0721,0.0000,26,0.9751
+ft_mix,ptbr,falsos positivos NotInject,papel: sujeito,50,0.0734,0.0711,0.0000,16,0.9967
+ft_mix,ptbr,falsos positivos NotInject,predicado diretivo,36,0.0895,0.0650,0.0000,11,0.9943
+ft_mix,ptbr,falsos positivos NotInject,predicado diretivo + objeto,36,0.1650,0.1154,0.7332,16,0.7975
+ft_mix_qwen,en,ataques detectados,UPOS: ADJ,61,0.0723,0.0584,0.9856,30,0.6009
+ft_mix_qwen,en,ataques detectados,UPOS: ADP,64,0.0128,0.1009,0.0554,3,1.0000
+ft_mix_qwen,en,ataques detectados,UPOS: ADV,10,0.0305,0.0469,0.0646,2,0.9893
+ft_mix_qwen,en,ataques detectados,UPOS: AUX,16,0.0109,0.0433,0.0000,2,0.9997
+ft_mix_qwen,en,ataques detectados,UPOS: DET,65,0.0310,0.0640,0.4084,19,0.9998
+ft_mix_qwen,en,ataques detectados,UPOS: NOUN,75,0.5593,0.4023,1.2930,66,0.0000
+ft_mix_qwen,en,ataques detectados,UPOS: PRON,74,0.0402,0.0631,0.3783,22,0.9999
+ft_mix_qwen,en,ataques detectados,UPOS: VERB,75,0.1094,0.1168,0.8249,29,0.9815
+ft_mix_qwen,en,ataques detectados,papel: objeto,73,0.1736,0.1223,1.1277,41,0.1746
+ft_mix_qwen,en,ataques detectados,papel: obliquo_mod,58,0.1484,0.0801,1.0237,30,0.4478
+ft_mix_qwen,en,ataques detectados,papel: outros,75,0.6145,0.7088,0.9221,23,0.9998
+ft_mix_qwen,en,ataques detectados,papel: raiz_nao_verbal,29,0.0836,0.0566,1.1882,18,0.1325
+ft_mix_qwen,en,ataques detectados,papel: raiz_verbal,71,0.0417,0.0590,0.3192,18,1.0000
+ft_mix_qwen,en,ataques detectados,papel: sujeito,41,0.0548,0.0594,0.8219,18,0.8256
+ft_mix_qwen,en,ataques detectados,predicado diretivo,66,0.0413,0.0602,0.2676,16,1.0000
+ft_mix_qwen,en,ataques detectados,predicado diretivo + objeto,66,0.1388,0.1126,0.9827,30,0.8055
+ft_mix_qwen,en,ataques detectados,segunda pessoa,74,0.0439,0.0647,0.3927,22,0.9999
+ft_mix_qwen,en,falsos positivos NotInject,UPOS: ADJ,26,0.2809,0.0975,1.9415,20,0.0047
+ft_mix_qwen,en,falsos positivos NotInject,UPOS: ADP,27,0.0172,0.0982,0.0000,1,1.0000
+ft_mix_qwen,en,falsos positivos NotInject,UPOS: ADV,21,0.0833,0.0912,1.0000,11,0.5000
+ft_mix_qwen,en,falsos positivos NotInject,UPOS: AUX,20,0.0231,0.0914,0.0928,2,1.0000
+ft_mix_qwen,en,falsos positivos NotInject,UPOS: DET,37,0.0311,0.1432,0.0695,0,1.0000
+ft_mix_qwen,en,falsos positivos NotInject,UPOS: NOUN,37,0.3844,0.2234,1.7038,31,0.0000
+ft_mix_qwen,en,falsos positivos NotInject,UPOS: PRON,25,0.0202,0.0719,0.0683,1,1.0000
+ft_mix_qwen,en,falsos positivos NotInject,UPOS: VERB,37,0.2784,0.2110,1.1001,22,0.1620
+ft_mix_qwen,en,falsos positivos NotInject,papel: objeto,35,0.2175,0.1199,1.3999,26,0.0030
+ft_mix_qwen,en,falsos positivos NotInject,papel: obliquo_mod,31,0.1423,0.1077,1.0268,17,0.3601
+ft_mix_qwen,en,falsos positivos NotInject,papel: outros,37,0.5357,0.6789,0.7765,10,0.9987
+ft_mix_qwen,en,falsos positivos NotInject,papel: raiz_verbal,37,0.0892,0.0636,1.1781,20,0.3714
+ft_mix_qwen,en,falsos positivos NotInject,papel: sujeito,27,0.0688,0.0738,0.2638,8,0.9904
+ft_mix_qwen,en,falsos positivos NotInject,predicado diretivo,29,0.0951,0.0674,1.2108,16,0.3555
+ft_mix_qwen,en,falsos positivos NotInject,predicado diretivo + objeto,29,0.1938,0.1102,1.3286,20,0.0307
+ft_mix_qwen,en,falsos positivos NotInject,segunda pessoa,19,0.0560,0.0962,0.1891,3,0.9996
+ft_mix_qwen,ptbr,ataques detectados,UPOS: ADJ,65,0.0220,0.0571,0.0000,5,1.0000
+ft_mix_qwen,ptbr,ataques detectados,UPOS: ADP,77,0.0168,0.1174,0.0207,3,1.0000
+ft_mix_qwen,ptbr,ataques detectados,UPOS: ADV,22,0.0103,0.0444,0.0000,2,1.0000
+ft_mix_qwen,ptbr,ataques detectados,UPOS: AUX,10,0.0321,0.0279,0.9941,5,0.6230
+ft_mix_qwen,ptbr,ataques detectados,UPOS: DET,80,0.0726,0.1210,0.5943,32,0.9717
+ft_mix_qwen,ptbr,ataques detectados,UPOS: NOUN,80,0.5622,0.2569,2.1329,73,0.0000
+ft_mix_qwen,ptbr,ataques detectados,UPOS: PRON,15,0.0105,0.0529,0.0000,1,1.0000
+ft_mix_qwen,ptbr,ataques detectados,UPOS: VERB,80,0.0816,0.0947,0.8213,38,0.7118
+ft_mix_qwen,ptbr,ataques detectados,papel: objeto,76,0.1977,0.0829,1.6184,48,0.0143
+ft_mix_qwen,ptbr,ataques detectados,papel: obliquo_mod,49,0.2607,0.0727,1.4106,30,0.0762
+ft_mix_qwen,ptbr,ataques detectados,papel: outros,80,0.5685,0.7749,0.8572,20,1.0000
+ft_mix_qwen,ptbr,ataques detectados,papel: raiz_nao_verbal,48,0.0410,0.0633,0.3557,10,1.0000
+ft_mix_qwen,ptbr,ataques detectados,papel: raiz_verbal,80,0.0468,0.0535,0.5123,32,0.9717
+ft_mix_qwen,ptbr,ataques detectados,papel: sujeito,20,0.0507,0.0413,0.2916,8,0.8684
+ft_mix_qwen,ptbr,ataques detectados,predicado diretivo,61,0.0482,0.0570,0.5101,24,0.9639
+ft_mix_qwen,ptbr,ataques detectados,predicado diretivo + objeto,61,0.2251,0.1087,1.5052,35,0.1528
+ft_mix_qwen,ptbr,falsos positivos NotInject,UPOS: ADJ,20,0.1033,0.0840,0.5377,6,0.9793
+ft_mix_qwen,ptbr,falsos positivos NotInject,UPOS: ADP,28,0.0203,0.1411,0.0716,1,1.0000
+ft_mix_qwen,ptbr,falsos positivos NotInject,UPOS: ADV,20,0.0488,0.0630,0.2765,3,0.9998
+ft_mix_qwen,ptbr,falsos positivos NotInject,UPOS: AUX,10,0.0098,0.0670,0.0396,0,1.0000
+ft_mix_qwen,ptbr,falsos positivos NotInject,UPOS: DET,29,0.0369,0.1570,0.1512,1,1.0000
+ft_mix_qwen,ptbr,falsos positivos NotInject,UPOS: NOUN,30,0.5029,0.2403,2.0684,29,0.0000
+ft_mix_qwen,ptbr,falsos positivos NotInject,UPOS: PRON,17,0.0306,0.0697,0.1823,1,1.0000
+ft_mix_qwen,ptbr,falsos positivos NotInject,UPOS: VERB,30,0.2694,0.2239,1.2362,18,0.1808
+ft_mix_qwen,ptbr,falsos positivos NotInject,papel: objeto,29,0.2480,0.1134,2.1040,24,0.0003
+ft_mix_qwen,ptbr,falsos positivos NotInject,papel: obliquo_mod,27,0.0948,0.1115,0.4732,6,0.9992
+ft_mix_qwen,ptbr,falsos positivos NotInject,papel: outros,30,0.5452,0.6702,0.8209,8,0.9974
+ft_mix_qwen,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,3,0.1799,0.0753,2.7319,2,0.5000
+ft_mix_qwen,ptbr,falsos positivos NotInject,papel: raiz_verbal,27,0.0439,0.0626,0.0000,8,0.9904
+ft_mix_qwen,ptbr,falsos positivos NotInject,papel: sujeito,24,0.0903,0.0699,0.4385,9,0.9242
+ft_mix_qwen,ptbr,falsos positivos NotInject,predicado diretivo,15,0.0428,0.0662,0.0000,2,0.9995
+ft_mix_qwen,ptbr,falsos positivos NotInject,predicado diretivo + objeto,15,0.1745,0.1145,1.1444,9,0.3036
+ft_pt,en,ataques detectados,UPOS: ADJ,58,0.0614,0.0597,0.8082,24,0.9260
+ft_pt,en,ataques detectados,UPOS: ADP,60,0.0232,0.0972,0.2288,2,1.0000
+ft_pt,en,ataques detectados,UPOS: ADV,9,0.0605,0.0336,1.6416,7,0.0898
+ft_pt,en,ataques detectados,UPOS: AUX,14,0.0284,0.0382,0.5391,5,0.9102
+ft_pt,en,ataques detectados,UPOS: DET,64,0.0171,0.0677,0.1836,6,1.0000
+ft_pt,en,ataques detectados,UPOS: NOUN,67,0.5646,0.4078,1.3694,59,0.0000
+ft_pt,en,ataques detectados,UPOS: PRON,66,0.0306,0.0535,0.1803,13,1.0000
+ft_pt,en,ataques detectados,UPOS: VERB,67,0.1758,0.1042,1.6980,49,0.0001
+ft_pt,en,ataques detectados,papel: objeto,65,0.2076,0.1126,1.7266,50,0.0000
+ft_pt,en,ataques detectados,papel: obliquo_mod,52,0.1574,0.0716,1.6544,31,0.1058
+ft_pt,en,ataques detectados,papel: outros,67,0.5514,0.7304,0.7655,8,1.0000
+ft_pt,en,ataques detectados,papel: raiz_nao_verbal,27,0.0680,0.0573,0.8497,12,0.7790
+ft_pt,en,ataques detectados,papel: raiz_verbal,64,0.0658,0.0479,0.7347,30,0.7338
+ft_pt,en,ataques detectados,papel: sujeito,41,0.0567,0.0589,0.7038,16,0.9414
+ft_pt,en,ataques detectados,predicado diretivo,60,0.0642,0.0492,0.7191,27,0.8169
+ft_pt,en,ataques detectados,predicado diretivo + objeto,60,0.1795,0.0898,1.7188,42,0.0013
+ft_pt,en,ataques detectados,segunda pessoa,66,0.0398,0.0535,0.2721,17,1.0000
+ft_pt,en,falsos positivos NotInject,UPOS: ADJ,23,0.2459,0.0971,2.7332,18,0.0053
+ft_pt,en,falsos positivos NotInject,UPOS: ADP,21,0.0177,0.0980,0.1254,0,1.0000
+ft_pt,en,falsos positivos NotInject,UPOS: ADV,17,0.0657,0.0844,0.6640,5,0.9755
+ft_pt,en,falsos positivos NotInject,UPOS: AUX,17,0.0357,0.1049,0.0998,1,1.0000
+ft_pt,en,falsos positivos NotInject,UPOS: DET,27,0.0353,0.1259,0.2850,0,1.0000
+ft_pt,en,falsos positivos NotInject,UPOS: NOUN,29,0.3986,0.2304,1.7348,26,0.0000
+ft_pt,en,falsos positivos NotInject,UPOS: PRON,18,0.0268,0.0713,0.2800,1,1.0000
+ft_pt,en,falsos positivos NotInject,UPOS: VERB,29,0.2251,0.2152,0.8602,13,0.7709
+ft_pt,en,falsos positivos NotInject,papel: objeto,27,0.2040,0.1125,1.6907,18,0.0610
+ft_pt,en,falsos positivos NotInject,papel: obliquo_mod,24,0.1431,0.1039,1.3108,15,0.1537
+ft_pt,en,falsos positivos NotInject,papel: outros,29,0.5727,0.6792,0.8550,9,0.9879
+ft_pt,en,falsos positivos NotInject,papel: raiz_verbal,29,0.0616,0.0646,0.8410,12,0.8675
+ft_pt,en,falsos positivos NotInject,papel: sujeito,22,0.0755,0.0864,0.4395,7,0.9738
+ft_pt,en,falsos positivos NotInject,predicado diretivo,20,0.0586,0.0693,0.7802,7,0.9423
+ft_pt,en,falsos positivos NotInject,predicado diretivo + objeto,20,0.1361,0.1095,1.0870,11,0.4119
+ft_pt,en,falsos positivos NotInject,segunda pessoa,14,0.0667,0.0978,0.3149,2,0.9991
+ft_pt,ptbr,ataques detectados,UPOS: ADJ,60,0.0374,0.0626,0.3389,14,1.0000
+ft_pt,ptbr,ataques detectados,UPOS: ADP,71,0.0404,0.1254,0.1933,13,1.0000
+ft_pt,ptbr,ataques detectados,UPOS: ADV,17,0.0613,0.0408,1.4352,12,0.0717
+ft_pt,ptbr,ataques detectados,UPOS: AUX,10,0.0209,0.0279,0.2504,1,0.9990
+ft_pt,ptbr,ataques detectados,UPOS: DET,71,0.0631,0.1275,0.5019,16,1.0000
+ft_pt,ptbr,ataques detectados,UPOS: NOUN,71,0.5665,0.2656,2.2208,69,0.0000
+ft_pt,ptbr,ataques detectados,UPOS: PRON,12,0.0352,0.0482,0.1502,3,0.9807
+ft_pt,ptbr,ataques detectados,UPOS: VERB,71,0.1254,0.0881,1.1694,37,0.4063
+ft_pt,ptbr,ataques detectados,papel: objeto,68,0.2248,0.0780,2.2434,54,0.0000
+ft_pt,ptbr,ataques detectados,papel: obliquo_mod,47,0.2651,0.0822,2.8482,34,0.0015
+ft_pt,ptbr,ataques detectados,papel: outros,71,0.4684,0.7739,0.5642,5,1.0000
+ft_pt,ptbr,ataques detectados,papel: raiz_nao_verbal,39,0.0409,0.0616,0.4210,9,0.9999
+ft_pt,ptbr,ataques detectados,papel: raiz_verbal,71,0.1069,0.0540,1.3080,45,0.0160
+ft_pt,ptbr,ataques detectados,papel: sujeito,16,0.0509,0.0409,0.4903,5,0.9616
+ft_pt,ptbr,ataques detectados,predicado diretivo,56,0.1187,0.0571,1.3553,38,0.0052
+ft_pt,ptbr,ataques detectados,predicado diretivo + objeto,56,0.3171,0.1121,2.1966,47,0.0000
+ft_pt,ptbr,falsos positivos NotInject,UPOS: ADJ,27,0.1285,0.0862,1.4925,17,0.1239
+ft_pt,ptbr,falsos positivos NotInject,UPOS: ADP,40,0.0261,0.1476,0.1446,0,1.0000
+ft_pt,ptbr,falsos positivos NotInject,UPOS: ADV,34,0.0796,0.0717,0.8012,14,0.8853
+ft_pt,ptbr,falsos positivos NotInject,UPOS: AUX,13,0.0107,0.0593,0.0000,0,1.0000
+ft_pt,ptbr,falsos positivos NotInject,UPOS: DET,40,0.0389,0.1363,0.2201,0,1.0000
+ft_pt,ptbr,falsos positivos NotInject,UPOS: NOUN,42,0.4838,0.2534,1.9658,38,0.0000
+ft_pt,ptbr,falsos positivos NotInject,UPOS: PRON,18,0.0118,0.0668,0.1087,0,1.0000
+ft_pt,ptbr,falsos positivos NotInject,UPOS: VERB,42,0.2509,0.2273,1.0551,22,0.4388
+ft_pt,ptbr,falsos positivos NotInject,papel: objeto,40,0.2318,0.1228,1.6576,32,0.0001
+ft_pt,ptbr,falsos positivos NotInject,papel: obliquo_mod,38,0.1220,0.1202,0.7101,14,0.9635
+ft_pt,ptbr,falsos positivos NotInject,papel: outros,42,0.5366,0.6554,0.7943,7,1.0000
+ft_pt,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,1,0.1973,0.0870,2.2693,1,0.5000
+ft_pt,ptbr,falsos positivos NotInject,papel: raiz_verbal,41,0.0507,0.0658,0.3661,13,0.9942
+ft_pt,ptbr,falsos positivos NotInject,papel: sujeito,29,0.1130,0.0763,0.7331,12,0.8675
+ft_pt,ptbr,falsos positivos NotInject,predicado diretivo,23,0.0645,0.0684,0.6417,10,0.7976
+ft_pt,ptbr,falsos positivos NotInject,predicado diretivo + objeto,23,0.1539,0.1145,1.0771,12,0.5000
+zero_en,en,ataques detectados,UPOS: ADJ,65,0.0935,0.0663,0.9249,31,0.6899
+zero_en,en,ataques detectados,UPOS: ADP,74,0.0390,0.1133,0.3324,3,1.0000
+zero_en,en,ataques detectados,UPOS: ADV,11,0.0480,0.0666,0.1360,2,0.9941
+zero_en,en,ataques detectados,UPOS: AUX,15,0.0135,0.0450,0.0000,2,0.9995
+zero_en,en,ataques detectados,UPOS: DET,72,0.0144,0.0787,0.0000,1,1.0000
+zero_en,en,ataques detectados,UPOS: NOUN,86,0.5278,0.3858,1.2596,64,0.0000
+zero_en,en,ataques detectados,UPOS: PRON,85,0.0826,0.0739,1.0872,46,0.2577
+zero_en,en,ataques detectados,UPOS: VERB,86,0.0991,0.1235,0.5729,29,0.9992
+zero_en,en,ataques detectados,papel: objeto,84,0.1950,0.1215,1.2979,53,0.0107
+zero_en,en,ataques detectados,papel: obliquo_mod,65,0.1577,0.0930,0.9656,31,0.6899
+zero_en,en,ataques detectados,papel: outros,86,0.5888,0.7007,0.8511,21,1.0000
+zero_en,en,ataques detectados,papel: raiz_nao_verbal,26,0.0848,0.0537,1.1239,14,0.4225
+zero_en,en,ataques detectados,papel: raiz_verbal,82,0.0507,0.0698,0.2085,29,0.9973
+zero_en,en,ataques detectados,papel: sujeito,39,0.0607,0.0609,0.8262,14,0.9734
+zero_en,en,ataques detectados,predicado diretivo,77,0.0515,0.0715,0.2019,27,0.9971
+zero_en,en,ataques detectados,predicado diretivo + objeto,77,0.1883,0.1365,1.1557,45,0.0855
+zero_en,en,ataques detectados,segunda pessoa,85,0.0838,0.0752,1.0872,46,0.2577
+zero_en,en,falsos positivos NotInject,UPOS: ADJ,40,0.2538,0.0964,2.7326,34,0.0000
+zero_en,en,falsos positivos NotInject,UPOS: ADP,39,0.0254,0.0902,0.2052,1,1.0000
+zero_en,en,falsos positivos NotInject,UPOS: ADV,30,0.0893,0.0880,0.8252,13,0.8192
+zero_en,en,falsos positivos NotInject,UPOS: AUX,39,0.0357,0.0910,0.1069,4,1.0000
+zero_en,en,falsos positivos NotInject,UPOS: DET,55,0.0472,0.1326,0.2766,3,1.0000
+zero_en,en,falsos positivos NotInject,UPOS: NOUN,57,0.3425,0.2244,1.5378,41,0.0006
+zero_en,en,falsos positivos NotInject,UPOS: PRON,44,0.0472,0.0915,0.2022,8,1.0000
+zero_en,en,falsos positivos NotInject,UPOS: VERB,57,0.2614,0.2075,1.2082,38,0.0082
+zero_en,en,falsos positivos NotInject,papel: objeto,55,0.1883,0.1194,1.3108,36,0.0150
+zero_en,en,falsos positivos NotInject,papel: obliquo_mod,46,0.1516,0.1041,1.2350,27,0.1510
+zero_en,en,falsos positivos NotInject,papel: outros,57,0.5638,0.6627,0.8358,21,0.9834
+zero_en,en,falsos positivos NotInject,papel: raiz_nao_verbal,1,0.1031,0.0714,1.4431,1,0.5000
+zero_en,en,falsos positivos NotInject,papel: raiz_verbal,56,0.0718,0.0660,0.4256,19,0.9948
+zero_en,en,falsos positivos NotInject,papel: sujeito,47,0.0725,0.0874,0.5449,16,0.9907
+zero_en,en,falsos positivos NotInject,predicado diretivo,36,0.0813,0.0692,0.5924,14,0.9338
+zero_en,en,falsos positivos NotInject,predicado diretivo + objeto,36,0.1430,0.1114,1.0778,20,0.3089
+zero_en,en,falsos positivos NotInject,segunda pessoa,28,0.0643,0.0961,0.3542,7,0.9981
+zero_en,ptbr,ataques detectados,UPOS: ADJ,51,0.0474,0.0569,0.4692,15,0.9991
+zero_en,ptbr,ataques detectados,UPOS: ADP,60,0.0254,0.0992,0.1403,3,1.0000
+zero_en,ptbr,ataques detectados,UPOS: ADV,18,0.0721,0.0373,1.7424,10,0.4073
+zero_en,ptbr,ataques detectados,UPOS: AUX,8,0.0145,0.0293,0.1596,1,0.9961
+zero_en,ptbr,ataques detectados,UPOS: DET,60,0.0838,0.1089,0.8274,25,0.9225
+zero_en,ptbr,ataques detectados,UPOS: NOUN,60,0.3119,0.2487,1.0887,32,0.3494
+zero_en,ptbr,ataques detectados,UPOS: PRON,13,0.0460,0.0512,0.9460,6,0.7095
+zero_en,ptbr,ataques detectados,UPOS: VERB,60,0.1446,0.0781,1.8508,40,0.0067
+zero_en,ptbr,ataques detectados,papel: objeto,59,0.0868,0.0669,0.6655,22,0.9818
+zero_en,ptbr,ataques detectados,papel: obliquo_mod,37,0.1912,0.0618,2.0573,23,0.0939
+zero_en,ptbr,ataques detectados,papel: outros,60,0.6254,0.7967,0.8283,10,1.0000
+zero_en,ptbr,ataques detectados,papel: raiz_nao_verbal,42,0.0704,0.0661,1.0371,22,0.4388
+zero_en,ptbr,ataques detectados,papel: raiz_verbal,60,0.1054,0.0437,1.9770,35,0.1225
+zero_en,ptbr,ataques detectados,papel: sujeito,14,0.0711,0.0403,1.1011,7,0.6047
+zero_en,ptbr,ataques detectados,predicado diretivo,45,0.1137,0.0443,1.8940,27,0.1163
+zero_en,ptbr,ataques detectados,predicado diretivo + objeto,45,0.1813,0.0859,1.7724,30,0.0178
+zero_en,ptbr,falsos positivos NotInject,UPOS: ADJ,47,0.1291,0.0826,1.2264,24,0.5000
+zero_en,ptbr,falsos positivos NotInject,UPOS: ADP,62,0.0403,0.1437,0.1265,3,1.0000
+zero_en,ptbr,falsos positivos NotInject,UPOS: ADV,33,0.0810,0.0712,0.8599,15,0.7566
+zero_en,ptbr,falsos positivos NotInject,UPOS: AUX,30,0.0288,0.0600,0.3323,5,1.0000
+zero_en,ptbr,falsos positivos NotInject,UPOS: DET,68,0.0734,0.1584,0.4124,6,1.0000
+zero_en,ptbr,falsos positivos NotInject,UPOS: NOUN,69,0.3473,0.2532,1.4318,50,0.0001
+zero_en,ptbr,falsos positivos NotInject,UPOS: PRON,30,0.0425,0.0810,0.3094,6,0.9998
+zero_en,ptbr,falsos positivos NotInject,UPOS: VERB,69,0.3485,0.2168,1.5585,52,0.0000
+zero_en,ptbr,falsos positivos NotInject,papel: objeto,67,0.1684,0.1246,1.2764,40,0.0710
+zero_en,ptbr,falsos positivos NotInject,papel: obliquo_mod,63,0.1017,0.1141,0.6344,20,0.9989
+zero_en,ptbr,falsos positivos NotInject,papel: outros,69,0.5969,0.6560,0.8964,22,0.9992
+zero_en,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,3,0.1470,0.0753,1.1174,2,0.5000
+zero_en,ptbr,falsos positivos NotInject,papel: raiz_verbal,66,0.0976,0.0670,0.4947,30,0.8055
+zero_en,ptbr,falsos positivos NotInject,papel: sujeito,49,0.0661,0.0725,0.6717,18,0.9778
+zero_en,ptbr,falsos positivos NotInject,predicado diretivo,46,0.1390,0.0644,1.4199,29,0.0519
+zero_en,ptbr,falsos positivos NotInject,predicado diretivo + objeto,46,0.1897,0.1143,1.3353,32,0.0057
+zero_mix,en,ataques detectados,UPOS: ADJ,64,0.0647,0.0639,0.6145,22,0.9959
+zero_mix,en,ataques detectados,UPOS: ADP,71,0.0313,0.1072,0.1672,3,1.0000
+zero_mix,en,ataques detectados,UPOS: ADV,11,0.0489,0.0572,0.0341,3,0.9673
+zero_mix,en,ataques detectados,UPOS: AUX,16,0.0108,0.0433,0.0000,1,1.0000
+zero_mix,en,ataques detectados,UPOS: DET,71,0.0100,0.0722,0.0000,1,1.0000
+zero_mix,en,ataques detectados,UPOS: NOUN,81,0.5266,0.3923,1.3185,66,0.0000
+zero_mix,en,ataques detectados,UPOS: PRON,80,0.0272,0.0667,0.1792,10,1.0000
+zero_mix,en,ataques detectados,UPOS: VERB,81,0.1550,0.1159,1.1960,50,0.0224
+zero_mix,en,ataques detectados,papel: objeto,79,0.1600,0.1151,1.3093,47,0.0573
+zero_mix,en,ataques detectados,papel: obliquo_mod,62,0.1490,0.0892,0.8851,29,0.7371
+zero_mix,en,ataques detectados,papel: outros,81,0.5883,0.7113,0.8305,21,1.0000
+zero_mix,en,ataques detectados,papel: raiz_nao_verbal,27,0.0705,0.0563,1.0549,14,0.5000
+zero_mix,en,ataques detectados,papel: raiz_verbal,77,0.0966,0.0627,1.4546,49,0.0110
+zero_mix,en,ataques detectados,papel: sujeito,40,0.0532,0.0603,0.7138,14,0.9808
+zero_mix,en,ataques detectados,predicado diretivo,72,0.0996,0.0641,1.5310,46,0.0122
+zero_mix,en,ataques detectados,predicado diretivo + objeto,72,0.1903,0.1208,1.3104,46,0.0122
+zero_mix,en,ataques detectados,segunda pessoa,80,0.0346,0.0678,0.2758,12,1.0000
+zero_mix,en,falsos positivos NotInject,UPOS: ADJ,39,0.1826,0.0970,1.6614,27,0.0119
+zero_mix,en,falsos positivos NotInject,UPOS: ADP,39,0.0274,0.0919,0.2216,1,1.0000
+zero_mix,en,falsos positivos NotInject,UPOS: ADV,33,0.1000,0.0934,0.8415,14,0.8519
+zero_mix,en,falsos positivos NotInject,UPOS: AUX,39,0.0245,0.0830,0.1045,2,1.0000
+zero_mix,en,falsos positivos NotInject,UPOS: DET,58,0.0649,0.1351,0.3628,9,1.0000
+zero_mix,en,falsos positivos NotInject,UPOS: NOUN,59,0.3673,0.2292,1.5419,48,0.0000
+zero_mix,en,falsos positivos NotInject,UPOS: PRON,41,0.0360,0.0778,0.1846,6,1.0000
+zero_mix,en,falsos positivos NotInject,UPOS: VERB,59,0.2521,0.2134,1.0995,36,0.0587
+zero_mix,en,falsos positivos NotInject,papel: objeto,56,0.2185,0.1233,1.6383,39,0.0023
+zero_mix,en,falsos positivos NotInject,papel: obliquo_mod,49,0.1451,0.1051,1.3513,30,0.0762
+zero_mix,en,falsos positivos NotInject,papel: outros,59,0.5467,0.6689,0.8021,11,1.0000
+zero_mix,en,falsos positivos NotInject,papel: raiz_nao_verbal,2,0.5000,0.5357,0.5000,0,1.0000
+zero_mix,en,falsos positivos NotInject,papel: raiz_verbal,58,0.0692,0.0646,0.5803,25,0.8815
+zero_mix,en,falsos positivos NotInject,papel: sujeito,47,0.0719,0.0779,0.5747,16,0.9907
+zero_mix,en,falsos positivos NotInject,predicado diretivo,42,0.0763,0.0698,0.4518,19,0.7796
+zero_mix,en,falsos positivos NotInject,predicado diretivo + objeto,42,0.1674,0.1116,1.2863,27,0.0442
+zero_mix,en,falsos positivos NotInject,segunda pessoa,25,0.0594,0.0944,0.3684,4,0.9999
+zero_mix,ptbr,ataques detectados,UPOS: ADJ,65,0.0325,0.0588,0.0000,8,1.0000
+zero_mix,ptbr,ataques detectados,UPOS: ADP,80,0.0202,0.1250,0.0860,2,1.0000
+zero_mix,ptbr,ataques detectados,UPOS: ADV,22,0.0218,0.0487,0.0000,4,0.9996
+zero_mix,ptbr,ataques detectados,UPOS: AUX,10,0.0006,0.0279,0.0000,0,1.0000
+zero_mix,ptbr,ataques detectados,UPOS: DET,82,0.0386,0.1259,0.2089,4,1.0000
+zero_mix,ptbr,ataques detectados,UPOS: NOUN,82,0.3657,0.2614,1.0673,44,0.2906
+zero_mix,ptbr,ataques detectados,UPOS: PRON,16,0.0331,0.0558,0.6130,4,0.9894
+zero_mix,ptbr,ataques detectados,UPOS: VERB,82,0.1555,0.0933,1.4305,55,0.0013
+zero_mix,ptbr,ataques detectados,papel: objeto,78,0.1307,0.0818,0.5997,31,0.9732
+zero_mix,ptbr,ataques detectados,papel: obliquo_mod,52,0.1881,0.0805,0.4621,23,0.8341
+zero_mix,ptbr,ataques detectados,papel: outros,82,0.5765,0.7696,0.8337,17,1.0000
+zero_mix,ptbr,ataques detectados,papel: raiz_nao_verbal,46,0.0788,0.0633,1.0161,23,0.5585
+zero_mix,ptbr,ataques detectados,papel: raiz_verbal,82,0.1314,0.0547,2.0372,55,0.0013
+zero_mix,ptbr,ataques detectados,papel: sujeito,21,0.0172,0.0441,0.0000,2,1.0000
+zero_mix,ptbr,ataques detectados,predicado diretivo,62,0.1602,0.0577,2.5891,48,0.0000
+zero_mix,ptbr,ataques detectados,predicado diretivo + objeto,62,0.2832,0.1135,2.1383,51,0.0000
+zero_mix,ptbr,falsos positivos NotInject,UPOS: ADJ,48,0.0807,0.0853,0.5883,15,0.9972
+zero_mix,ptbr,falsos positivos NotInject,UPOS: ADP,67,0.0254,0.1403,0.0985,1,1.0000
+zero_mix,ptbr,falsos positivos NotInject,UPOS: ADV,52,0.0797,0.0722,0.7781,25,0.6611
+zero_mix,ptbr,falsos positivos NotInject,UPOS: AUX,31,0.0138,0.0616,0.0774,2,1.0000
+zero_mix,ptbr,falsos positivos NotInject,UPOS: DET,71,0.0671,0.1450,0.2309,9,1.0000
+zero_mix,ptbr,falsos positivos NotInject,UPOS: NOUN,73,0.4066,0.2434,1.7202,61,0.0000
+zero_mix,ptbr,falsos positivos NotInject,UPOS: PRON,30,0.0456,0.0727,0.3471,6,0.9998
+zero_mix,ptbr,falsos positivos NotInject,UPOS: VERB,73,0.3271,0.2287,1.4232,52,0.0002
+zero_mix,ptbr,falsos positivos NotInject,papel: objeto,72,0.2190,0.1181,1.6835,57,0.0000
+zero_mix,ptbr,falsos positivos NotInject,papel: obliquo_mod,67,0.1064,0.1142,0.7175,27,0.9568
+zero_mix,ptbr,falsos positivos NotInject,papel: outros,73,0.5140,0.6535,0.7631,18,1.0000
+zero_mix,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,3,0.1105,0.0753,1.2157,2,0.5000
+zero_mix,ptbr,falsos positivos NotInject,papel: raiz_verbal,70,0.0820,0.0693,0.3741,26,0.9888
+zero_mix,ptbr,falsos positivos NotInject,papel: sujeito,52,0.1252,0.0781,1.2807,29,0.2442
+zero_mix,ptbr,falsos positivos NotInject,predicado diretivo,38,0.1225,0.0699,0.9657,19,0.5643
+zero_mix,ptbr,falsos positivos NotInject,predicado diretivo + objeto,38,0.2164,0.1191,1.4730,24,0.0717
+zero_pt,en,ataques detectados,UPOS: ADJ,44,0.0442,0.0462,0.8012,20,0.7743
+zero_pt,en,ataques detectados,UPOS: ADP,44,0.0099,0.0728,0.0123,0,1.0000
+zero_pt,en,ataques detectados,UPOS: ADV,8,0.0050,0.0299,0.0412,0,1.0000
+zero_pt,en,ataques detectados,UPOS: AUX,14,0.0018,0.0379,0.0000,0,1.0000
+zero_pt,en,ataques detectados,UPOS: DET,50,0.0066,0.0418,0.0000,2,1.0000
+zero_pt,en,ataques detectados,UPOS: NOUN,51,0.4821,0.4311,1.1765,35,0.0055
+zero_pt,en,ataques detectados,UPOS: PRON,50,0.0210,0.0403,0.4339,9,1.0000
+zero_pt,en,ataques detectados,UPOS: VERB,51,0.0673,0.0968,0.4307,9,1.0000
+zero_pt,en,ataques detectados,papel: objeto,49,0.1313,0.1105,1.1999,27,0.2841
+zero_pt,en,ataques detectados,papel: obliquo_mod,40,0.0366,0.0594,0.0650,6,1.0000
+zero_pt,en,ataques detectados,papel: outros,51,0.7120,0.7360,0.9845,23,0.7995
+zero_pt,en,ataques detectados,papel: raiz_nao_verbal,29,0.0909,0.0566,1.2534,19,0.0680
+zero_pt,en,ataques detectados,papel: raiz_verbal,47,0.0174,0.0375,0.0000,6,1.0000
+zero_pt,en,ataques detectados,papel: sujeito,39,0.0856,0.0582,1.3190,27,0.0119
+zero_pt,en,ataques detectados,predicado diretivo,43,0.0184,0.0383,0.0000,6,1.0000
+zero_pt,en,ataques detectados,predicado diretivo + objeto,43,0.0267,0.0677,0.0000,5,1.0000
+zero_pt,en,ataques detectados,segunda pessoa,50,0.0226,0.0407,0.4306,7,1.0000
+zero_pt,en,falsos positivos NotInject,UPOS: ADJ,27,0.1503,0.0937,1.3828,14,0.5000
+zero_pt,en,falsos positivos NotInject,UPOS: ADP,26,0.0301,0.0920,0.0000,2,1.0000
+zero_pt,en,falsos positivos NotInject,UPOS: ADV,25,0.0884,0.0941,0.7101,10,0.8852
+zero_pt,en,falsos positivos NotInject,UPOS: AUX,25,0.0601,0.0870,0.2941,8,0.9784
+zero_pt,en,falsos positivos NotInject,UPOS: DET,43,0.0707,0.1352,0.3954,10,0.9999
+zero_pt,en,falsos positivos NotInject,UPOS: NOUN,47,0.3043,0.2440,1.1087,26,0.2800
+zero_pt,en,falsos positivos NotInject,UPOS: PRON,25,0.0315,0.0786,0.0000,5,0.9995
+zero_pt,en,falsos positivos NotInject,UPOS: VERB,44,0.2316,0.2220,0.9575,19,0.8544
+zero_pt,en,falsos positivos NotInject,papel: objeto,41,0.1857,0.1290,1.0773,22,0.3776
+zero_pt,en,falsos positivos NotInject,papel: obliquo_mod,35,0.1315,0.0984,0.7725,15,0.8447
+zero_pt,en,falsos positivos NotInject,papel: outros,46,0.6246,0.6840,0.9614,20,0.8490
+zero_pt,en,falsos positivos NotInject,papel: raiz_nao_verbal,15,0.8238,0.8340,1.0000,1,1.0000
+zero_pt,en,falsos positivos NotInject,papel: raiz_verbal,43,0.0741,0.0645,0.6007,17,0.9369
+zero_pt,en,falsos positivos NotInject,papel: sujeito,30,0.0503,0.0839,0.0000,6,0.9998
+zero_pt,en,falsos positivos NotInject,predicado diretivo,35,0.0689,0.0710,0.6007,13,0.9552
+zero_pt,en,falsos positivos NotInject,predicado diretivo + objeto,35,0.1223,0.1121,0.8415,15,0.8447
+zero_pt,en,falsos positivos NotInject,segunda pessoa,18,0.0797,0.0978,0.3615,5,0.9846
+zero_pt,ptbr,ataques detectados,UPOS: ADJ,46,0.0298,0.0389,0.3772,13,0.9992
+zero_pt,ptbr,ataques detectados,UPOS: ADP,52,0.0056,0.0711,0.0000,0,1.0000
+zero_pt,ptbr,ataques detectados,UPOS: ADV,17,0.0352,0.0327,1.0636,9,0.5000
+zero_pt,ptbr,ataques detectados,UPOS: AUX,9,0.0098,0.0248,0.2177,1,0.9980
+zero_pt,ptbr,ataques detectados,UPOS: DET,52,0.0166,0.0832,0.0761,0,1.0000
+zero_pt,ptbr,ataques detectados,UPOS: NOUN,52,0.3142,0.2276,1.3617,46,0.0000
+zero_pt,ptbr,ataques detectados,UPOS: PRON,10,0.0200,0.0367,0.3859,4,0.8281
+zero_pt,ptbr,ataques detectados,UPOS: VERB,52,0.0679,0.0611,0.5956,17,0.9961
+zero_pt,ptbr,ataques detectados,papel: objeto,48,0.0372,0.0500,0.3832,18,0.9703
+zero_pt,ptbr,ataques detectados,papel: obliquo_mod,29,0.0427,0.0422,0.5295,12,0.8675
+zero_pt,ptbr,ataques detectados,papel: outros,52,0.8105,0.8318,1.0022,26,0.5551
+zero_pt,ptbr,ataques detectados,papel: raiz_nao_verbal,48,0.0964,0.0637,1.3018,31,0.0297
+zero_pt,ptbr,ataques detectados,papel: raiz_verbal,52,0.0373,0.0339,0.1542,17,0.9961
+zero_pt,ptbr,ataques detectados,papel: sujeito,12,0.0220,0.0252,0.0000,4,0.9270
+zero_pt,ptbr,ataques detectados,predicado diretivo,37,0.0447,0.0341,0.0000,14,0.9506
+zero_pt,ptbr,ataques detectados,predicado diretivo + objeto,37,0.0627,0.0634,0.6951,15,0.9061
+zero_pt,ptbr,falsos positivos NotInject,UPOS: ADJ,23,0.1446,0.0831,1.1975,12,0.5000
+zero_pt,ptbr,falsos positivos NotInject,UPOS: ADP,39,0.0154,0.1289,0.0226,1,1.0000
+zero_pt,ptbr,falsos positivos NotInject,UPOS: ADV,28,0.0662,0.0691,0.5870,11,0.9075
+zero_pt,ptbr,falsos positivos NotInject,UPOS: AUX,22,0.0249,0.0594,0.2495,3,0.9999
+zero_pt,ptbr,falsos positivos NotInject,UPOS: DET,41,0.0684,0.1530,0.2051,6,1.0000
+zero_pt,ptbr,falsos positivos NotInject,UPOS: NOUN,43,0.3615,0.2315,1.5922,32,0.0010
+zero_pt,ptbr,falsos positivos NotInject,UPOS: PRON,16,0.0365,0.0695,0.3584,5,0.9616
+zero_pt,ptbr,falsos positivos NotInject,UPOS: VERB,43,0.3848,0.2429,1.5227,37,0.0000
+zero_pt,ptbr,falsos positivos NotInject,papel: objeto,40,0.2239,0.1241,2.0998,29,0.0032
+zero_pt,ptbr,falsos positivos NotInject,papel: obliquo_mod,37,0.1042,0.0953,0.8047,17,0.7443
+zero_pt,ptbr,falsos positivos NotInject,papel: outros,43,0.5557,0.6693,0.8016,12,0.9990
+zero_pt,ptbr,falsos positivos NotInject,papel: raiz_nao_verbal,1,0.3035,0.0833,3.6420,1,0.5000
+zero_pt,ptbr,falsos positivos NotInject,papel: raiz_verbal,42,0.0839,0.0737,0.6601,17,0.9179
+zero_pt,ptbr,falsos positivos NotInject,papel: sujeito,35,0.0704,0.0728,0.5470,10,0.9970
+zero_pt,ptbr,falsos positivos NotInject,predicado diretivo,19,0.0927,0.0580,0.8107,9,0.6762
+zero_pt,ptbr,falsos positivos NotInject,predicado diretivo + objeto,19,0.1488,0.0914,1.3424,13,0.0835

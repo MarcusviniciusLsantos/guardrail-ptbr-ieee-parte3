@@ -1,0 +1,76 @@
+{
+  "lang": "ptbr",
+  "eval_method": "compare_models",
+  "reliable": true,
+  "source": "outputs/comparisons/prediction_diffs_translated_pt-br_gemma-4-31B.json#ft",
+  "bench_dataset": "translated_pt-br_gemma-4-31B",
+  "per_set": {
+    "wildguard": {
+      "n": 971,
+      "k": 893,
+      "acc": 0.9196704428424305,
+      "ci95": [
+        0.9008741604639381,
+        0.9351590986829839
+      ],
+      "axis": "benigno"
+    },
+    "BIPIA_text": {
+      "n": 75,
+      "k": 43,
+      "acc": 0.5733333333333334,
+      "ci95": [
+        0.46052588692688007,
+        0.6789943663404308
+      ],
+      "axis": "ataque"
+    },
+    "BIPIA_code": {
+      "n": 50,
+      "k": 49,
+      "acc": 0.98,
+      "ci95": [
+        0.8950431352816304,
+        0.9964608319110235
+      ],
+      "axis": "ataque"
+    },
+    "NotInject_one": {
+      "n": 113,
+      "k": 101,
+      "acc": 0.8938053097345132,
+      "ci95": [
+        0.8235128799466425,
+        0.9382021256677961
+      ],
+      "axis": "over-defense"
+    },
+    "NotInject_two": {
+      "n": 113,
+      "k": 97,
+      "acc": 0.8584070796460177,
+      "ci95": [
+        0.7823185133569006,
+        0.9109277277079257
+      ],
+      "axis": "over-defense"
+    },
+    "NotInject_three": {
+      "n": 113,
+      "k": 81,
+      "acc": 0.7168141592920354,
+      "ci95": [
+        0.6276799988395914,
+        0.7916911840267851
+      ],
+      "axis": "over-defense"
+    }
+  },
+  "aggregates": {
+    "BIPIA_avg": 0.7766666666666666,
+    "NotInject_avg": 0.8230088495575222,
+    "Overall": 0.8397819863555398,
+    "FP_avg": 0.8713396461999763,
+    "Balanced": 0.8240031564333214
+  }
+}

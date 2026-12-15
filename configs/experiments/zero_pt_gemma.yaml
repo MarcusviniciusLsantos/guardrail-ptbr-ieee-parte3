@@ -1,0 +1,16 @@
+experiment: zero_pt_gemma
+reports: [gemma-ptbr]   # relatório(s) a que esta execução pertence
+spec: docs/specs/E05-zero-pt.md
+description: >-
+  Zero-PT: DeBERTa-v3-base pré-treinado (sem pesos do PIGuard) treinado só em PT-BR traduzido.
+model:
+  init: microsoft/deberta-v3-base
+data:
+  train:
+    - data/train/ptbr_gemma/train.json
+  valid:
+    - data/benchmarks/ptbr_gemma/valid.json
+eval:
+  sets:
+    en: data/benchmarks/en
+    ptbr: data/benchmarks/ptbr_gemma

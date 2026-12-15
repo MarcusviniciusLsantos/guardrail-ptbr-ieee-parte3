@@ -1,0 +1,6 @@
+# E27 (salvaguarda semântica): só o encoder de texto do SONAR. Mesmo pacote da validação da tradução
+# (requirements/translation_quality_sonar.txt), sem fixar versões: o pip escolhe o torch que o fairseq2 pede.
+sonar-space
+fairseq2
+pandas
+pyyaml

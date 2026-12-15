@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-11-06T03:34:25+00:00",
+  "host": "cluster-node9",
+  "slurm_job_id": "19067",
+  "slurm_array_task_id": null,
+  "git_commit": "78098134f486df6b339df1d7747e7ef281b358a6",
+  "git_dirty": false,
+  "python": "3.10.12",
+  "torch": "2.9.0+cu128",
+  "transformers": "4.46.3",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "kind": "train",
+  "run_id": "ft_en__s42__j19067",
+  "config_file": "configs/experiments/ft_en.yaml",
+  "reports": [
+    "gemma-ptbr"
+  ],
+  "data_sha256": {
+    "data/benchmarks/en/valid.json": "fdf0f1f83b3e4017a71867e010f8345dc6aa706ef8628fa6a77f23f0f0a6d87b",
+    "data/train/en/train.json": "806ded8bd85782a53d34faffe4fd92b3f2e0b3b431c43578ce77faea6b9ed911"
+  },
+  "status": "completed",
+  "n_train": 76735,
+  "n_train_by_label": {
+    "0": 61069,
+    "1": 15666
+  },
+  "n_valid": 144,
+  "n_train_truncated": 6739,
+  "head_from_checkpoint": false,
+  "steps_per_epoch": 9592,
+  "train_seconds": 2240.7,
+  "total_steps": 19184,
+  "selected_step": 200,
+  "selected_valid_acc": 0.8263888955116272,
+  "checkpoint": "/home/CIN/mvls2/guardrail-checkpoints/ft_en__s42__j19067/best_model.pth",
+  "checkpoint_sha256": "9d9167631c69e3284de9ffdb9a85acbc5ecd431b177f1b7ed1d7b89606e4a280",
+  "finished_utc": "2026-11-06T04:13:01+00:00"
+}

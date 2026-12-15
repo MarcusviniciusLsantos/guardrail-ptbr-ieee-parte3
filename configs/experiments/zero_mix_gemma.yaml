@@ -1,0 +1,18 @@
+experiment: zero_mix_gemma
+reports: [gemma-ptbr]   # relatório(s) a que esta execução pertence
+spec: docs/specs/E06-zero-mix.md
+description: >-
+  Zero-Mix: DeBERTa-v3-base treinado com EN original + PT-BR traduzido, integralmente.
+model:
+  init: microsoft/deberta-v3-base
+data:
+  train:
+    - data/train/en/train.json
+    - data/train/ptbr_gemma/train.json
+  valid:
+    - data/benchmarks/en/valid.json
+    - data/benchmarks/ptbr_gemma/valid.json
+eval:
+  sets:
+    en: data/benchmarks/en
+    ptbr: data/benchmarks/ptbr_gemma

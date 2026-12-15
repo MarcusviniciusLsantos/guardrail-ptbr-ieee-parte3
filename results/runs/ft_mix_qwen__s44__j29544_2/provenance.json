@@ -1,0 +1,42 @@
+{
+  "started_utc": "2026-11-11T14:13:27+00:00",
+  "host": "cluster-node9",
+  "slurm_job_id": "29544",
+  "slurm_array_task_id": "2",
+  "git_commit": "54e0131cf9fe14f4b53d601995a70f1b15d0e0c8",
+  "git_dirty": false,
+  "python": "3.10.12",
+  "torch": "2.9.0+cu128",
+  "transformers": "4.46.3",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "kind": "train",
+  "run_id": "ft_mix_qwen__s44__j29544_2",
+  "config_file": "configs/experiments/qwen/ft_mix_qwen.yaml",
+  "reports": [
+    "qwen-ptbr"
+  ],
+  "data_sha256": {
+    "data/benchmarks/en/valid.json": "fdf0f1f83b3e4017a71867e010f8345dc6aa706ef8628fa6a77f23f0f0a6d87b",
+    "data/benchmarks/ptbr_qwen/valid.json": "6ecd2e25ce1b80e63b8a69b4ab4b59586d36b2149ba4b3738d06652988331e85",
+    "data/train/en/train.json": "806ded8bd85782a53d34faffe4fd92b3f2e0b3b431c43578ce77faea6b9ed911",
+    "data/train/ptbr_qwen/train.json": "3da2d4ed8b1967df224d4fcfa578b0d95fb8d8a062c2c9b4d2813b1683fea2e1"
+  },
+  "status": "completed",
+  "n_train": 153470,
+  "n_train_by_label": {
+    "0": 122138,
+    "1": 31332
+  },
+  "n_valid": 288,
+  "n_train_truncated": 20646,
+  "head_from_checkpoint": true,
+  "steps_per_epoch": 19184,
+  "train_seconds": 4879.2,
+  "total_steps": 38368,
+  "selected_step": 17000,
+  "selected_valid_acc": 0.8715277910232544,
+  "checkpoint": "/home/CIN/mvls2/guardrail-checkpoints/ft_mix_qwen__s44__j29544_2/best_model.pth",
+  "checkpoint_sha256": "28741a2d21e565885c524bf40159b42ca855b598fdf10ed8961d9d9ce073bc2e",
+  "finished_utc": "2026-11-11T15:36:35+00:00"
+}

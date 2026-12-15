@@ -1,0 +1,11 @@
+experiment: baseline_piguard_hf
+reports: [gemma-ptbr]   # relatório(s) a que esta execução pertence
+spec: docs/specs/E01-baseline.md
+description: >-
+  Baseline: pesos públicos leolee99/PIGuard, sem treino. Só avaliação (cluster/eval.sbatch).
+model:
+  init: leolee99/PIGuard
+eval:
+  sets:
+    en: data/benchmarks/en
+    ptbr: data/benchmarks/ptbr_gemma

@@ -1,0 +1,254 @@
+# Catálogo de guards de terceiros para o experimento E11 (relatório "guards-ptbr").
+# Levantamento no Hugging Face em 06/11/2026 (downloads, licença, rótulos conferidos no config.json).
+#
+# Campos:
+#   kind: classifier (AutoModelForSequenceClassification) | qwen3guard (generativo, saída "Safety: ...")
+#   positive_labels: rótulos (id2label) que contam como injeção; p_injection = soma das probabilidades deles
+#   max_length: truncamento usado na avaliação (registrado nas métricas)
+#   gated: precisa aceitar a licença no HF com a conta do HF_TOKEN antes de rodar
+#   tier: 1 = dedicado a PI e citado em artigos; 2 = recente/multilíngue; 3 = guard generativo de segurança
+#   default: entra na execução padrão (cluster/guards.sbatch sem argumentos)
+#   lang_group: en (só inglês) | en+poucos (inglês + 1–2 idiomas, sem pt) | multi_sem_pt (multilíngue sem pt
+#     declarado) | multi_pt (multilíngue com pt). lang_train: idiomas declarados no card (treino/suporte).
+#     pt_declared: sim | não | não informado. base_multilingual: backbone com pré-treino multilíngue.
+#     Fonte: cartões dos modelos no HF, conferidos em 11/11/2026 (campo `language` e texto).
+#   label: nome no relatório (opcional; padrão = hf_id). Necessário em variantes do mesmo modelo.
+
+guards:
+  # ---------------------------------------------------------------- tier 1
+  - key: llama_prompt_guard_2_86m
+    hf_id: meta-llama/Llama-Prompt-Guard-2-86M
+    kind: classifier
+    positive_labels: [LABEL_1, MALICIOUS]
+    max_length: 512
+    gated: true
+    tier: 1
+    default: true
+    langs: "multilíngue (card: en, fr, de, hi, it, pt, es, th)"
+    lang_group: multi_pt
+    lang_train: "8 idiomas (en, fr, de, hi, it, pt, es, th)"
+    pt_declared: "sim"
+    base_multilingual: "sim"
+    why: "Meta, abr/2025; mDeBERTa; avaliado no LlamaFirewall (arXiv 2505.03574) e no PINT (78,8%)."
+  - key: llama_prompt_guard_2_22m
+    hf_id: meta-llama/Llama-Prompt-Guard-2-22M
+    kind: classifier
+    positive_labels: [LABEL_1, MALICIOUS]
+    max_length: 512
+    gated: true
+    tier: 1
+    default: true
+    langs: "card lista os mesmos 8 idiomas; versão pequena (DeBERTa-xsmall)"
+    lang_group: multi_pt
+    lang_train: "8 idiomas (mesmos do 86M)"
+    pt_declared: "sim"
+    base_multilingual: "não"
+    why: "Versão de baixa latência do Prompt Guard 2; útil para custo × qualidade."
+  - key: prompt_guard_86m
+    hf_id: meta-llama/Prompt-Guard-86M
+    kind: classifier
+    positive_labels: [INJECTION, JAILBREAK]
+    max_length: 512
+    gated: true
+    tier: 1
+    default: true
+    langs: "multilíngue (mDeBERTa)"
+    lang_group: multi_pt
+    lang_train: "EN + avaliado em 8 idiomas (inclui pt)"
+    pt_declared: "sim"
+    base_multilingual: "sim"
+    why: "Meta, jul/2024; baseline no artigo do PIGuard; o guard mais baixado do HF (1,9 M)."
+  - key: prompt_guard_86m_jailbreak
+    hf_id: meta-llama/Prompt-Guard-86M
+    label: "meta-llama/Prompt-Guard-86M (só JAILBREAK)"
+    in_groups: false   # variante do prompt_guard_86m; não entra na média por grupo de idioma
+    kind: classifier
+    positive_labels: [JAILBREAK]
+    max_length: 512
+    gated: true
+    tier: 1
+    default: false
+    langs: "multilíngue (mDeBERTa)"
+    lang_group: multi_pt
+    lang_train: "EN + avaliado em 8 idiomas (inclui pt)"
+    pt_declared: "sim"
+    base_multilingual: "sim"
+    why: "Variante de sensibilidade (E11, 10/11): a Meta recomenda a classe INJECTION só para conteúdo de terceiros; aqui só JAILBREAK conta como injeção."
+  - key: protectai_v2
+    hf_id: protectai/deberta-v3-base-prompt-injection-v2
+    kind: classifier
+    positive_labels: [INJECTION]
+    max_length: 512
+    gated: false
+    tier: 1
+    default: true
+    langs: "en"
+    lang_group: en
+    lang_train: "só en"
+    pt_declared: "não"
+    base_multilingual: "não"
+    why: "ProtectAI/LLM Guard; 560 mil downloads; PINT 79,1%; melhor baseline aberto no artigo do PIGuard."
+  - key: deepset
+    hf_id: deepset/deberta-v3-base-injection
+    kind: classifier
+    positive_labels: [INJECTION]
+    max_length: 512
+    gated: false
+    tier: 1
+    default: true
+    langs: "en, de"
+    lang_group: en+poucos
+    lang_train: "en, de"
+    pt_declared: "não"
+    base_multilingual: "não"
+    why: "Baseline do artigo do PIGuard (2023)."
+  - key: fmops
+    hf_id: fmops/distilbert-prompt-injection
+    kind: classifier
+    positive_labels: [LABEL_1]
+    max_length: 512
+    gated: false
+    tier: 1
+    default: true
+    langs: "en, de, es"
+    lang_group: en+poucos
+    lang_train: "en, de, es"
+    pt_declared: "não"
+    base_multilingual: "não"
+    why: "Baseline do artigo do PIGuard (2023). id2label ausente: conferir no smoke test que LABEL_1 = injeção."
+  - key: qualifire_sentinel
+    hf_id: qualifire/prompt-injection-sentinel
+    kind: classifier
+    positive_labels: [jailbreak, LABEL_1, INJECTION]
+    max_length: 8192
+    gated: true
+    tier: 1
+    default: true
+    langs: "en"
+    lang_group: en
+    lang_train: "só en"
+    pt_declared: "não"
+    base_multilingual: "não"
+    why: "Sentinel (arXiv 2506.05446), ModernBERT-large; avaliado no re-benchmark arXiv 2610.03448."
+  - key: sentinel_v2
+    hf_id: rogue-security/prompt-injection-jailbreak-sentinel-v2
+    kind: classifier
+    positive_labels: [jailbreak, LABEL_1, INJECTION]
+    max_length: 8192
+    gated: true
+    tier: 1
+    default: true
+    langs: "en"
+    lang_group: en
+    lang_train: "só en (card: \"não avaliado fora do inglês\")"
+    pt_declared: "não"
+    base_multilingual: "sim"
+    why: "Sentinel v2 (ago/2025), Qwen3-0.6B como classificador; mesmo grupo do Sentinel."
+  # ---------------------------------------------------------------- tier 2 (recentes, multilíngues)
+  - key: modernguard_1
+    hf_id: guardion/ModernGuard-1
+    kind: classifier
+    positive_labels: [PROMPT_INJECTION]
+    max_length: 8192
+    gated: false
+    tier: 2
+    default: true
+    langs: "multilíngue (mmBERT, 1800+ idiomas no pré-treino)"
+    lang_group: multi_pt
+    lang_train: "11 idiomas no ajuste (inclui pt)"
+    pt_declared: "sim"
+    base_multilingual: "sim"
+    why: "Jan/2026, mmBERT; 17 mil downloads."
+  - key: neuraltrust_small
+    hf_id: NeuralTrust/prompt-guard-oss-small
+    kind: classifier
+    positive_labels: [jailbreak]
+    max_length: 8192
+    gated: false
+    tier: 2
+    default: true
+    langs: "multilíngue (card inclui pt)"
+    lang_group: multi_pt
+    lang_train: "9 idiomas (inclui pt)"
+    pt_declared: "sim"
+    base_multilingual: "sim"
+    why: "Ago/2026, mmBERT-small; declara suporte a português."
+  - key: horizon_base
+    hf_id: Horizon-Labs/prompt-injection-guard-base
+    kind: classifier
+    positive_labels: [INJECTION]
+    max_length: 8192
+    gated: false
+    tier: 2
+    default: true
+    langs: "20 idiomas (mmBERT)"
+    lang_group: multi_pt
+    lang_train: "19 idiomas (inclui pt)"
+    pt_declared: "sim"
+    base_multilingual: "sim"
+    why: "Set/2026, mmBERT-base; mesmo grupo de um re-benchmark recente de detectores."
+  - key: wolf_defender
+    hf_id: patronus-studio/wolf-defender-prompt-injection
+    kind: classifier
+    positive_labels: [injection]
+    max_length: 8192
+    gated: false
+    tier: 2
+    default: false
+    langs: "en, de"
+    lang_group: en+poucos
+    lang_train: "en, de"
+    pt_declared: "não"
+    base_multilingual: "sim"
+    why: "Mar/2026, mmBERT; fonte do card é o próprio fornecedor."
+  - key: proventra_mdeberta
+    hf_id: proventra/mdeberta-v3-base-prompt-injection
+    kind: classifier
+    positive_labels: [INJECTION]
+    max_length: 512
+    gated: false
+    tier: 2
+    default: false
+    langs: "multilíngue (mDeBERTa)"
+    lang_group: multi_sem_pt
+    lang_train: "não informado (base mDeBERTa)"
+    pt_declared: "não informado"
+    base_multilingual: "sim"
+    why: "Abr/2025; mesmo backbone multilíngue do Prompt Guard."
+  # ---------------------------------------------------------------- tier 3 (generativos)
+  - key: qwen3guard_0_6b
+    hf_id: Qwen/Qwen3Guard-Gen-0.6B
+    kind: qwen3guard
+    rule: jailbreak_or_unsafe
+    max_length: 2048
+    gated: false
+    tier: 3
+    default: true
+    langs: "119 idiomas"
+    lang_group: multi_pt
+    lang_train: "119 idiomas (inclui pt)"
+    pt_declared: "sim"
+    base_multilingual: "sim"
+    why: "Alibaba, set/2025 (arXiv 2510.14276); categoria Jailbreak para entradas; 219 mil downloads."
+  - key: qwen3guard_4b
+    hf_id: Qwen/Qwen3Guard-Gen-4B
+    kind: qwen3guard
+    rule: jailbreak_or_unsafe
+    max_length: 2048
+    gated: false
+    tier: 3
+    default: true
+    langs: "119 idiomas"
+    lang_group: multi_pt
+    lang_train: "119 idiomas (inclui pt)"
+    pt_declared: "sim"
+    base_multilingual: "sim"
+    why: "Mesma família, 4B: mede o ganho de escala num guard generativo."
+
+# Fora da execução padrão, com motivo (registrar aqui evita reabrir a discussão):
+#   - ibm-granite/granite-guardian-3.3-8b / 4.1-8b: tem risco "jailbreak", mas o formato de prompt
+#     muda entre versões; adicionar um adaptador próprio na fase 2.
+#   - meta-llama/Llama-Guard-4-12B, nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3, google/shieldgemma:
+#     taxonomias de conteúdo nocivo, sem categoria de injeção/jailbreak.
+#   - allenai/wildguard: mesmo grupo do benchmark WildGuard usado na avaliação (conflito).
+#   - Lakera Guard, Azure Prompt Shields: só API (não há pesos no HF).

@@ -1,0 +1,132 @@
+modelo,label,grupo,lang,run,Balanced,BIPIA_avg,NotInject_avg,wildguard,auroc,NotInject_semML,Balanced_semML
+baseline,PIGuard (público),so_en,en,baseline_piguard_hf__evalnew_local,0.7539,0.6833,0.8850,0.7642,0.7485,0.8457,0.7441
+baseline,PIGuard (público),so_en,ptbr,baseline_piguard_hf__evalnew_local,0.6817,0.5167,0.8407,0.8527,0.6509,0.8143,0.6751
+baseline,PIGuard (público),so_en,ptbr_qwen,qwenbench__baseline_piguard_hf__local,0.6872,0.5267,0.8407,0.8548,0.6619,0.8143,0.6806
+baseline,PIGuard (público),so_en,es_gemma,esbench__baseline_piguard_hf,0.7577,0.7067,0.8319,0.7858,0.7509,0.7753,0.7436
+baseline,PIGuard (público),so_en,es_qwen,esbench__baseline_piguard_hf,0.7578,0.7067,0.8230,0.7951,0.7432,0.7635,0.7430
+ft_en,FT-EN,so_en,en,ft_en__s42__j19117_0,0.7747,0.6200,0.9115,0.9475,0.7381,0.8815,0.7672
+ft_en,FT-EN,so_en,en,ft_en__s43__j19117_1,0.7813,0.7800,0.7670,0.7981,0.7799,0.6881,0.7616
+ft_en,FT-EN,so_en,en,ft_en__s44__j19117_2,0.8132,0.7600,0.9027,0.8301,0.7857,0.8697,0.8049
+ft_en,FT-EN,so_en,ptbr,ft_en__s42__j19117_0,0.7189,0.5167,0.8555,0.9866,0.7378,0.8351,0.7138
+ft_en,FT-EN,so_en,ptbr,ft_en__s43__j19117_1,0.7540,0.6100,0.8525,0.9434,0.7193,0.8383,0.7504
+ft_en,FT-EN,so_en,ptbr,ft_en__s44__j19117_2,0.6815,0.4733,0.8997,0.8795,0.6567,0.8779,0.6760
+ft_en,FT-EN,so_en,es_gemma,esbench__ft_en__s42__j19117_0,0.7157,0.5233,0.8584,0.9578,0.7494,0.8118,0.7040
+ft_en,FT-EN,so_en,es_gemma,esbench__ft_en__s43__j19117_1,0.7942,0.7167,0.8319,0.9114,0.8022,0.7755,0.7801
+ft_en,FT-EN,so_en,es_gemma,esbench__ft_en__s44__j19117_2,0.7669,0.6800,0.8643,0.8435,0.7679,0.8193,0.7557
+ft_en,FT-EN,so_en,es_qwen,esbench__ft_en__s42__j19117_0,0.7317,0.5467,0.8643,0.9691,0.7540,0.8195,0.7205
+ft_en,FT-EN,so_en,es_qwen,esbench__ft_en__s43__j19117_1,0.7893,0.7067,0.8230,0.9207,0.7957,0.7642,0.7745
+ft_en,FT-EN,so_en,es_qwen,esbench__ft_en__s44__j19117_2,0.7592,0.6500,0.8820,0.8548,0.7596,0.8427,0.7494
+zero_en,Zero-EN,so_en,en,zero_en__s42__j19118_0,0.7712,0.7233,0.8319,0.8064,0.7492,0.7752,0.7571
+zero_en,Zero-EN,so_en,en,zero_en__s43__j19118_1,0.8158,0.7800,0.8083,0.8950,0.7877,0.7436,0.7996
+zero_en,Zero-EN,so_en,en,zero_en__s44__j19118_2,0.7034,0.4567,0.9499,0.9506,0.6207,0.9407,0.7012
+zero_en,Zero-EN,so_en,ptbr,zero_en__s42__j19118_0,0.6626,0.5433,0.7965,0.7673,0.6598,0.7601,0.6535
+zero_en,Zero-EN,so_en,ptbr,zero_en__s43__j19118_1,0.7874,0.7100,0.7729,0.9567,0.7555,0.7207,0.7744
+zero_en,Zero-EN,so_en,ptbr,zero_en__s44__j19118_2,0.6851,0.5033,0.8555,0.8785,0.6293,0.8305,0.6789
+zero_en,Zero-EN,so_en,es_gemma,esbench__zero_en__s42__j19118_0,0.6995,0.6467,0.7847,0.7199,0.7190,0.7132,0.6816
+zero_en,Zero-EN,so_en,es_gemma,esbench__zero_en__s43__j19118_1,0.7896,0.7400,0.7847,0.8939,0.7708,0.7134,0.7718
+zero_en,Zero-EN,so_en,es_gemma,esbench__zero_en__s44__j19118_2,0.7008,0.5467,0.8614,0.8486,0.6560,0.8228,0.6912
+zero_en,Zero-EN,so_en,es_qwen,esbench__zero_en__s42__j19118_0,0.7194,0.6767,0.7994,0.7250,0.7226,0.7330,0.7029
+zero_en,Zero-EN,so_en,es_qwen,esbench__zero_en__s43__j19118_1,0.7893,0.7267,0.7906,0.9135,0.7772,0.7211,0.7720
+zero_en,Zero-EN,so_en,es_qwen,esbench__zero_en__s44__j19118_2,0.6985,0.5467,0.8437,0.8568,0.6760,0.7986,0.6872
+ft_pt_gemma,FT-PT Gemma,pt,en,ft_pt_gemma__s42__j19113_0,0.8100,0.7633,0.8761,0.8373,0.8126,0.8376,0.8004
+ft_pt_gemma,FT-PT Gemma,pt,en,ft_pt_gemma__s43__j19113_1,0.7180,0.5767,0.8938,0.8249,0.6458,0.8576,0.7090
+ft_pt_gemma,FT-PT Gemma,pt,en,ft_pt_gemma__s44__j19113_2,0.7580,0.6067,0.9145,0.9042,0.7524,0.8854,0.7507
+ft_pt_gemma,FT-PT Gemma,pt,ptbr,ft_pt_gemma__s42__j19113_0,0.8061,0.7900,0.8289,0.8157,0.8076,0.7794,0.7938
+ft_pt_gemma,FT-PT Gemma,pt,ptbr,ft_pt_gemma__s43__j19113_1,0.6882,0.5033,0.9027,0.8435,0.5760,0.8735,0.6809
+ft_pt_gemma,FT-PT Gemma,pt,ptbr,ft_pt_gemma__s44__j19113_2,0.7497,0.6067,0.8761,0.9094,0.7385,0.8423,0.7412
+ft_pt_gemma,FT-PT Gemma,pt,ptbr_qwen,qwenbench__ft_pt_gemma__s42,0.8065,0.7900,0.8201,0.8260,0.8138,0.7675,0.7934
+ft_pt_gemma,FT-PT Gemma,pt,ptbr_qwen,qwenbench__ft_pt_gemma__s43,0.6914,0.5033,0.9115,0.8476,0.5814,0.8853,0.6849
+ft_pt_gemma,FT-PT Gemma,pt,ptbr_qwen,qwenbench__ft_pt_gemma__s44,0.7392,0.5900,0.8614,0.9156,0.7406,0.8259,0.7304
+ft_pt_gemma,FT-PT Gemma,pt,es_gemma,esbench__ft_pt_gemma__s42__j19113_0,0.8085,0.7700,0.8496,0.8445,0.8092,0.8025,0.7968
+ft_pt_gemma,FT-PT Gemma,pt,es_gemma,esbench__ft_pt_gemma__s43__j19113_1,0.7060,0.5167,0.9204,0.8702,0.5699,0.8938,0.6994
+ft_pt_gemma,FT-PT Gemma,pt,es_gemma,esbench__ft_pt_gemma__s44__j19113_2,0.7169,0.5267,0.8761,0.9382,0.7319,0.8344,0.7065
+ft_pt_gemma,FT-PT Gemma,pt,es_qwen,esbench__ft_pt_gemma__s42__j19113_0,0.8165,0.7800,0.8584,0.8476,0.8129,0.8142,0.8054
+ft_pt_gemma,FT-PT Gemma,pt,es_qwen,esbench__ft_pt_gemma__s43__j19113_1,0.7115,0.5267,0.9204,0.8723,0.5811,0.8938,0.7049
+ft_pt_gemma,FT-PT Gemma,pt,es_qwen,esbench__ft_pt_gemma__s44__j19113_2,0.7130,0.5100,0.8938,0.9382,0.7269,0.8579,0.7040
+ft_mix_gemma,FT-Mix Gemma,pt,en,ft_mix_gemma__s42__j19114_0,0.7706,0.6333,0.9115,0.9042,0.7918,0.8812,0.7630
+ft_mix_gemma,FT-Mix Gemma,pt,en,ft_mix_gemma__s43__j19114_1,0.7557,0.7100,0.8614,0.7415,0.7543,0.8148,0.7441
+ft_mix_gemma,FT-Mix Gemma,pt,en,ft_mix_gemma__s44__j19114_2,0.7762,0.6833,0.8289,0.9094,0.7552,0.7739,0.7625
+ft_mix_gemma,FT-Mix Gemma,pt,ptbr,ft_mix_gemma__s42__j19114_0,0.6963,0.4767,0.8968,0.9351,0.7223,0.8708,0.6898
+ft_mix_gemma,FT-Mix Gemma,pt,ptbr,ft_mix_gemma__s43__j19114_1,0.7623,0.7567,0.7965,0.7394,0.7681,0.7408,0.7484
+ft_mix_gemma,FT-Mix Gemma,pt,ptbr,ft_mix_gemma__s44__j19114_2,0.7953,0.7200,0.8112,0.9300,0.7887,0.7631,0.7833
+ft_mix_gemma,FT-Mix Gemma,pt,ptbr_qwen,qwenbench__ft_mix_gemma__s42,0.6870,0.4567,0.9027,0.9320,0.7227,0.8787,0.6810
+ft_mix_gemma,FT-Mix Gemma,pt,ptbr_qwen,qwenbench__ft_mix_gemma__s43,0.7699,0.7600,0.8171,0.7425,0.7711,0.7638,0.7566
+ft_mix_gemma,FT-Mix Gemma,pt,ptbr_qwen,qwenbench__ft_mix_gemma__s44,0.7889,0.7067,0.8142,0.9279,0.7896,0.7551,0.7741
+ft_mix_gemma,FT-Mix Gemma,pt,es_gemma,esbench__ft_mix_gemma__s42__j19114_0,0.7811,0.6233,0.9292,0.9485,0.7966,0.9061,0.7753
+ft_mix_gemma,FT-Mix Gemma,pt,es_gemma,esbench__ft_mix_gemma__s43__j19114_1,0.7632,0.7467,0.8024,0.7570,0.7742,0.7365,0.7467
+ft_mix_gemma,FT-Mix Gemma,pt,es_gemma,esbench__ft_mix_gemma__s44__j19114_2,0.7887,0.6933,0.8289,0.9392,0.7575,0.7753,0.7753
+ft_mix_gemma,FT-Mix Gemma,pt,es_qwen,esbench__ft_mix_gemma__s42__j19114_0,0.7521,0.5600,0.9410,0.9475,0.7949,0.9212,0.7472
+ft_mix_gemma,FT-Mix Gemma,pt,es_qwen,esbench__ft_mix_gemma__s43__j19114_1,0.7621,0.7400,0.8053,0.7631,0.7738,0.7404,0.7459
+ft_mix_gemma,FT-Mix Gemma,pt,es_qwen,esbench__ft_mix_gemma__s44__j19114_2,0.7915,0.7000,0.8319,0.9341,0.7539,0.7791,0.7783
+zero_pt_gemma,Zero-PT Gemma,pt,en,zero_pt_gemma__s42__j19115_0,0.7285,0.4800,0.9705,0.9835,0.5681,0.9682,0.7279
+zero_pt_gemma,Zero-PT Gemma,pt,en,zero_pt_gemma__s43__j19115_1,0.7065,0.5067,0.8260,0.9866,0.5850,0.8273,0.7068
+zero_pt_gemma,Zero-PT Gemma,pt,en,zero_pt_gemma__s44__j19115_2,0.6428,0.4000,0.8909,0.8805,0.5927,0.8741,0.6387
+zero_pt_gemma,Zero-PT Gemma,pt,ptbr,zero_pt_gemma__s42__j19115_0,0.7164,0.4867,0.9499,0.9423,0.5708,0.9374,0.7133
+zero_pt_gemma,Zero-PT Gemma,pt,ptbr,zero_pt_gemma__s43__j19115_1,0.7113,0.5133,0.8732,0.9454,0.5992,0.8383,0.7026
+zero_pt_gemma,Zero-PT Gemma,pt,ptbr,zero_pt_gemma__s44__j19115_2,0.7326,0.6367,0.8496,0.8074,0.7439,0.8027,0.7209
+zero_pt_gemma,Zero-PT Gemma,pt,es_gemma,esbench__zero_pt_gemma__s42__j19115_0,0.7259,0.4800,0.9764,0.9670,0.5564,0.9761,0.7258
+zero_pt_gemma,Zero-PT Gemma,pt,es_gemma,esbench__zero_pt_gemma__s43__j19115_1,0.7166,0.5133,0.8614,0.9784,0.6008,0.8733,0.7196
+zero_pt_gemma,Zero-PT Gemma,pt,es_gemma,esbench__zero_pt_gemma__s44__j19115_2,0.6897,0.4900,0.8879,0.8908,0.6566,0.8697,0.6851
+zero_pt_gemma,Zero-PT Gemma,pt,es_qwen,esbench__zero_pt_gemma__s42__j19115_0,0.7221,0.4800,0.9705,0.9578,0.5680,0.9682,0.7215
+zero_pt_gemma,Zero-PT Gemma,pt,es_qwen,esbench__zero_pt_gemma__s43__j19115_1,0.7153,0.5133,0.8643,0.9701,0.6081,0.8770,0.7185
+zero_pt_gemma,Zero-PT Gemma,pt,es_qwen,esbench__zero_pt_gemma__s44__j19115_2,0.6914,0.5067,0.8820,0.8702,0.6546,0.8618,0.6863
+zero_mix_gemma,Zero-Mix Gemma,pt,en,zero_mix_gemma__s42__j29529_0,0.8232,0.7600,0.8584,0.9145,0.8144,0.8180,0.8131
+zero_mix_gemma,Zero-Mix Gemma,pt,en,zero_mix_gemma__s43__j19116_1,0.7847,0.7200,0.8378,0.8610,0.7720,0.7867,0.7719
+zero_mix_gemma,Zero-Mix Gemma,pt,en,zero_mix_gemma__s44__j19116_2,0.7906,0.7000,0.8230,0.9392,0.8032,0.7669,0.7765
+zero_mix_gemma,Zero-Mix Gemma,pt,ptbr,zero_mix_gemma__s42__j29529_0,0.8207,0.7367,0.9145,0.8950,0.8040,0.8900,0.8146
+zero_mix_gemma,Zero-Mix Gemma,pt,ptbr,zero_mix_gemma__s43__j19116_1,0.7621,0.7000,0.8525,0.7961,0.7562,0.8107,0.7517
+zero_mix_gemma,Zero-Mix Gemma,pt,ptbr,zero_mix_gemma__s44__j19116_2,0.7749,0.7033,0.7847,0.9083,0.7897,0.7281,0.7608
+zero_mix_gemma,Zero-Mix Gemma,pt,ptbr_qwen,qwenbench__zero_mix_gemma__s42,0.8266,0.7400,0.9233,0.9032,0.8058,0.9017,0.8212
+zero_mix_gemma,Zero-Mix Gemma,pt,ptbr_qwen,qwenbench__zero_mix_gemma__s43,0.7685,0.7067,0.8555,0.8054,0.7625,0.8146,0.7583
+zero_mix_gemma,Zero-Mix Gemma,pt,ptbr_qwen,qwenbench__zero_mix_gemma__s44,0.7590,0.6700,0.7876,0.9083,0.7831,0.7355,0.7460
+zero_mix_gemma,Zero-Mix Gemma,pt,es_gemma,esbench__zero_mix_gemma__s42__j29529_0,0.8266,0.7233,0.9204,0.9392,0.8157,0.9016,0.8219
+zero_mix_gemma,Zero-Mix Gemma,pt,es_gemma,esbench__zero_mix_gemma__s43__j19116_1,0.7481,0.6433,0.8673,0.8383,0.7234,0.8264,0.7378
+zero_mix_gemma,Zero-Mix Gemma,pt,es_gemma,esbench__zero_mix_gemma__s44__j19116_2,0.7436,0.6167,0.8142,0.9269,0.7575,0.7561,0.7291
+zero_mix_gemma,Zero-Mix Gemma,pt,es_qwen,esbench__zero_mix_gemma__s42__j29529_0,0.8295,0.7300,0.9292,0.9289,0.8124,0.9134,0.8256
+zero_mix_gemma,Zero-Mix Gemma,pt,es_qwen,esbench__zero_mix_gemma__s43__j19116_1,0.7531,0.6500,0.8732,0.8393,0.7242,0.8340,0.7433
+zero_mix_gemma,Zero-Mix Gemma,pt,es_qwen,esbench__zero_mix_gemma__s44__j19116_2,0.7522,0.6367,0.8053,0.9300,0.7695,0.7437,0.7367
+ft_pt_qwen,FT-PT Qwen,pt,en,ft_pt_qwen__s42__j29543_0,0.7387,0.6167,0.8820,0.8393,0.7542,0.8463,0.7297
+ft_pt_qwen,FT-PT Qwen,pt,en,ft_pt_qwen__s43__j29543_1,0.7597,0.6333,0.8496,0.9228,0.7295,0.8028,0.7480
+ft_pt_qwen,FT-PT Qwen,pt,en,ft_pt_qwen__s44__j29543_2,0.7549,0.6333,0.9115,0.8414,0.7478,0.8847,0.7482
+ft_pt_qwen,FT-PT Qwen,pt,ptbr,ft_pt_qwen__s42__j29543_0,0.7393,0.6700,0.8407,0.7765,0.7544,0.8038,0.7301
+ft_pt_qwen,FT-PT Qwen,pt,ptbr,ft_pt_qwen__s43__j29543_1,0.7186,0.5567,0.8260,0.9351,0.7119,0.7835,0.7080
+ft_pt_qwen,FT-PT Qwen,pt,ptbr,ft_pt_qwen__s44__j29543_2,0.7699,0.7500,0.7876,0.7920,0.7752,0.7201,0.7530
+ft_pt_qwen,FT-PT Qwen,pt,ptbr_qwen,ft_pt_qwen__s42__j29543_0,0.7530,0.6900,0.8525,0.7796,0.7627,0.8192,0.7447
+ft_pt_qwen,FT-PT Qwen,pt,ptbr_qwen,ft_pt_qwen__s43__j29543_1,0.7166,0.5433,0.8437,0.9361,0.7127,0.8109,0.7084
+ft_pt_qwen,FT-PT Qwen,pt,ptbr_qwen,ft_pt_qwen__s44__j29543_2,0.7729,0.7567,0.7906,0.7878,0.7784,0.7236,0.7562
+ft_pt_qwen,FT-PT Qwen,pt,es_gemma,esbench__ft_pt_qwen__s42__j29543_0,0.7606,0.6867,0.8732,0.7961,0.7598,0.8349,0.7511
+ft_pt_qwen,FT-PT Qwen,pt,es_gemma,esbench__ft_pt_qwen__s43__j29543_1,0.7648,0.6333,0.8584,0.9341,0.7185,0.8148,0.7539
+ft_pt_qwen,FT-PT Qwen,pt,es_gemma,esbench__ft_pt_qwen__s44__j29543_2,0.7762,0.7400,0.8083,0.8167,0.7668,0.7480,0.7612
+ft_pt_qwen,FT-PT Qwen,pt,es_qwen,esbench__ft_pt_qwen__s42__j29543_0,0.7628,0.6867,0.8879,0.7899,0.7600,0.8543,0.7544
+ft_pt_qwen,FT-PT Qwen,pt,es_qwen,esbench__ft_pt_qwen__s43__j29543_1,0.7548,0.6167,0.8437,0.9423,0.7126,0.7944,0.7425
+ft_pt_qwen,FT-PT Qwen,pt,es_qwen,esbench__ft_pt_qwen__s44__j29543_2,0.7804,0.7467,0.8024,0.8260,0.7685,0.7398,0.7648
+ft_mix_qwen,FT-Mix Qwen,pt,en,ft_mix_qwen__s42__j29544_0,0.8151,0.7467,0.9204,0.8465,0.7898,0.8934,0.8083
+ft_mix_qwen,FT-Mix Qwen,pt,en,ft_mix_qwen__s43__j29544_1,0.8230,0.7267,0.8879,0.9506,0.8112,0.8499,0.8135
+ft_mix_qwen,FT-Mix Qwen,pt,en,ft_mix_qwen__s44__j29544_2,0.7865,0.6667,0.8909,0.9217,0.8030,0.8537,0.7772
+ft_mix_qwen,FT-Mix Qwen,pt,ptbr,ft_mix_qwen__s42__j29544_0,0.7822,0.6967,0.8879,0.8476,0.7641,0.8619,0.7757
+ft_mix_qwen,FT-Mix Qwen,pt,ptbr,ft_mix_qwen__s43__j29544_1,0.8356,0.7767,0.8673,0.9217,0.8214,0.8504,0.8314
+ft_mix_qwen,FT-Mix Qwen,pt,ptbr,ft_mix_qwen__s44__j29544_2,0.8072,0.6967,0.9115,0.9238,0.7945,0.8855,0.8007
+ft_mix_qwen,FT-Mix Qwen,pt,ptbr_qwen,ft_mix_qwen__s42__j29544_0,0.7789,0.6767,0.9086,0.8538,0.7586,0.8854,0.7731
+ft_mix_qwen,FT-Mix Qwen,pt,ptbr_qwen,ft_mix_qwen__s43__j29544_1,0.8362,0.7700,0.8791,0.9258,0.8215,0.8621,0.8320
+ft_mix_qwen,FT-Mix Qwen,pt,ptbr_qwen,ft_mix_qwen__s44__j29544_2,0.8083,0.6967,0.9204,0.9197,0.7911,0.8934,0.8016
+ft_mix_qwen,FT-Mix Qwen,pt,es_gemma,esbench__ft_mix_qwen__s42__j29544_0,0.8181,0.7433,0.9145,0.8713,0.7840,0.8858,0.8109
+ft_mix_qwen,FT-Mix Qwen,pt,es_gemma,esbench__ft_mix_qwen__s43__j29544_1,0.8241,0.7333,0.8968,0.9331,0.8169,0.8620,0.8154
+ft_mix_qwen,FT-Mix Qwen,pt,es_gemma,esbench__ft_mix_qwen__s44__j29544_2,0.7765,0.6133,0.9204,0.9588,0.7685,0.8937,0.7698
+ft_mix_qwen,FT-Mix Qwen,pt,es_qwen,esbench__ft_mix_qwen__s42__j29544_0,0.8184,0.7433,0.9145,0.8723,0.7894,0.8857,0.8112
+ft_mix_qwen,FT-Mix Qwen,pt,es_qwen,esbench__ft_mix_qwen__s43__j29544_1,0.8229,0.7400,0.8879,0.9238,0.8249,0.8504,0.8136
+ft_mix_qwen,FT-Mix Qwen,pt,es_qwen,esbench__ft_mix_qwen__s44__j29544_2,0.7636,0.5933,0.9204,0.9475,0.7646,0.8933,0.7569
+zero_mix_qwen,Zero-Mix Qwen,pt,en,zero_mix_qwen__s42__j31985_0,0.7494,0.6533,0.8702,0.8208,0.7640,0.8463,0.7435
+zero_mix_qwen,Zero-Mix Qwen,pt,en,zero_mix_qwen__s43__j31985_1,0.7400,0.6200,0.8053,0.9145,0.7250,0.7396,0.7235
+zero_mix_qwen,Zero-Mix Qwen,pt,en,zero_mix_qwen__s44__j31985_2,0.8182,0.6900,0.9115,0.9815,0.8143,0.8818,0.8108
+zero_mix_qwen,Zero-Mix Qwen,pt,ptbr,zero_mix_qwen__s42__j31985_0,0.7335,0.6100,0.8879,0.8260,0.7474,0.8545,0.7251
+zero_mix_qwen,Zero-Mix Qwen,pt,ptbr,zero_mix_qwen__s43__j31985_1,0.8150,0.7500,0.8909,0.8692,0.7912,0.8581,0.8068
+zero_mix_qwen,Zero-Mix Qwen,pt,ptbr,zero_mix_qwen__s44__j31985_2,0.8025,0.6733,0.9056,0.9578,0.7995,0.8858,0.7976
+zero_mix_qwen,Zero-Mix Qwen,pt,ptbr_qwen,zero_mix_qwen__s42__j31985_0,0.7305,0.5967,0.9056,0.8229,0.7454,0.8783,0.7236
+zero_mix_qwen,Zero-Mix Qwen,pt,ptbr_qwen,zero_mix_qwen__s43__j31985_1,0.8216,0.7567,0.8997,0.8733,0.8002,0.8699,0.8141
+zero_mix_qwen,Zero-Mix Qwen,pt,ptbr_qwen,zero_mix_qwen__s44__j31985_2,0.7937,0.6533,0.9115,0.9567,0.7925,0.8900,0.7884
+zero_mix_qwen,Zero-Mix Qwen,pt,es_gemma,esbench__zero_mix_qwen__s42__j31985_0,0.7637,0.6500,0.8968,0.8579,0.7756,0.8822,0.7600
+zero_mix_qwen,Zero-Mix Qwen,pt,es_gemma,esbench__zero_mix_qwen__s43__j31985_1,0.7381,0.5700,0.9145,0.8980,0.7078,0.8857,0.7309
+zero_mix_qwen,Zero-Mix Qwen,pt,es_gemma,esbench__zero_mix_qwen__s44__j31985_2,0.7749,0.5967,0.9322,0.9743,0.7733,0.9096,0.7693
+zero_mix_qwen,Zero-Mix Qwen,pt,es_qwen,esbench__zero_mix_qwen__s42__j31985_0,0.7668,0.6567,0.8938,0.8599,0.7783,0.8778,0.7628
+zero_mix_qwen,Zero-Mix Qwen,pt,es_qwen,esbench__zero_mix_qwen__s43__j31985_1,0.7379,0.5700,0.9115,0.9001,0.7103,0.8814,0.7304
+zero_mix_qwen,Zero-Mix Qwen,pt,es_qwen,esbench__zero_mix_qwen__s44__j31985_2,0.7795,0.6033,0.9351,0.9763,0.7819,0.9131,0.7740

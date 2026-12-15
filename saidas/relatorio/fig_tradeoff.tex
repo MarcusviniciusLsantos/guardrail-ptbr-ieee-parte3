@@ -1,0 +1,32 @@
+\begin{tikzpicture}\begin{axis}[width=\columnwidth, height=6.2cm, xlabel={Acurácia em benignos, FP$_{avg}$ (\%)}, ylabel={Detecção, BIPIA$_{avg}$ (\%)}, xlabel style={font=\footnotesize}, ylabel style={font=\footnotesize}, tick label style={font=\scriptsize}, xmin=80, xmax=98, ymin=10, ymax=85, grid=both, grid style={gray!20}]
+\addplot[only marks, mark=*, mark size=2.3pt, color=gray!60] coordinates {(84.67,51.67)};
+\addplot[only marks, mark=square*, mark size=2.3pt, color=gray!60] coordinates {(82.46,68.33)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=blue!65] coordinates {(90.31,79.33)};
+\addplot[only marks, mark=square*, mark size=2.3pt, color=blue!65] coordinates {(88.43,77.33)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=cyan!60!black] coordinates {(87.90,58.33)};
+\addplot[only marks, mark=square*, mark size=2.3pt, color=cyan!60!black] coordinates {(86.67,61.67)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=orange!75] coordinates {(85.03,71.67)};
+\addplot[only marks, mark=square*, mark size=2.3pt, color=orange!75] coordinates {(90.85,47.33)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=green!50!black] coordinates {(94.07,58.33)};
+\addplot[only marks, mark=square*, mark size=2.3pt, color=green!50!black] coordinates {(91.12,54.33)};
+\addplot[only marks, mark=*, mark size=2.3pt, color=red!60] coordinates {(89.11,16.67)};
+\addplot[only marks, mark=square*, mark size=2.3pt, color=red!60] coordinates {(82.33,71.67)};
+\draw[gray!60, dashed, -{Stealth[length=1.6mm]}] (axis cs:82.46,68.33) -- (axis cs:84.67,51.67);
+\draw[blue!65, dashed, -{Stealth[length=1.6mm]}] (axis cs:88.43,77.33) -- (axis cs:90.31,79.33);
+\draw[cyan!60!black, dashed, -{Stealth[length=1.6mm]}] (axis cs:86.67,61.67) -- (axis cs:87.90,58.33);
+\draw[orange!75, dashed, -{Stealth[length=1.6mm]}] (axis cs:90.85,47.33) -- (axis cs:85.03,71.67);
+\draw[green!50!black, dashed, -{Stealth[length=1.6mm]}] (axis cs:91.12,54.33) -- (axis cs:94.07,58.33);
+\draw[red!60, dashed, -{Stealth[length=1.6mm]}] (axis cs:82.33,71.67) -- (axis cs:89.11,16.67);
+\node[font=\tiny, anchor=south, inner sep=1.5pt, text=gray!60] at (axis cs:84.67,51.67) {Baseline};
+\node[font=\tiny, anchor=north, inner sep=1.5pt, text=gray!60] at (axis cs:82.46,68.33) {Baseline};
+\node[font=\tiny, anchor=south, inner sep=1.5pt, text=blue!65] at (axis cs:90.31,79.33) {FT-PT};
+\node[font=\tiny, anchor=north, inner sep=1.5pt, text=blue!65] at (axis cs:88.43,77.33) {FT-PT};
+\node[font=\tiny, anchor=south, inner sep=1.5pt, text=cyan!60!black] at (axis cs:87.90,58.33) {FT-Mix};
+\node[font=\tiny, anchor=north, inner sep=1.5pt, text=cyan!60!black] at (axis cs:86.67,61.67) {FT-Mix};
+\node[font=\tiny, anchor=south, inner sep=1.5pt, text=orange!75] at (axis cs:85.03,71.67) {Zero-PT};
+\node[font=\tiny, anchor=north, inner sep=1.5pt, text=orange!75] at (axis cs:90.85,47.33) {Zero-PT};
+\node[font=\tiny, anchor=south, inner sep=1.5pt, text=green!50!black] at (axis cs:94.07,58.33) {Zero-Mix};
+\node[font=\tiny, anchor=north, inner sep=1.5pt, text=green!50!black] at (axis cs:91.12,54.33) {Zero-Mix};
+\node[font=\tiny, anchor=south, inner sep=1.5pt, text=red!60] at (axis cs:89.11,16.67) {FT-EN};
+\node[font=\tiny, anchor=north, inner sep=1.5pt, text=red!60] at (axis cs:82.33,71.67) {FT-EN};
+\end{axis}\end{tikzpicture}

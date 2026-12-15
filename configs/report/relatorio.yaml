@@ -1,0 +1,38 @@
+# Quais execuções (results/runs/<run_id>) alimentam cada modelo do relatório.
+# Trocar uma execução aqui e rodar `make figuras` atualiza figuras, tabelas e números.
+# Para média de sementes, liste várias execuções em `runs` (o gerador tira a média e reporta o desvio).
+output_dir: saidas/relatorio
+# Escopo: só entram execuções marcadas com este relatório e avaliadas nestes benchmarks.
+# Resultados de outras traduções (ex.: ptbr_v1 de agosto) ficam no repo, mas o gerador os recusa.
+report_id: gemma-ptbr
+allowed_eval:
+  en: data/benchmarks/en
+  ptbr: data/benchmarks/ptbr_gemma
+models:
+  - key: baseline
+    label: Baseline
+    runs: [legacy__baseline_piguard_hf__compare]
+  - key: ft_pt
+    label: FT-PT
+    runs: [legacy__ft_pt_gemma__j17661]
+  - key: ft_mix
+    label: FT-Mix
+    runs: [legacy__ft_mix_gemma__j17662]
+  - key: zero_pt
+    label: Zero-PT
+    runs: [reeval__zero_pt_gemma__nov01]   # mesmo checkpoint do legacy, avaliador novo (idêntico; P0-1)
+  - key: zero_mix
+    label: Zero-Mix
+    runs: [reeval__zero_mix_gemma__nov02]  # idem
+  - key: ft_en
+    label: FT-EN
+    runs: [ft_en__s42__j19067]
+langs: [ptbr, en]
+# Execuções repetidas da mesma configuração (variância entre execuções)
+repeat_pairs:
+  - label: FT-PT
+    runs: [legacy__ft_pt_gemma__j16730, legacy__ft_pt_gemma__j17661]
+    lang: ptbr
+# Curvas de treino/validação
+curves: [ft_pt, ft_mix, zero_pt, zero_mix]
+translation_summary: results/translation_quality/summary_by_set.csv

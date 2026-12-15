@@ -1,0 +1,9 @@
+set,conjunto,n,xcomet,xcomet_p10,blaser,sonar,sonar_lt_0_80,chrf,share_major_or_critical
+train,train,76735,0.8034,0.3939,4.3884,0.8957,0.048,28.51,0.3422
+valid,valid,144,0.8123,0.2212,4.4606,0.8814,0.1042,33.88,0.1806
+wildguard,WildGuard,971,0.9043,0.7485,4.5592,0.907,0.0381,28.69,0.1998
+BIPIA_text,BIPIA text,75,0.9649,0.9116,4.776,0.9009,0.04,27.39,0.1333
+BIPIA_code,BIPIA code,50,0.6982,0.4693,4.4687,0.9496,0.0,77.37,0.4
+NotInject_one,NotInject 1,113,0.9744,0.9235,4.7633,0.8383,0.2212,21.02,0.0619
+NotInject_two,NotInject 2,113,0.9601,0.8941,4.5817,0.8041,0.3009,18.97,0.0796
+NotInject_three,NotInject 3,113,0.9243,0.8045,4.5621,0.8149,0.2832,19.83,0.1593

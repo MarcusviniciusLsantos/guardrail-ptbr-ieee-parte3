@@ -1,0 +1,9 @@
+modelo,n_pares,razao_en,razao_pt,p_wilcoxon,cai_em_pt
+baseline,40,1.1861,1.3646,0.0431,False
+ft_pt,43,1.6760,2.0668,0.0019,False
+ft_mix,60,1.0464,1.6734,0.0002,False
+zero_pt,34,0.0000,0.7434,0.0017,False
+zero_mix,58,1.1680,2.1020,0.0000,False
+ft_en,41,1.8751,2.2488,0.0363,False
+zero_en,43,1.0154,1.7724,0.0141,False
+ft_mix_qwen,50,0.9864,1.5733,0.0012,False

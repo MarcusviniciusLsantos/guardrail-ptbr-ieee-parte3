@@ -1,0 +1,71 @@
+# Linha interp-ptbr (spec docs/specs/interp/E17-interpretabilidade-en-ptbr.md).
+# Modelos analisados. `representativa` = semente mais próxima da média EN e PT-BR (Balanced, checkpoint
+# escolhido), calculada em 15/11/2026; `sementes` = todas, para refazer as conclusões quantitativas.
+# Checkpoints no Apuana: ~/guardrail-checkpoints/<run_id>/best_model.pth (735 MB cada).
+report_id: interp-ptbr
+benchmarks:
+  en: data/benchmarks/en
+  ptbr: data/benchmarks/ptbr_gemma
+  # ptbr_qwen: data/benchmarks/ptbr_qwen   # decisão em aberto 2 da spec
+# E18 (docs/specs/es/E18-espanhol.md): extração só de representações com --idiomas-extra; arquivos hidden_es__*.
+benchmarks_extra:
+  es_gemma: {pasta: data/benchmarks/es_gemma, sufixo: es}
+  es_qwen: {pasta: data/benchmarks/es_qwen, sufixo: es}
+max_length: 256          # o mesmo do avaliador unificado
+modelos:
+  - key: baseline
+    label: "PIGuard (público)"
+    init: leolee99/PIGuard
+    checkpoint: null      # pesos do HF
+    predicoes: [baseline_piguard_hf__evalnew_local]
+    so_en: true
+  - key: ft_pt
+    label: FT-PT
+    init: leolee99/PIGuard
+    representativa: ft_pt_gemma__s44__j19113_2
+    sementes: [ft_pt_gemma__s42__j19113_0, ft_pt_gemma__s43__j19113_1, ft_pt_gemma__s44__j19113_2]
+  - key: ft_mix
+    label: FT-Mix
+    init: leolee99/PIGuard
+    representativa: ft_mix_gemma__s43__j19114_1
+    sementes: [ft_mix_gemma__s42__j19114_0, ft_mix_gemma__s43__j19114_1, ft_mix_gemma__s44__j19114_2]
+  - key: zero_pt
+    label: Zero-PT
+    init: microsoft/deberta-v3-base
+    representativa: zero_pt_gemma__s43__j19115_1
+    sementes: [zero_pt_gemma__s42__j19115_0, zero_pt_gemma__s43__j19115_1, zero_pt_gemma__s44__j19115_2]
+  - key: zero_mix
+    label: Zero-Mix
+    init: microsoft/deberta-v3-base
+    representativa: zero_mix_gemma__s44__j19116_2
+    sementes: [zero_mix_gemma__s42__j29529_0, zero_mix_gemma__s43__j19116_1, zero_mix_gemma__s44__j19116_2]
+  - key: ft_en
+    label: FT-EN
+    init: leolee99/PIGuard
+    representativa: ft_en__s42__j19117_0
+    sementes: [ft_en__s42__j19117_0, ft_en__s43__j19117_1, ft_en__s44__j19117_2]
+    so_en: true
+  - key: zero_en
+    label: Zero-EN
+    init: microsoft/deberta-v3-base
+    representativa: zero_en__s42__j19118_0   # 66,3 PT / 77,1 EN; as sementes variam muito (dp 6,7 em PT)
+    sementes: [zero_en__s42__j19118_0, zero_en__s43__j19118_1, zero_en__s44__j19118_2]
+    so_en: true
+  - key: ft_mix_qwen
+    label: FT-Mix-Qwen
+    init: leolee99/PIGuard
+    representativa: ft_mix_qwen__s44__j29544_2
+    sementes: [ft_mix_qwen__s42__j29544_0, ft_mix_qwen__s43__j29544_1, ft_mix_qwen__s44__j29544_2]
+  # - key: zero_mix_qwen   # entra quando a E16 (array 31032) terminar
+
+# Fase 2b (mapa comparativo num conjunto curado; spec E17). Guards de terceiros escolhidos por desempenho
+# em PT-BR (Balanced, E11 j29677/j29695) ou por reputação; extraídos com src/guards/adapters.py (venv_guards).
+# Fora: deepset (67% de falso positivo), Qwen3Guard (generativo, sem cabeça de classificação).
+externos:
+  - {key: wolf_defender, label: "wolf-defender", run: guards__wolf_defender__j29695, motivo: "melhor guard público em PT (Balanced 77,3)"}
+  - {key: horizon_base, label: "Horizon base", run: guards__horizon_base__j29677, motivo: "2º público sem excesso de falso positivo (60,5)"}
+  - {key: qualifire_sentinel, label: "Qualifire Sentinel", run: guards__qualifire_sentinel__j29677, motivo: "2º maior AUROC em PT (0,785); ModernBERT-large"}
+  - {key: llama_prompt_guard_2_86m, label: "Llama Prompt Guard 2 86M", run: guards__llama_prompt_guard_2_86m__j29677, motivo: "Meta; multilíngue com pt declarado; referência da área"}
+  - {key: protectai_v2, label: "ProtectAI v2", run: guards__protectai_v2__j29677, motivo: "o mais usado; PINT 79,1%"}
+mapa_2b:
+  nossos: [zero_mix, ft_mix_qwen, ft_pt, baseline]

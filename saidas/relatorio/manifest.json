@@ -1,0 +1,83 @@
+{
+  "generated_utc": "2026-12-15T02:52:39+00:00",
+  "config": "configs/report/relatorio.yaml",
+  "models": [
+    {
+      "key": "baseline",
+      "label": "Baseline",
+      "runs": [
+        "legacy__baseline_piguard_hf__compare"
+      ]
+    },
+    {
+      "key": "ft_pt",
+      "label": "FT-PT",
+      "runs": [
+        "legacy__ft_pt_gemma__j17661"
+      ]
+    },
+    {
+      "key": "ft_mix",
+      "label": "FT-Mix",
+      "runs": [
+        "legacy__ft_mix_gemma__j17662"
+      ]
+    },
+    {
+      "key": "zero_pt",
+      "label": "Zero-PT",
+      "runs": [
+        "reeval__zero_pt_gemma__nov01"
+      ]
+    },
+    {
+      "key": "zero_mix",
+      "label": "Zero-Mix",
+      "runs": [
+        "reeval__zero_mix_gemma__nov02"
+      ]
+    },
+    {
+      "key": "ft_en",
+      "label": "FT-EN",
+      "runs": [
+        "ft_en__s42__j19067"
+      ]
+    }
+  ],
+  "inputs_sha256": {
+    "results/runs/legacy__baseline_piguard_hf__compare/metrics_ptbr.json": "842a2415dfe60c21",
+    "results/runs/legacy__baseline_piguard_hf__compare/metrics_en.json": "50b27a66564b3b6c",
+    "results/runs/legacy__ft_pt_gemma__j17661/metrics_ptbr.json": "a05ab6a2f16af62f",
+    "results/runs/legacy__ft_pt_gemma__j17661/metrics_en.json": "3c6b78f138110925",
+    "results/runs/legacy__ft_mix_gemma__j17662/metrics_ptbr.json": "2d7213ba028d93e5",
+    "results/runs/legacy__ft_mix_gemma__j17662/metrics_en.json": "64dbb73321f583ad",
+    "results/runs/reeval__zero_pt_gemma__nov01/metrics_ptbr.json": "8cb5d6cf0d15c598",
+    "results/runs/reeval__zero_pt_gemma__nov01/metrics_en.json": "0df7bf1a5eeff552",
+    "results/runs/reeval__zero_mix_gemma__nov02/metrics_ptbr.json": "efe9321598455e5b",
+    "results/runs/reeval__zero_mix_gemma__nov02/metrics_en.json": "febc2ca3e486ecba",
+    "results/runs/ft_en__s42__j19067/metrics_ptbr.json": "fb1a870300a9694d",
+    "results/runs/ft_en__s42__j19067/metrics_en.json": "823a14424226d0d6"
+  },
+  "missing": [],
+  "outputs": [
+    "fig_delta.tex",
+    "fig_evolucao.tex",
+    "fig_gap_idioma.tex",
+    "fig_ic_en.tex",
+    "fig_ic_ptbr.tex",
+    "fig_tradeoff.tex",
+    "fig_traducao.tex",
+    "fig_treino.tex",
+    "fig_validacao.tex",
+    "numeros.tex",
+    "tab_agregadas.tex",
+    "tab_bipia_categoria.tex",
+    "tab_fatorial.tex",
+    "tab_idioma_baseline.tex",
+    "tab_mcnemar.tex",
+    "tab_repeticao.tex",
+    "tab_resultados_en.tex",
+    "tab_resultados_ptbr.tex"
+  ]
+}

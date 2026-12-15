@@ -1,0 +1,21 @@
+# Linha interp-ptbr (E17). Mesmas versões de torch/transformers dos treinos (requirements/guard.txt),
+# para os checkpoints carregarem e decidirem exatamente como na avaliação.
+torch==2.9.0
+transformers==4.46.3
+sentencepiece==0.2.2
+protobuf>=3.20,<6
+numpy==1.26.4
+PyYAML==6.0.3
+tqdm>=4.66
+captum==0.8.0           # Integrated Gradients (fase 1)
+simalign==0.4           # alinhamento de palavras EN<->PT (fase 1)
+concept-erasure==0.2.4  # LEACE (fase 3)
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14
+pandas>=2.1
+matplotlib>=3.8
+# Análises locais (CPU) da rodada de 24/11: fase 2c (projeções) e fase 6 (sintaxe, modelos UD do Stanza
+# baixados na primeira execução para ~/stanza_resources)
+umap-learn==0.5.12          # 0.5.7 é incompatível com scikit-learn 1.9; 0.6 exige numpy 2
+stanza==1.10.1

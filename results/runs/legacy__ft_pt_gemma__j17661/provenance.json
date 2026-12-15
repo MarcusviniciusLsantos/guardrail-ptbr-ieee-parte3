@@ -1,0 +1,82 @@
+{
+  "kind": "legacy-import",
+  "run_id": "legacy__ft_pt_gemma__j17661",
+  "experiment": "ft_pt_gemma",
+  "reports": [
+    "gemma-ptbr"
+  ],
+  "round": "gemma-out2026",
+  "init": "leolee99/PIGuard",
+  "train_dataset": "translated_pt-br_gemma-4-31B",
+  "slurm_jobs": [
+    "17661",
+    "17663"
+  ],
+  "notes": "Segunda execução do FT-PT (mesma config/semente do j16730). Sobrescreveu o checkpoint do j16730. Única execução do FT-PT com avaliação em EN.",
+  "sources": {
+    "outputs/comparisons/gemma_cross_language/translated_gemma/og/prediction_diffs_og.json#ft": "0557fda232ae51d653e3e959a29d9d8fe617e77e4480d55528aec3b6c7db693a",
+    "outputs/comparisons/gemma_cross_language/translated_gemma/translated_pt-br_gemma-4-31B/prediction_diffs_translated_pt-br_gemma-4-31B.json#ft": "6e033744aa07f8c0323e0ae3db1e1aa7ae03ad1df95b66f0c22757b97f745835",
+    "outputs/checkpoints/piguard_hf/translated_pt-br_gemma-4-31B/eval_results.json": "cb7b189c797930374c6311eb16b9fa576f6c31d6fc5bb4414b4301d13cc57d9c"
+  },
+  "evaluations": [
+    {
+      "lang": "en",
+      "method": "compare_models",
+      "reliable": true,
+      "file": "metrics_en.json"
+    },
+    {
+      "lang": "ptbr",
+      "method": "compare_models",
+      "reliable": true,
+      "file": "metrics_ptbr.json"
+    },
+    {
+      "lang": "ptbr",
+      "method": "train.py",
+      "reliable": false,
+      "file": "metrics_ptbr__trainpy.json"
+    }
+  ],
+  "status": "completed",
+  "compare_models": {
+    "hf_baseline": "leolee99/PIGuard",
+    "hf_baseline_checkpoint": null,
+    "fine_tuned_base": "leolee99/PIGuard",
+    "fine_tuned_checkpoint": "/home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/translated_pt-br_gemma-4-31B/best_model.pth"
+  },
+  "effective_params": {
+    "batch_size": "8",
+    "beta1": "0.9",
+    "beta2": "0.999",
+    "checkpoint_path": "/home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/translated_pt-br_gemma-4-31B",
+    "dataset_root": "/home/CIN/mvls2/PIGuard/datasets/translated_pt-br_gemma-4-31B",
+    "display": "10",
+    "epochs": "2",
+    "eps": "1e-08",
+    "eval_batch_size": "32",
+    "grad_accum": "1",
+    "logs": "/home/CIN/mvls2/PIGuard/outputs/logs/piguard_hf/exp_translated_pt-br_gemma-4-31B",
+    "lr": "2e-05",
+    "max_length": "256",
+    "model_name": "leolee99/PIGuard",
+    "name": "ptbr-ft256-hf-translated_pt-br_gemma-4-31B",
+    "results_path": "None",
+    "resume": "None",
+    "save_step": "200",
+    "save_thres": "0.8",
+    "seed": "42",
+    "train_set": "/home/CIN/mvls2/PIGuard/datasets/translated_pt-br_gemma-4-31B/train.json",
+    "valid_set": "/home/CIN/mvls2/PIGuard/datasets/translated_pt-br_gemma-4-31B/valid.json",
+    "warmup": "100",
+    "_steps_per_epoch": 9592
+  },
+  "train_log_points": 1920,
+  "training_started": "2026-10-20 19:07:34",
+  "selected_step": 4600,
+  "valid_points": 96,
+  "checkpoint": {
+    "path_local": "/home/vini/projetos/pessoais/PIGuard/outputs/checkpoints/piguard_hf/translated_pt-br_gemma-4-31B/best_model.pth",
+    "path_cluster": "~/PIGuard/outputs/checkpoints/piguard_hf/translated_pt-br_gemma-4-31B/best_model.pth"
+  }
+}

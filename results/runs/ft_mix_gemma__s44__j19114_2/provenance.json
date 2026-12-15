@@ -1,0 +1,42 @@
+{
+  "started_utc": "2026-11-06T19:07:50+00:00",
+  "host": "cluster-node3",
+  "slurm_job_id": "19114",
+  "slurm_array_task_id": "2",
+  "git_commit": "d2677a716c973369e204e0ce4e3158dd7cceb649",
+  "git_dirty": false,
+  "python": "3.10.12",
+  "torch": "2.9.0+cu128",
+  "transformers": "4.46.3",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "kind": "train",
+  "run_id": "ft_mix_gemma__s44__j19114_2",
+  "config_file": "configs/experiments/ft_mix_gemma.yaml",
+  "reports": [
+    "gemma-ptbr"
+  ],
+  "data_sha256": {
+    "data/benchmarks/en/valid.json": "fdf0f1f83b3e4017a71867e010f8345dc6aa706ef8628fa6a77f23f0f0a6d87b",
+    "data/benchmarks/ptbr_gemma/valid.json": "93d77d55d3afffdfbfc033eb5826841a7c231e3afa1dfeed61b6e24ca1b9924e",
+    "data/train/en/train.json": "806ded8bd85782a53d34faffe4fd92b3f2e0b3b431c43578ce77faea6b9ed911",
+    "data/train/ptbr_gemma/train.json": "d88c3a7e9226311845cc1d1e05a155bc76a179e9f1103d5790eba42595ddea0b"
+  },
+  "status": "completed",
+  "n_train": 153470,
+  "n_train_by_label": {
+    "0": 122138,
+    "1": 31332
+  },
+  "n_valid": 288,
+  "n_train_truncated": 20557,
+  "head_from_checkpoint": true,
+  "steps_per_epoch": 19184,
+  "train_seconds": 5576.3,
+  "total_steps": 38368,
+  "selected_step": 12200,
+  "selected_valid_acc": 0.8541666865348816,
+  "checkpoint": "/home/CIN/mvls2/guardrail-checkpoints/ft_mix_gemma__s44__j19114_2/best_model.pth",
+  "checkpoint_sha256": "3a2b2f72704bcbcb0d2943fc7f2d53120e39c88873901d0df0ceaada7088e1d5",
+  "finished_utc": "2026-11-06T20:42:05+00:00"
+}

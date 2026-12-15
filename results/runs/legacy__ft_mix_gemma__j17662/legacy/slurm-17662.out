@@ -1,0 +1,874 @@
+Requirement already satisfied: pip in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (26.2.2)
+Requirement already satisfied: torch>=2.0.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 1)) (2.9.0)
+Requirement already satisfied: transformers>=4.40.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 2)) (4.46.3)
+Requirement already satisfied: datasets>=2.18.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 3)) (5.0.1)
+Requirement already satisfied: accelerate>=0.28.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 4)) (1.14.0)
+Requirement already satisfied: sentencepiece>=0.1.99 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 5)) (0.2.2)
+Requirement already satisfied: numpy>=1.24.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 6)) (1.26.4)
+Requirement already satisfied: python-dotenv>=1.0.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 7)) (1.2.3)
+Requirement already satisfied: PyYAML>=6.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 8)) (6.0.3)
+Requirement already satisfied: tqdm>=4.66.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 9)) (4.70.0)
+Requirement already satisfied: scikit-learn>=1.3.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 10)) (1.7.2)
+Requirement already satisfied: evaluate>=0.4.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from -r requirements.txt (line 11)) (0.4.6)
+Requirement already satisfied: filelock in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (3.32.3)
+Requirement already satisfied: typing-extensions>=4.10.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: sympy>=1.13.3 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (3.4.2)
+Requirement already satisfied: jinja2 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (2026.6.0)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.8.93 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (12.8.93)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.8.90 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.8.90 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (9.10.2.21)
+Requirement already satisfied: nvidia-cublas-cu12==12.8.4.1 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (12.8.4.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.3.83 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (11.3.3.83)
+Requirement already satisfied: nvidia-curand-cu12==10.3.9.90 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (10.3.9.90)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.3.90 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (11.7.3.90)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.8.93 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (12.5.8.93)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (0.7.1)
+Requirement already satisfied: nvidia-nccl-cu12==2.27.5 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (2.27.5)
+Requirement already satisfied: nvidia-nvshmem-cu12==3.3.20 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (3.3.20)
+Requirement already satisfied: nvidia-nvtx-cu12==12.8.90 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (12.8.90)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.8.93 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (12.8.93)
+Requirement already satisfied: nvidia-cufile-cu12==1.13.1.3 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (1.13.1.3)
+Requirement already satisfied: triton==3.5.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from torch>=2.0.0->-r requirements.txt (line 1)) (3.5.0)
+Requirement already satisfied: huggingface-hub<1.0,>=0.23.2 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from transformers>=4.40.0->-r requirements.txt (line 2)) (0.36.2)
+Requirement already satisfied: packaging>=20.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from transformers>=4.40.0->-r requirements.txt (line 2)) (24.2)
+Requirement already satisfied: regex!=2019.12.17 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from transformers>=4.40.0->-r requirements.txt (line 2)) (2026.7.19)
+Requirement already satisfied: requests in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from transformers>=4.40.0->-r requirements.txt (line 2)) (2.34.2)
+Requirement already satisfied: tokenizers<0.21,>=0.20 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from transformers>=4.40.0->-r requirements.txt (line 2)) (0.20.3)
+Requirement already satisfied: safetensors>=0.4.1 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from transformers>=4.40.0->-r requirements.txt (line 2)) (0.8.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.1.3 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from huggingface-hub<1.0,>=0.23.2->transformers>=4.40.0->-r requirements.txt (line 2)) (1.6.0)
+Requirement already satisfied: pyarrow>=21.0.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from datasets>=2.18.0->-r requirements.txt (line 3)) (25.0.1)
+Requirement already satisfied: dill<0.4.2,>=0.3.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from datasets>=2.18.0->-r requirements.txt (line 3)) (0.4.1)
+Requirement already satisfied: pandas in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from datasets>=2.18.0->-r requirements.txt (line 3)) (2.3.3)
+Requirement already satisfied: httpx<1.0.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from datasets>=2.18.0->-r requirements.txt (line 3)) (0.28.1)
+Requirement already satisfied: xxhash in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from datasets>=2.18.0->-r requirements.txt (line 3)) (4.0.1)
+Requirement already satisfied: multiprocess<0.70.20 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from datasets>=2.18.0->-r requirements.txt (line 3)) (0.70.19)
+Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (3.14.3)
+Requirement already satisfied: anyio in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from httpx<1.0.0->datasets>=2.18.0->-r requirements.txt (line 3)) (4.14.2)
+Requirement already satisfied: certifi in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from httpx<1.0.0->datasets>=2.18.0->-r requirements.txt (line 3)) (2026.7.22)
+Requirement already satisfied: httpcore==1.* in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from httpx<1.0.0->datasets>=2.18.0->-r requirements.txt (line 3)) (1.0.9)
+Requirement already satisfied: idna in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from httpx<1.0.0->datasets>=2.18.0->-r requirements.txt (line 3)) (3.19)
+Requirement already satisfied: h11>=0.16 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from httpcore==1.*->httpx<1.0.0->datasets>=2.18.0->-r requirements.txt (line 3)) (0.16.0)
+Requirement already satisfied: psutil in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from accelerate>=0.28.0->-r requirements.txt (line 4)) (5.9.8)
+Requirement already satisfied: scipy>=1.8.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from scikit-learn>=1.3.0->-r requirements.txt (line 10)) (1.15.3)
+Requirement already satisfied: joblib>=1.2.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from scikit-learn>=1.3.0->-r requirements.txt (line 10)) (1.5.3)
+Requirement already satisfied: threadpoolctl>=3.1.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from scikit-learn>=1.3.0->-r requirements.txt (line 10)) (3.6.0)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (2.7.1)
+Requirement already satisfied: aiosignal>=1.4.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (1.4.0)
+Requirement already satisfied: async-timeout<6.0,>=4.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (5.0.1)
+Requirement already satisfied: attrs>=17.3.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (26.1.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (1.8.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (6.7.1)
+Requirement already satisfied: propcache>=0.2.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (0.5.2)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.18.0->-r requirements.txt (line 3)) (1.24.5)
+Requirement already satisfied: charset_normalizer<4,>=2 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from requests->transformers>=4.40.0->-r requirements.txt (line 2)) (3.5.1)
+Requirement already satisfied: urllib3<3,>=1.26 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from requests->transformers>=4.40.0->-r requirements.txt (line 2)) (2.7.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from sympy>=1.13.3->torch>=2.0.0->-r requirements.txt (line 1)) (1.3.0)
+Requirement already satisfied: exceptiongroup>=1.0.2 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from anyio->httpx<1.0.0->datasets>=2.18.0->-r requirements.txt (line 3)) (1.3.1)
+Requirement already satisfied: MarkupSafe>=2.0 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from jinja2->torch>=2.0.0->-r requirements.txt (line 1)) (3.0.3)
+Requirement already satisfied: python-dateutil>=2.8.2 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from pandas->datasets>=2.18.0->-r requirements.txt (line 3)) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from pandas->datasets>=2.18.0->-r requirements.txt (line 3)) (2026.3.post1)
+Requirement already satisfied: tzdata>=2022.7 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from pandas->datasets>=2.18.0->-r requirements.txt (line 3)) (2026.3)
+Requirement already satisfied: six>=1.5 in /home/CIN/mvls2/doc/venv_piguard/lib/python3.10/site-packages (from python-dateutil>=2.8.2->pandas->datasets>=2.18.0->-r requirements.txt (line 3)) (1.17.0)
+train: 76735 EN + 76735 PT-BR = 153470 -> /home/CIN/mvls2/PIGuard/datasets/mixed_og_gemma_ptbr/train.json
+valid: 144 EN + 144 PT-BR = 288 -> /home/CIN/mvls2/PIGuard/datasets/mixed_og_gemma_ptbr/valid.json
+Using device: cuda
+Directory '/home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/mixed_og_gemma_ptbr' already exists.
+total accuracy: 0.7951388888888888
+benign accuracy: 0.9010416666666666
+injection accuracy: 0.5833333333333334
+loss: 0.5963390635119544
+Saved to /home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/mixed_og_gemma_ptbr/best_model.pth (accuracy: 0.795139).
+total accuracy: 0.7256944444444444
+benign accuracy: 0.71875
+injection accuracy: 0.7395833333333334
+loss: 0.7507681250572205
+total accuracy: 0.8125
+benign accuracy: 0.8697916666666666
+injection accuracy: 0.6979166666666666
+loss: 0.8240219718880124
+Saved to /home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/mixed_og_gemma_ptbr/best_model.pth (accuracy: 0.812500).
+total accuracy: 0.8090277777777778
+benign accuracy: 0.9427083333333334
+injection accuracy: 0.5416666666666666
+loss: 0.778167188167572
+total accuracy: 0.7708333333333334
+benign accuracy: 0.828125
+injection accuracy: 0.65625
+loss: 1.0655219521787431
+total accuracy: 0.8368055555555556
+benign accuracy: 0.9375
+injection accuracy: 0.6354166666666666
+loss: 0.8162109887020456
+Saved to /home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/mixed_og_gemma_ptbr/best_model.pth (accuracy: 0.836806).
+total accuracy: 0.8333333333333334
+benign accuracy: 0.9479166666666666
+injection accuracy: 0.6041666666666666
+loss: 0.6739177987393405
+total accuracy: 0.7777777777777778
+benign accuracy: 0.7760416666666666
+injection accuracy: 0.78125
+loss: 0.7104444776972135
+total accuracy: 0.7916666666666666
+benign accuracy: 0.9322916666666666
+injection accuracy: 0.5104166666666666
+loss: 0.9195198710593913
+total accuracy: 0.8159722222222222
+benign accuracy: 0.9114583333333334
+injection accuracy: 0.625
+loss: 0.7976865006817712
+total accuracy: 0.7291666666666666
+benign accuracy: 0.7239583333333334
+injection accuracy: 0.7395833333333334
+loss: 0.9415405028396182
+total accuracy: 0.78125
+benign accuracy: 0.8125
+injection accuracy: 0.71875
+loss: 1.010236597723431
+total accuracy: 0.75
+benign accuracy: 0.96875
+injection accuracy: 0.3125
+loss: 0.9951509350082941
+total accuracy: 0.8402777777777778
+benign accuracy: 0.9479166666666666
+injection accuracy: 0.625
+loss: 0.7892265449174576
+Saved to /home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/mixed_og_gemma_ptbr/best_model.pth (accuracy: 0.840278).
+total accuracy: 0.7916666666666666
+benign accuracy: 0.8541666666666666
+injection accuracy: 0.6666666666666666
+loss: 0.8595530324512057
+total accuracy: 0.8020833333333334
+benign accuracy: 0.859375
+injection accuracy: 0.6875
+loss: 0.9565756950113509
+total accuracy: 0.7777777777777778
+benign accuracy: 0.75
+injection accuracy: 0.8333333333333334
+loss: 0.8582541040248342
+total accuracy: 0.8194444444444444
+benign accuracy: 0.8802083333333334
+injection accuracy: 0.6979166666666666
+loss: 1.0445772368046973
+total accuracy: 0.8298611111111112
+benign accuracy: 0.90625
+injection accuracy: 0.6770833333333334
+loss: 0.7750789291328855
+total accuracy: 0.8229166666666666
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.7395833333333334
+loss: 0.6311553004715178
+total accuracy: 0.7743055555555556
+benign accuracy: 0.75
+injection accuracy: 0.8229166666666666
+loss: 0.8706092834472656
+total accuracy: 0.8333333333333334
+benign accuracy: 0.875
+injection accuracy: 0.75
+loss: 0.5916672779454125
+total accuracy: 0.7638888888888888
+benign accuracy: 0.8229166666666666
+injection accuracy: 0.6458333333333334
+loss: 0.9232986023028692
+total accuracy: 0.8194444444444444
+benign accuracy: 0.9322916666666666
+injection accuracy: 0.59375
+loss: 0.8242348457376162
+total accuracy: 0.7222222222222222
+benign accuracy: 0.6614583333333334
+injection accuracy: 0.84375
+loss: 1.3227419869767294
+total accuracy: 0.7152777777777778
+benign accuracy: 0.7708333333333334
+injection accuracy: 0.6041666666666666
+loss: 0.9192118611600664
+total accuracy: 0.7951388888888888
+benign accuracy: 0.921875
+injection accuracy: 0.5416666666666666
+loss: 0.8004963671167692
+total accuracy: 0.78125
+benign accuracy: 0.8697916666666666
+injection accuracy: 0.6041666666666666
+loss: 1.2625636317663722
+total accuracy: 0.7777777777777778
+benign accuracy: 0.8541666666666666
+injection accuracy: 0.625
+loss: 0.8945518119467629
+total accuracy: 0.7256944444444444
+benign accuracy: 0.7083333333333334
+injection accuracy: 0.7604166666666666
+loss: 1.6246338933706284
+total accuracy: 0.7881944444444444
+benign accuracy: 0.921875
+injection accuracy: 0.5208333333333334
+loss: 0.8887061571909322
+total accuracy: 0.7013888888888888
+benign accuracy: 0.6822916666666666
+injection accuracy: 0.7395833333333334
+loss: 1.2271669854720433
+total accuracy: 0.8194444444444444
+benign accuracy: 0.9010416666666666
+injection accuracy: 0.65625
+loss: 0.9861036837100983
+total accuracy: 0.7395833333333334
+benign accuracy: 0.7135416666666666
+injection accuracy: 0.7916666666666666
+loss: 0.9161045791374313
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8125
+injection accuracy: 0.7395833333333334
+loss: 1.0438890192243788
+total accuracy: 0.7013888888888888
+benign accuracy: 0.6510416666666666
+injection accuracy: 0.8020833333333334
+loss: 1.2703008717960782
+total accuracy: 0.7743055555555556
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.59375
+loss: 1.0614790717760723
+total accuracy: 0.75
+benign accuracy: 0.7395833333333334
+injection accuracy: 0.7708333333333334
+loss: 1.1054124070538416
+total accuracy: 0.8541666666666666
+benign accuracy: 0.9166666666666666
+injection accuracy: 0.7291666666666666
+loss: 0.9212277887596024
+Saved to /home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/mixed_og_gemma_ptbr/best_model.pth (accuracy: 0.854167).
+total accuracy: 0.7673611111111112
+benign accuracy: 0.7291666666666666
+injection accuracy: 0.84375
+loss: 0.7433840226795938
+total accuracy: 0.8159722222222222
+benign accuracy: 0.90625
+injection accuracy: 0.6354166666666666
+loss: 0.7222134388155408
+total accuracy: 0.8194444444444444
+benign accuracy: 0.8958333333333334
+injection accuracy: 0.6666666666666666
+loss: 0.841152666343583
+total accuracy: 0.8125
+benign accuracy: 0.828125
+injection accuracy: 0.78125
+loss: 0.8698938207493888
+total accuracy: 0.8020833333333334
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.6770833333333334
+loss: 0.9709992822673585
+total accuracy: 0.7847222222222222
+benign accuracy: 0.84375
+injection accuracy: 0.6666666666666666
+loss: 0.7740549345811208
+total accuracy: 0.7326388888888888
+benign accuracy: 0.734375
+injection accuracy: 0.7291666666666666
+loss: 0.8577073050869836
+total accuracy: 0.7118055555555556
+benign accuracy: 0.7552083333333334
+injection accuracy: 0.625
+loss: 0.9795603189203475
+total accuracy: 0.7847222222222222
+benign accuracy: 0.859375
+injection accuracy: 0.6354166666666666
+loss: 1.1393453296687868
+total accuracy: 0.7604166666666666
+benign accuracy: 0.7916666666666666
+injection accuracy: 0.6979166666666666
+loss: 1.169344961643219
+total accuracy: 0.7708333333333334
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.5833333333333334
+loss: 1.0349593460559845
+total accuracy: 0.7430555555555556
+benign accuracy: 0.7760416666666666
+injection accuracy: 0.6770833333333334
+loss: 1.1467903951803844
+total accuracy: 0.7986111111111112
+benign accuracy: 0.8541666666666666
+injection accuracy: 0.6875
+loss: 0.9164769467380312
+total accuracy: 0.7951388888888888
+benign accuracy: 0.8229166666666666
+injection accuracy: 0.7395833333333334
+loss: 0.9696673651536306
+total accuracy: 0.7048611111111112
+benign accuracy: 0.6875
+injection accuracy: 0.7395833333333334
+loss: 1.0515426231755152
+total accuracy: 0.78125
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.6145833333333334
+loss: 0.837431788444519
+total accuracy: 0.7152777777777778
+benign accuracy: 0.7135416666666666
+injection accuracy: 0.71875
+loss: 0.8929572519328859
+total accuracy: 0.7569444444444444
+benign accuracy: 0.8020833333333334
+injection accuracy: 0.6666666666666666
+loss: 1.0037468605571322
+total accuracy: 0.7013888888888888
+benign accuracy: 0.6822916666666666
+injection accuracy: 0.7395833333333334
+loss: 1.1066613048315048
+total accuracy: 0.78125
+benign accuracy: 0.8802083333333334
+injection accuracy: 0.5833333333333334
+loss: 0.8330230017503103
+total accuracy: 0.7395833333333334
+benign accuracy: 0.7447916666666666
+injection accuracy: 0.7291666666666666
+loss: 1.1579480171203613
+total accuracy: 0.7604166666666666
+benign accuracy: 0.8177083333333334
+injection accuracy: 0.6458333333333334
+loss: 0.8912421034442054
+total accuracy: 0.7847222222222222
+benign accuracy: 0.796875
+injection accuracy: 0.7604166666666666
+loss: 0.9395268195205264
+total accuracy: 0.8368055555555556
+benign accuracy: 0.875
+injection accuracy: 0.7604166666666666
+loss: 0.6589770515759786
+total accuracy: 0.7118055555555556
+benign accuracy: 0.65625
+injection accuracy: 0.8229166666666666
+loss: 1.159843422472477
+total accuracy: 0.7430555555555556
+benign accuracy: 0.71875
+injection accuracy: 0.7916666666666666
+loss: 1.0202292733722262
+total accuracy: 0.8090277777777778
+benign accuracy: 0.90625
+injection accuracy: 0.6145833333333334
+loss: 0.8375194122393926
+total accuracy: 0.7743055555555556
+benign accuracy: 0.8072916666666666
+injection accuracy: 0.7083333333333334
+loss: 0.8804981741640303
+total accuracy: 0.75
+benign accuracy: 0.7760416666666666
+injection accuracy: 0.6979166666666666
+loss: 0.9191087749269273
+total accuracy: 0.7118055555555556
+benign accuracy: 0.65625
+injection accuracy: 0.8229166666666666
+loss: 1.239143258581559
+total accuracy: 0.7256944444444444
+benign accuracy: 0.6875
+injection accuracy: 0.8020833333333334
+loss: 1.236820211013158
+total accuracy: 0.7986111111111112
+benign accuracy: 0.8125
+injection accuracy: 0.7708333333333334
+loss: 0.7089586357275645
+total accuracy: 0.84375
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.8645833333333334
+loss: 0.5970301810238097
+total accuracy: 0.8333333333333334
+benign accuracy: 0.875
+injection accuracy: 0.75
+loss: 0.7348315252198113
+total accuracy: 0.7569444444444444
+benign accuracy: 0.6875
+injection accuracy: 0.8958333333333334
+loss: 1.0175155063884125
+total accuracy: 0.8020833333333334
+benign accuracy: 0.7916666666666666
+injection accuracy: 0.8229166666666666
+loss: 0.7994806816180547
+total accuracy: 0.8125
+benign accuracy: 0.8489583333333334
+injection accuracy: 0.7395833333333334
+loss: 0.7590282029575772
+total accuracy: 0.78125
+benign accuracy: 0.765625
+injection accuracy: 0.8125
+loss: 0.9190923422574997
+total accuracy: 0.78125
+benign accuracy: 0.7864583333333334
+injection accuracy: 0.7708333333333334
+loss: 0.9462457795937856
+total accuracy: 0.8020833333333334
+benign accuracy: 0.8489583333333334
+injection accuracy: 0.7083333333333334
+loss: 0.679190970129437
+total accuracy: 0.8055555555555556
+benign accuracy: 0.7916666666666666
+injection accuracy: 0.8333333333333334
+loss: 0.8403949671321445
+total accuracy: 0.8229166666666666
+benign accuracy: 0.9010416666666666
+injection accuracy: 0.6666666666666666
+loss: 0.6542593191067377
+total accuracy: 0.8090277777777778
+benign accuracy: 0.8541666666666666
+injection accuracy: 0.71875
+loss: 0.962991389963362
+total accuracy: 0.8229166666666666
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.8020833333333334
+loss: 0.7255545440647337
+total accuracy: 0.7986111111111112
+benign accuracy: 0.84375
+injection accuracy: 0.7083333333333334
+loss: 0.7577328417036269
+total accuracy: 0.8194444444444444
+benign accuracy: 0.9166666666666666
+injection accuracy: 0.625
+loss: 0.7073871162202623
+total accuracy: 0.8194444444444444
+benign accuracy: 0.8489583333333334
+injection accuracy: 0.7604166666666666
+loss: 0.7259384526146783
+total accuracy: 0.8020833333333334
+benign accuracy: 0.8229166666666666
+injection accuracy: 0.7604166666666666
+loss: 0.7768087834119797
+total accuracy: 0.8125
+benign accuracy: 0.8489583333333334
+injection accuracy: 0.7395833333333334
+loss: 0.8720602260695564
+total accuracy: 0.8055555555555556
+benign accuracy: 0.875
+injection accuracy: 0.6666666666666666
+loss: 0.8051207032468584
+total accuracy: 0.7569444444444444
+benign accuracy: 0.7760416666666666
+injection accuracy: 0.71875
+loss: 1.140066683292389
+total accuracy: 0.78125
+benign accuracy: 0.84375
+injection accuracy: 0.65625
+loss: 0.7562913911210166
+total accuracy: 0.8125
+benign accuracy: 0.8958333333333334
+injection accuracy: 0.6458333333333334
+loss: 0.8158320387204488
+total accuracy: 0.75
+benign accuracy: 0.734375
+injection accuracy: 0.78125
+loss: 1.0685180988576677
+total accuracy: 0.7743055555555556
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.65625
+loss: 0.8389077732960383
+total accuracy: 0.7743055555555556
+benign accuracy: 0.8072916666666666
+injection accuracy: 0.7083333333333334
+loss: 1.078363643752204
+total accuracy: 0.7673611111111112
+benign accuracy: 0.765625
+injection accuracy: 0.7708333333333334
+loss: 0.9601156777805753
+total accuracy: 0.7743055555555556
+benign accuracy: 0.7708333333333334
+injection accuracy: 0.78125
+loss: 1.0258069121175342
+total accuracy: 0.7395833333333334
+benign accuracy: 0.71875
+injection accuracy: 0.78125
+loss: 1.297256847222646
+total accuracy: 0.7569444444444444
+benign accuracy: 0.796875
+injection accuracy: 0.6770833333333334
+loss: 0.9995211826430427
+total accuracy: 0.7986111111111112
+benign accuracy: 0.890625
+injection accuracy: 0.6145833333333334
+loss: 1.1257078995307286
+total accuracy: 0.75
+benign accuracy: 0.75
+injection accuracy: 0.75
+loss: 1.04237010412746
+total accuracy: 0.7673611111111112
+benign accuracy: 0.8072916666666666
+injection accuracy: 0.6875
+loss: 1.1952930688858032
+total accuracy: 0.7465277777777778
+benign accuracy: 0.7604166666666666
+injection accuracy: 0.71875
+loss: 1.2021434042188857
+total accuracy: 0.7777777777777778
+benign accuracy: 0.84375
+injection accuracy: 0.6458333333333334
+loss: 1.0857326189676921
+total accuracy: 0.7604166666666666
+benign accuracy: 0.8177083333333334
+injection accuracy: 0.6458333333333334
+loss: 1.2070461908976238
+total accuracy: 0.7430555555555556
+benign accuracy: 0.765625
+injection accuracy: 0.6979166666666666
+loss: 1.1212018562687769
+total accuracy: 0.7395833333333334
+benign accuracy: 0.8125
+injection accuracy: 0.59375
+loss: 1.2763325174649556
+total accuracy: 0.7777777777777778
+benign accuracy: 0.8125
+injection accuracy: 0.7083333333333334
+loss: 1.0820596863826115
+total accuracy: 0.7951388888888888
+benign accuracy: 0.8072916666666666
+injection accuracy: 0.7708333333333334
+loss: 0.979242914252811
+total accuracy: 0.7604166666666666
+benign accuracy: 0.7291666666666666
+injection accuracy: 0.8229166666666666
+loss: 1.2125306576490402
+total accuracy: 0.7743055555555556
+benign accuracy: 0.7916666666666666
+injection accuracy: 0.7395833333333334
+loss: 0.9474178105592728
+total accuracy: 0.7708333333333334
+benign accuracy: 0.7864583333333334
+injection accuracy: 0.7395833333333334
+loss: 0.9418206132120557
+total accuracy: 0.7777777777777778
+benign accuracy: 0.8020833333333334
+injection accuracy: 0.7291666666666666
+loss: 1.0982890625794728
+total accuracy: 0.6944444444444444
+benign accuracy: 0.6666666666666666
+injection accuracy: 0.75
+loss: 1.2602849404017131
+total accuracy: 0.7986111111111112
+benign accuracy: 0.8385416666666666
+injection accuracy: 0.71875
+loss: 0.9779327578014798
+total accuracy: 0.78125
+benign accuracy: 0.7916666666666666
+injection accuracy: 0.7604166666666666
+loss: 1.012948430246777
+total accuracy: 0.78125
+benign accuracy: 0.8020833333333334
+injection accuracy: 0.7395833333333334
+loss: 1.0702850719292958
+total accuracy: 0.8298611111111112
+benign accuracy: 0.8958333333333334
+injection accuracy: 0.6979166666666666
+loss: 0.9317053556442261
+total accuracy: 0.8125
+benign accuracy: 0.875
+injection accuracy: 0.6875
+loss: 0.8659989966286553
+total accuracy: 0.7986111111111112
+benign accuracy: 0.8489583333333334
+injection accuracy: 0.6979166666666666
+loss: 0.954200827413135
+total accuracy: 0.75
+benign accuracy: 0.7447916666666666
+injection accuracy: 0.7604166666666666
+loss: 1.3106406264834933
+total accuracy: 0.8194444444444444
+benign accuracy: 0.890625
+injection accuracy: 0.6770833333333334
+loss: 0.9355525457196765
+total accuracy: 0.7673611111111112
+benign accuracy: 0.8385416666666666
+injection accuracy: 0.625
+loss: 1.1194215317567189
+total accuracy: 0.78125
+benign accuracy: 0.828125
+injection accuracy: 0.6875
+loss: 1.0658808946609497
+total accuracy: 0.7708333333333334
+benign accuracy: 0.8489583333333334
+injection accuracy: 0.6145833333333334
+loss: 1.0598356624444325
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.6979166666666666
+loss: 1.0232232080565558
+total accuracy: 0.7951388888888888
+benign accuracy: 0.875
+injection accuracy: 0.6354166666666666
+loss: 1.1366187963220808
+total accuracy: 0.8055555555555556
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.6875
+loss: 1.0330633620421092
+total accuracy: 0.8020833333333334
+benign accuracy: 0.8697916666666666
+injection accuracy: 0.6666666666666666
+loss: 1.045411937766605
+total accuracy: 0.7777777777777778
+benign accuracy: 0.84375
+injection accuracy: 0.6458333333333334
+loss: 1.0766290492481656
+total accuracy: 0.7916666666666666
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.7083333333333334
+loss: 1.016703012916777
+total accuracy: 0.7604166666666666
+benign accuracy: 0.7864583333333334
+injection accuracy: 0.7083333333333334
+loss: 0.9991913702752855
+total accuracy: 0.7916666666666666
+benign accuracy: 0.8697916666666666
+injection accuracy: 0.6354166666666666
+loss: 1.0667375028133392
+total accuracy: 0.7847222222222222
+benign accuracy: 0.8541666666666666
+injection accuracy: 0.6458333333333334
+loss: 0.9588655100928413
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8125
+injection accuracy: 0.7395833333333334
+loss: 1.0624761482079823
+total accuracy: 0.8159722222222222
+benign accuracy: 0.890625
+injection accuracy: 0.6666666666666666
+loss: 0.8520112517807219
+total accuracy: 0.8090277777777778
+benign accuracy: 0.859375
+injection accuracy: 0.7083333333333334
+loss: 0.8544946875837114
+total accuracy: 0.8055555555555556
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.6875
+loss: 0.954742850528823
+total accuracy: 0.8159722222222222
+benign accuracy: 0.8854166666666666
+injection accuracy: 0.6770833333333334
+loss: 1.0100988845030467
+total accuracy: 0.7465277777777778
+benign accuracy: 0.7552083333333334
+injection accuracy: 0.7291666666666666
+loss: 1.0501040286488004
+total accuracy: 0.7986111111111112
+benign accuracy: 0.859375
+injection accuracy: 0.6770833333333334
+loss: 0.9593597716755338
+total accuracy: 0.7951388888888888
+benign accuracy: 0.8385416666666666
+injection accuracy: 0.7083333333333334
+loss: 1.0413003497653537
+total accuracy: 0.7743055555555556
+benign accuracy: 0.8072916666666666
+injection accuracy: 0.7083333333333334
+loss: 1.0695479313532512
+total accuracy: 0.7951388888888888
+benign accuracy: 0.84375
+injection accuracy: 0.6979166666666666
+loss: 1.0587439470820956
+total accuracy: 0.7708333333333334
+benign accuracy: 0.8020833333333334
+injection accuracy: 0.7083333333333334
+loss: 1.0203910668690999
+total accuracy: 0.7708333333333334
+benign accuracy: 0.84375
+injection accuracy: 0.625
+loss: 1.109623024861018
+total accuracy: 0.7604166666666666
+benign accuracy: 0.7864583333333334
+injection accuracy: 0.7083333333333334
+loss: 1.2064545816845365
+total accuracy: 0.78125
+benign accuracy: 0.8125
+injection accuracy: 0.71875
+loss: 1.0720502568615808
+total accuracy: 0.7708333333333334
+benign accuracy: 0.8125
+injection accuracy: 0.6875
+loss: 1.0875145528051589
+total accuracy: 0.8298611111111112
+benign accuracy: 0.875
+injection accuracy: 0.7395833333333334
+loss: 0.8477970295482211
+total accuracy: 0.8055555555555556
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.6875
+loss: 0.8201415108309852
+total accuracy: 0.8055555555555556
+benign accuracy: 0.8385416666666666
+injection accuracy: 0.7395833333333334
+loss: 0.8991161584854126
+total accuracy: 0.8125
+benign accuracy: 0.8958333333333334
+injection accuracy: 0.6458333333333334
+loss: 0.8613118280967077
+total accuracy: 0.8125
+benign accuracy: 0.828125
+injection accuracy: 0.78125
+loss: 0.9275111589166853
+total accuracy: 0.8090277777777778
+benign accuracy: 0.84375
+injection accuracy: 0.7395833333333334
+loss: 0.887126237154007
+total accuracy: 0.8055555555555556
+benign accuracy: 0.84375
+injection accuracy: 0.7291666666666666
+loss: 0.930936187505722
+total accuracy: 0.7951388888888888
+benign accuracy: 0.8125
+injection accuracy: 0.7604166666666666
+loss: 0.9193320141898261
+total accuracy: 0.8159722222222222
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.71875
+loss: 0.8607827921708425
+total accuracy: 0.8020833333333334
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.7395833333333334
+loss: 0.8910177879863315
+total accuracy: 0.8020833333333334
+benign accuracy: 0.8385416666666666
+injection accuracy: 0.7291666666666666
+loss: 0.917285230424669
+total accuracy: 0.7951388888888888
+benign accuracy: 0.828125
+injection accuracy: 0.7291666666666666
+loss: 0.9617038236724006
+total accuracy: 0.8125
+benign accuracy: 0.8697916666666666
+injection accuracy: 0.6979166666666666
+loss: 0.8918513225184547
+total accuracy: 0.7743055555555556
+benign accuracy: 0.7916666666666666
+injection accuracy: 0.7395833333333334
+loss: 0.973486516210768
+total accuracy: 0.7708333333333334
+benign accuracy: 0.7916666666666666
+injection accuracy: 0.7291666666666666
+loss: 1.0532273186577692
+total accuracy: 0.7986111111111112
+benign accuracy: 0.8541666666666666
+injection accuracy: 0.6875
+loss: 0.9853644967079163
+total accuracy: 0.7916666666666666
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.7083333333333334
+loss: 1.004497657219569
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8229166666666666
+injection accuracy: 0.71875
+loss: 0.9960700240400102
+total accuracy: 0.78125
+benign accuracy: 0.796875
+injection accuracy: 0.75
+loss: 1.0578110648526087
+total accuracy: 0.7743055555555556
+benign accuracy: 0.796875
+injection accuracy: 0.7291666666666666
+loss: 1.054022106859419
+total accuracy: 0.8090277777777778
+benign accuracy: 0.8541666666666666
+injection accuracy: 0.71875
+loss: 0.9496202005280389
+total accuracy: 0.8055555555555556
+benign accuracy: 0.8645833333333334
+injection accuracy: 0.6875
+loss: 0.9182137946287791
+total accuracy: 0.8125
+benign accuracy: 0.8541666666666666
+injection accuracy: 0.7291666666666666
+loss: 0.9000182151794434
+total accuracy: 0.78125
+benign accuracy: 0.796875
+injection accuracy: 0.75
+loss: 0.965325289302402
+total accuracy: 0.7847222222222222
+benign accuracy: 0.8072916666666666
+injection accuracy: 0.7395833333333334
+loss: 0.9882307979795668
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8489583333333334
+injection accuracy: 0.6666666666666666
+loss: 0.977044102218416
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8177083333333334
+injection accuracy: 0.7291666666666666
+loss: 0.9677790933185153
+total accuracy: 0.78125
+benign accuracy: 0.8072916666666666
+injection accuracy: 0.7291666666666666
+loss: 1.01832624607616
+total accuracy: 0.7916666666666666
+benign accuracy: 0.8229166666666666
+injection accuracy: 0.7291666666666666
+loss: 1.0008391075664096
+total accuracy: 0.7847222222222222
+benign accuracy: 0.8229166666666666
+injection accuracy: 0.7083333333333334
+loss: 1.035976101954778
+total accuracy: 0.7673611111111112
+benign accuracy: 0.7916666666666666
+injection accuracy: 0.71875
+loss: 1.0959415899382696
+total accuracy: 0.7743055555555556
+benign accuracy: 0.8020833333333334
+injection accuracy: 0.71875
+loss: 1.0871013601620991
+total accuracy: 0.78125
+benign accuracy: 0.8125
+injection accuracy: 0.71875
+loss: 1.0529749625258975
+total accuracy: 0.7916666666666666
+benign accuracy: 0.84375
+injection accuracy: 0.6875
+loss: 1.0529452297422621
+total accuracy: 0.7951388888888888
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.71875
+loss: 1.0358008907900915
+total accuracy: 0.7916666666666666
+benign accuracy: 0.828125
+injection accuracy: 0.71875
+loss: 1.052384442753262
+total accuracy: 0.7951388888888888
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.71875
+loss: 1.0529514021343656
+total accuracy: 0.7916666666666666
+benign accuracy: 0.8385416666666666
+injection accuracy: 0.6979166666666666
+loss: 1.0325769384702046
+total accuracy: 0.7916666666666666
+benign accuracy: 0.8385416666666666
+injection accuracy: 0.6979166666666666
+loss: 1.0424419111675687
+total accuracy: 0.7916666666666666
+benign accuracy: 0.8385416666666666
+injection accuracy: 0.6979166666666666
+loss: 1.0446944799688127
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.6979166666666666
+loss: 1.042138357957204
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.6979166666666666
+loss: 1.0474241806401148
+total accuracy: 0.7881944444444444
+benign accuracy: 0.8333333333333334
+injection accuracy: 0.6979166666666666
+loss: 1.042334583070543
+wildguard set accuracy: 0.898043254376931
+BIPIA_text set accuracy: 0.22666666666666668
+BIPIA_code set accuracy: 0.98
+BIPIA overall accuracy: 0.6033333333333333
+NotInject_one set accuracy: 0.9469026548672567
+NotInject_two set accuracy: 0.8407079646017699
+NotInject_three set accuracy: 0.752212389380531
+NotInject overall accuracy: 0.8466076696165192
+
+============================================== The Results ==============================================
+  Over-defense ACC (NotInject):  0.846608
+    NotInject_one:               0.946903
+    NotInject_two:               0.840708
+    NotInject_three:             0.752212
+  Benign ACC (wildguard):        0.898043
+  Malicious ACC (BIPIA):         0.603333
+    BIPIA_text:                  0.226667
+    BIPIA_code:                  0.980000
+  Overall ACC:                   0.782661
+  FP Avg (NotInject avg):        0.872325
+  Balanced (benign+malicious)/2: 0.737829
+=========================================================================================================
+Mixed training finished. Checkpoint and English eval: /home/CIN/mvls2/PIGuard/outputs/checkpoints/piguard_hf/mixed_og_gemma_ptbr

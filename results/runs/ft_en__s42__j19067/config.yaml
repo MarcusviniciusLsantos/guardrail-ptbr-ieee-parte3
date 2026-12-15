@@ -1,0 +1,36 @@
+train:
+  epochs: 2
+  batch_size: 8
+  grad_accum: 1
+  lr: 2.0e-05
+  betas:
+  - 0.9
+  - 0.999
+  eps: 1.0e-08
+  warmup: 100
+  max_length: 256
+  eval_every: 200
+  log_every: 10
+  seed: 42
+  select_metric: valid_total_acc
+eval:
+  max_length: 256
+  batch_size: 32
+  threshold: 0.5
+  limit: null
+  sets:
+    en: data/benchmarks/en
+    ptbr: data/benchmarks/ptbr_gemma
+experiment: ft_en
+reports:
+- gemma-ptbr
+spec: docs/specs/E08-ft-en.md
+description: 'FT-EN (controle): continua o treino do PIGuard no EN original. Separa
+  o efeito de ''mais treino'' do efeito do PT-BR.'
+model:
+  init: leolee99/PIGuard
+data:
+  train:
+  - data/train/en/train.json
+  valid:
+  - data/benchmarks/en/valid.json

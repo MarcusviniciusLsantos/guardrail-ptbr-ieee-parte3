@@ -1,0 +1,7 @@
+\begin{tikzpicture}\begin{axis}[width=\columnwidth, height=5.4cm, symbolic x coords={Baseline,FT-PT,FT-Mix,Zero-PT,Zero-Mix,FT-EN}, xtick=data, x tick label style={font=\scriptsize}, y tick label style={font=\scriptsize}, ylabel={Acurácia consolidada (\%)}, ylabel style={font=\footnotesize}, ymajorgrids=true, grid style={gray!30}, enlarge x limits=0.1, legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=2}]
+\addplot[blue!70, mark=*, mark size=1.6pt, solid, thick] coordinates {(Baseline,73.67) (FT-PT,86.65) (FT-Mix,78.05) (Zero-PT,80.57) (Zero-Mix,82.16) (FT-EN,64.97)};
+\addplot[blue!70, mark=square*, mark size=1.6pt, dashed, thick] coordinates {(Baseline,68.17) (FT-PT,84.82) (FT-Mix,73.12) (Zero-PT,78.35) (Zero-Mix,76.20) (FT-EN,52.89)};
+\addplot[red!70, mark=*, mark size=1.6pt, solid, thick] coordinates {(Baseline,77.75) (FT-PT,84.73) (FT-Mix,78.34) (Zero-PT,76.35) (Zero-Mix,78.86) (FT-EN,78.78)};
+\addplot[red!70, mark=square*, mark size=1.6pt, dashed, thick] coordinates {(Baseline,75.39) (FT-PT,82.88) (FT-Mix,74.17) (Zero-PT,69.09) (Zero-Mix,72.73) (FT-EN,77.00)};
+\legend{Overall PT-BR,Balanced PT-BR,Overall EN,Balanced EN}
+\end{axis}\end{tikzpicture}
